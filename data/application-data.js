@@ -205,8 +205,36 @@ window.UA_APPLICATION_DATA = {
     paragraphs: [
       "First: Alpine Meadows isn’t a weekend novelty for me — it’s my home mountain. I ski it early season through spring corn, pay close attention to wind, snowpack, and lift operations, and genuinely care about preserving the independent, laid-back Alpine Meadows culture that Unofficial Alpine has championed since 2008.",
       "Second: I actually follow through and ship. Between photography, off-piste video edits, custom GPS telemetry breakdowns, and plain-English storytelling with a healthy sense of humor, I can hand Mark clean, publish-ready photos, clips, and mountain reports straight from the hill — zero corporate PR speak, zero drama.",
-      "Finally: anyone willing to build a retro Alpine Meadows–branded web application instead of filling out a blank text email clearly has the right combination of enthusiasm, creativity, and appreciation for the glorious absurdities of ski life."
+      "Third: there’s a personal detail I love sharing with fellow Alpine regulars — the classic circular Alpine Meadows logo literally holds the first initials of my whole family: A for my daughter Adriana, M for my wife Marisa, and the O circle framing it all for Oscar. That mountain has our family’s initials baked right into its emblem.",
+      "Finally: anyone willing to build an Alpine Meadows–branded interactive site instead of replying to a blank text form clearly has the right mix of enthusiasm, creativity, and appreciation for the glorious absurdities of ski life."
     ],
+    logoStory: {
+      title: "A Cool Detail for Mark: A · M · O",
+      intro: "The classic Alpine Meadows circular logo carries the first initials of my daughter, my wife, and me — hidden right in plain sight.",
+      initials: [
+        {
+          id: "a",
+          letter: "A",
+          name: "Adriana",
+          role: "Daughter",
+          note: "The bold A climbing toward the summit peak — for my daughter, Adriana."
+        },
+        {
+          id: "m",
+          letter: "M",
+          name: "Marisa",
+          role: "Wife",
+          note: "The sweeping M mountain ridges anchoring the base — for my wife, Marisa."
+        },
+        {
+          id: "o",
+          letter: "O",
+          name: "Oscar",
+          role: "Me (Bear)",
+          note: "The O circle holding the whole mountain together — for Oscar. A · M · O."
+        }
+      ]
+    },
     closingNote:
       "We’re looking for enthusiasm, creativity, mountain knowledge, and a healthy appreciation for the absurdities of ski life. Previous professional experience is not required."
   }

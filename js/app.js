@@ -84,6 +84,7 @@
   let state = loadState();
   let editMode = false;
   let activeClipIndex = 0;
+  let activeAmoInitial = "all";
   // Ephemeral blob URLs for local Mac file previews (not persisted to localStorage)
   const localBlobPreviews = {};
 
@@ -576,6 +577,36 @@
     }
   }
 
+  function renderAmoSpotlight() {
+    const story = state.finalQuestion.logoStory;
+    if (!story) return;
+
+    document.getElementById("amoSpotlightHeading").textContent = story.title;
+    document.getElementById("amoIntro").textContent = story.intro;
+
+    const stage = document.querySelector(".amo-emblem-stage");
+    if (stage) stage.setAttribute("data-active-initial", activeAmoInitial);
+
+    const buttonsEl = document.getElementById("amoButtons");
+    buttonsEl.innerHTML = story.initials
+      .map((item) => {
+        const pressed = activeAmoInitial === item.id;
+        return `
+          <button type="button" class="amo-btn" data-amo-initial="${escapeHtml(item.id)}" aria-pressed="${pressed ? "true" : "false"}">
+            <span class="amo-letter-badge">${escapeHtml(item.letter)}</span>
+            <span>${escapeHtml(item.name)} <small>(${escapeHtml(item.role)})</small></span>
+          </button>
+        `;
+      })
+      .join("");
+
+    const captionEl = document.getElementById("amoCaption");
+    const match = story.initials.find((i) => i.id === activeAmoInitial);
+    captionEl.textContent = match
+      ? match.note
+      : "Select A, M, or O to highlight Adriana (daughter), Marisa (wife), and Oscar inside the Alpine Meadows emblem.";
+  }
+
   function renderFinalQuestion() {
     document.getElementById("finalQuestionPrompt").textContent = state.finalQuestion.question;
     document.getElementById("finalClosingNote").textContent = state.finalQuestion.closingNote;
@@ -588,6 +619,8 @@
         .map((p) => `<p>${escapeHtml(p)}</p>`)
         .join("");
     }
+
+    renderAmoSpotlight();
   }
 
   function compilePlainTextApplication() {
@@ -820,6 +853,14 @@
         activeClipIndex = Number(clipTab.getAttribute("data-clip-index")) || 0;
         document.getElementById("clipUrlError").hidden = true;
         renderOffPisteReel();
+        return;
+      }
+
+      const amoBtn = e.target.closest("[data-amo-initial]");
+      if (amoBtn) {
+        const clicked = amoBtn.getAttribute("data-amo-initial");
+        activeAmoInitial = activeAmoInitial === clicked ? "all" : clicked;
+        renderAmoSpotlight();
       }
     });
 

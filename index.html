@@ -319,10 +319,27 @@
 
         <div class="final-pitch-layout">
           <div class="final-pitch-body" id="finalPitchBody"></div>
-          <aside class="mountain-ethos">
-            <span class="ethos-mark-badge">
-              <img src="assets/images/alpine-meadows-mark.png" alt="Alpine Meadows AM emblem" width="44" height="44" />
-            </span>
+          <aside class="mountain-ethos" id="amoLogoSpotlight" aria-labelledby="amoSpotlightHeading">
+            <h3 class="amo-title" id="amoSpotlightHeading">A Cool Detail for Mark: A · M · O</h3>
+            <p class="amo-intro" id="amoIntro"></p>
+
+            <div class="amo-visual-wrap">
+              <div class="amo-emblem-stage" data-active-initial="all">
+                <img src="assets/images/alpine-meadows-mark.png" alt="Circular Alpine Meadows logo showing the A, M, and surrounding O circle" width="144" height="144" />
+                <svg class="amo-overlay-svg" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+                  <!-- O outer circle highlight -->
+                  <circle class="amo-ring amo-ring-o" cx="80" cy="80" r="74" fill="none" stroke="#F2C94C" stroke-width="5" />
+                  <!-- A upper peak highlight -->
+                  <ellipse class="amo-ring amo-ring-a" cx="80" cy="46" rx="34" ry="30" fill="none" stroke="#F2C94C" stroke-width="4" stroke-dasharray="6 4" />
+                  <!-- M lower mountain highlight -->
+                  <ellipse class="amo-ring amo-ring-m" cx="76" cy="112" rx="46" ry="32" fill="none" stroke="#F2C94C" stroke-width="4" stroke-dasharray="6 4" />
+                </svg>
+              </div>
+
+              <div class="amo-pills" id="amoButtons" role="group" aria-label="Highlight family initials in the Alpine Meadows logo"></div>
+            </div>
+
+            <p class="amo-caption" id="amoCaption" aria-live="polite"></p>
             <p class="ethos-quote" id="finalClosingNote"></p>
             <p class="ethos-signoff">— Oscar Medina (Bear) · Alpine Meadows</p>
           </aside>

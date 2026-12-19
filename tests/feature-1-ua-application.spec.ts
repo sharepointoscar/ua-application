@@ -155,6 +155,28 @@ test.describe("Feature #1 — Unofficial Alpine Interactive Internship Applicati
     await expect(page.locator("#ski-life")).toContainText("22 seasons");
   });
 
+  test("Section 5 A·M·O logo spotlight highlights Adriana, Marisa, and Oscar interactively and appears in compiled email", async ({ page }) => {
+    await page.goto("/");
+
+    const stage = page.locator(".amo-emblem-stage");
+    await expect(stage).toHaveAttribute("data-active-initial", "all");
+
+    await page.locator('[data-amo-initial="a"]').click();
+    await expect(stage).toHaveAttribute("data-active-initial", "a");
+    await expect(page.locator("#amoCaption")).toContainText("Adriana");
+
+    await page.locator('[data-amo-initial="m"]').click();
+    await expect(stage).toHaveAttribute("data-active-initial", "m");
+    await expect(page.locator("#amoCaption")).toContainText("Marisa");
+
+    await page.locator('[data-amo-initial="o"]').click();
+    await expect(stage).toHaveAttribute("data-active-initial", "o");
+    await expect(page.locator("#amoCaption")).toContainText("Oscar");
+
+    await expect(page.locator("#compiledEmailPreview")).toContainText("Adriana");
+    await expect(page.locator("#compiledEmailPreview")).toContainText("Marisa");
+  });
+
   test("responsive mobile layout (390px) has no horizontal overflow and working mobile nav", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/");

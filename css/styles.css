@@ -1576,17 +1576,17 @@ a:hover {
    ========================================================================== */
 .final-pitch-layout {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) minmax(250px, 0.75fr);
-  gap: clamp(1.75rem, 4vw, 3.25rem);
+  grid-template-columns: minmax(0, 1.2fr) minmax(300px, 0.9fr);
+  gap: clamp(1.75rem, 4vw, 3rem);
   align-items: start;
 }
 
 .final-pitch-body p {
   margin: 0 0 1.15rem;
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   line-height: 1.68;
   color: var(--powder-white);
-  max-width: 66ch;
+  max-width: 64ch;
 }
 
 .final-pitch-body p:last-child {
@@ -1594,38 +1594,154 @@ a:hover {
 }
 
 .mountain-ethos {
-  padding: 1.35rem 1.4rem;
+  padding: 1.4rem 1.45rem;
   background-color: var(--evergreen-deep);
   border: 2px solid var(--sun-gold);
   border-radius: var(--radius-sm);
 }
 
-.ethos-mark-badge {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 52px;
-  height: 52px;
-  padding: 4px;
-  background-color: var(--powder-white);
-  border: 2px solid var(--sun-gold);
-  border-radius: 50%;
-  margin-bottom: 0.85rem;
-  overflow: hidden;
+.amo-title {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  font-weight: 700;
+  line-height: 1.08;
+  margin: 0 0 0.45rem;
+  color: var(--sun-gold);
 }
 
-.ethos-mark-badge img {
+.amo-intro {
+  margin: 0 0 1.1rem;
+  font-size: 0.92rem;
+  line-height: 1.52;
+  color: var(--alpine-ice);
+}
+
+.amo-visual-wrap {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+  margin-bottom: 0.95rem;
+}
+
+.amo-emblem-stage {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  padding: 8px;
+  background-color: var(--powder-white);
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+}
+
+.amo-emblem-stage img {
   width: 100%;
   height: 100%;
   object-fit: contain;
   border-radius: 50%;
 }
 
+.amo-overlay-svg {
+  position: absolute;
+  inset: -4px;
+  width: calc(100% + 8px);
+  height: calc(100% + 8px);
+  pointer-events: none;
+}
+
+.amo-ring {
+  opacity: 0;
+  transition: opacity 220ms var(--ease-alpine);
+}
+
+.amo-emblem-stage[data-active-initial="all"] .amo-ring-o,
+.amo-emblem-stage[data-active-initial="o"] .amo-ring-o {
+  opacity: 1;
+}
+
+.amo-emblem-stage[data-active-initial="a"] .amo-ring-a {
+  opacity: 1;
+}
+
+.amo-emblem-stage[data-active-initial="m"] .amo-ring-m {
+  opacity: 1;
+}
+
+.amo-pills {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  flex: 1;
+}
+
+.amo-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: 100%;
+  text-align: left;
+  padding: 0.48rem 0.65rem;
+  background-color: rgba(255, 255, 255, 0.08);
+  border: 1.5px solid rgba(227, 236, 208, 0.3);
+  border-radius: var(--radius-sm);
+  color: var(--powder-white);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 160ms var(--ease-alpine), border-color 160ms var(--ease-alpine), color 160ms var(--ease-alpine);
+}
+
+.amo-btn:hover {
+  border-color: var(--sun-gold);
+  background-color: rgba(242, 201, 76, 0.16);
+}
+
+.amo-btn[aria-pressed="true"] {
+  background-color: var(--sun-gold);
+  border-color: var(--sun-gold);
+  color: var(--alpine-navy);
+}
+
+.amo-letter-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--alpine-olive);
+  color: var(--powder-white);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.amo-btn[aria-pressed="true"] .amo-letter-badge {
+  background-color: var(--alpine-navy);
+  color: var(--sun-gold);
+}
+
+.amo-caption {
+  margin: 0 0 1rem;
+  padding: 0.65rem 0.8rem;
+  background-color: rgba(0, 0, 0, 0.22);
+  border: 1px solid rgba(242, 201, 76, 0.4);
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  line-height: 1.48;
+  color: var(--powder-white);
+}
+
 .ethos-quote {
-  margin: 0 0 0.85rem;
-  font-size: 0.96rem;
-  line-height: 1.58;
-  color: var(--evergreen-tint);
+  margin: 0 0 0.75rem;
+  padding-top: 0.85rem;
+  border-top: 1px solid rgba(227, 236, 208, 0.22);
+  font-size: 0.88rem;
+  line-height: 1.54;
+  color: var(--alpine-ice);
 }
 
 .ethos-signoff {
@@ -1933,6 +2049,15 @@ a:hover {
 
   .brand-sub {
     display: none;
+  }
+
+  .amo-visual-wrap {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .amo-emblem-stage {
+    margin-inline: auto;
   }
 
   .video-viewport {
