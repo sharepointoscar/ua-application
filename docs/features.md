@@ -4,7 +4,7 @@ Authoritative capability inventory for `sharepointoscar/ua-application`. Every t
 
 ## F1 · Interactive Unofficial Alpine Internship Application (`#1`)
 
-- **Classic Alpine Meadows Brand Identity**: 1970s/retro Alpine Meadows visual world — alpine sky & cobalt blue, snowfield white, Sierra evergreen, and warm sun gold — anchored by a custom geometric Alpine Meadows mountain/AM SVG emblem. Zero Palisades Tahoe branding anywhere in copy, marks, or tokens.
+- **Official Alpine Meadows Brand Identity**: Authentic Alpine Meadows olive-pine palette (`#566C12` sampled directly from the official Alpine Meadows logo, deep pine `#465A0E` / `#2C3A07`, snowfield white `#F6F8F1`, and Sierra sun gold `#F2C94C`) anchored by the official Alpine Meadows logo (`assets/images/alpine-meadows-logo.png`) and circular AM emblem (`assets/images/alpine-meadows-mark.png`). Zero Palisades Tahoe branding anywhere in copy, marks, or tokens.
 - **Single-Source Application Data (`data/application-data.js`)**: All applicant metadata, 5-section answers, GPS telemetry, photo gallery entries, off-piste video reel clips, intro video link, and Mark Fisher's target email live in one editable JS config file with clearly flagged placeholders where Bear will drop final details.
 - **Complete 5-Section Interactive Application**:
   1. **About You**: Applicant dossier (name, handles, contact details, background/college/major, portrait) with inline quick-edit mode so Bear can update placeholder values right in the browser or in `data/application-data.js`.

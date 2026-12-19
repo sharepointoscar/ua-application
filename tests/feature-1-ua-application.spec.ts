@@ -10,10 +10,12 @@ test.describe("Feature #1 — Unofficial Alpine Interactive Internship Applicati
 
     await page.goto("/");
 
-    // Hero & Alpine Meadows identity
+    // Hero & official Alpine Meadows logo identity
     await expect(page.locator("h1")).toContainText("UNOFFICIAL ALPINE");
     await expect(page.locator("h1")).toContainText("Ski Blog Internship Application");
     await expect(page.locator(".crest-mountain")).toContainText("ALPINE MEADOWS");
+    await expect(page.locator('img[src="assets/images/alpine-meadows-logo.png"]')).toBeVisible();
+    await expect(page.locator('header img[src="assets/images/alpine-meadows-mark.png"]')).toBeVisible();
 
     // All 5 numbered application sections present
     await expect(page.locator("#about-you h2")).toHaveText("1. About You");

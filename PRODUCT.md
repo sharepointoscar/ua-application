@@ -12,7 +12,7 @@ An interactive, single-page GitHub Pages application (`sharepointoscar.github.io
 **Persuade + Experience** — Mark should recognize immediately that this applicant actually skis Alpine Meadows hard, respects the mountain's classic culture, brings photography/video/writing chops, and has a sense of humor.
 
 ## Brand Commitments (Non-Negotiable)
-- **Classic Alpine Meadows identity ONLY** — inspired by the iconic 1970s Kate Keating geometric A/M mountain mark, crisp cobalt/alpine sky blues, deep Sierra evergreen, clean snow white, and warm alpine sun gold.
+- **Official Alpine Meadows identity ONLY** — built around Bear's supplied Alpine Meadows brushstroke AM circle & wordmark (`#566C12` olive-pine green), deep Sierra pine (`#465A0E` / `#2C3A07`), clean snow white (`#F6F8F1` / `#FFFFFF`), and warm alpine sun gold (`#F2C94C`).
 - **Zero Palisades Tahoe branding** — no Palisades Tahoe colors, logos, or corporate ski-resort polish. (Mark's original prompt mentions "Alpine Meadows / Palisades Tahoe" in two questions, which we keep strictly faithful to the mountain's Alpine Meadows soul while honoring Mark's exact question wording.)
 - **Zero-backend static deployment** — must work 100% statically on GitHub Pages with `mailto:`, Copy to Clipboard, and Print/PDF export.
 - **Single-file content management** — `data/application-data.js` holds all answers, placeholder flags, photo metadata, and video links/paths so Bear can swap in final personal details and edited off-piste MP4 clips in minutes.
