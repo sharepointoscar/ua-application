@@ -1,0 +1,13 @@
+{
+  "name": "ua-application",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Unofficial Alpine — Interactive Ski Blog Internship Application (Alpine Meadows)",
+  "scripts": {
+    "test": "npx playwright test --headed",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "name": "ua-application",
+  "world": "classic-alpine-meadows-1970s",
+  "mode": "persuade-experience",
+  "colors": {
+    "alpineCobalt": "#144b82",
+    "alpineCobaltDeep": "#0c3158",
+    "alpineNavy": "#0a2038",
+    "alpineIce": "#d6e7f8",
+    "snowGround": "#f5f8fc",
+    "powderWhite": "#ffffff",
+    "evergreen": "#1d5b3a",
+    "evergreenDeep": "#134129",
+    "sunGold": "#f2be35",
+    "signalRust": "#c64720"
+  },
+  "fonts": {
+    "display": "Barlow Condensed",
+    "body": "Work Sans",
+    "mono": "JetBrains Mono"
+  },
+  "selfHostedFonts": true,
+  "breakpoints": {
+    "tablet": 980,
+    "mobile": 640
+  }
+}
