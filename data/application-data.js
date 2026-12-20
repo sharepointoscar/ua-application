@@ -251,12 +251,12 @@ window.UA_APPLICATION_DATA = {
     logoStory: {
       title: "The A\u00A0·\u00A0M\u00A0·\u00A0O Cryptogram",
       summary:
-        "Look closely at the classic circular Alpine Meadows logo and it reads like a hidden family cryptogram: the summit peak forms A for my daughter Adriana, the mountain ridge forms M for my wife Marisa, and the O circle framing the whole mark stands for Oscar.",
+        "Look closely at the classic circular Alpine Meadows logo and it reads like a hidden family cryptogram: the summit peak forms A for Adriana, the mountain ridge forms M for Marisa, and the O circle framing the whole mark stands for Oscar.",
       cipherNote: "Decoded from the logo geometry: A (peak) · M (ridges) · O (circle).",
       initials: [
-        { letter: "A", name: "Adriana", clue: "Summit Peak · Daughter" },
-        { letter: "M", name: "Marisa", clue: "Twin Ridges · Wife" },
-        { letter: "O", name: "Oscar", clue: "Outer Circle · Ski Bear" }
+        { letter: "A", name: "Adriana", clue: "Summit Peak" },
+        { letter: "M", name: "Marisa", clue: "Twin Ridges" },
+        { letter: "O", name: "Oscar", clue: "Outer Circle" }
       ]
     },
     closingQuote:
