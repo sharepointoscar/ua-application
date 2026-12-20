@@ -377,11 +377,14 @@
           <li class="amo-initial-item">
             <span class="amo-letter">${escapeHtml(item.letter)}</span>
             <span class="amo-name">${escapeHtml(item.name)}</span>
-            <span class="amo-role">${escapeHtml(item.role)}</span>
+            <span class="amo-role">${escapeHtml(item.clue)}</span>
           </li>
         `
       )
       .join("");
+    if ($("amoCipherNote")) {
+      $("amoCipherNote").textContent = f.logoStory.cipherNote;
+    }
 
     $("closingQuoteText").textContent = f.closingQuote;
     $("closingSignoff").textContent = f.signoff;

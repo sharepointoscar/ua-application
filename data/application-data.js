@@ -249,13 +249,14 @@ window.UA_APPLICATION_DATA = {
       "Finally, anyone who builds a custom vintage Alpine Meadows website just to apply for an independent ski blog clearly brings the right blend of obsession, creativity, and appreciation for the glorious absurdities of ski life."
     ],
     logoStory: {
-      title: "Hidden in the Logo: A\u00A0·\u00A0M\u00A0·\u00A0O",
+      title: "The A\u00A0·\u00A0M\u00A0·\u00A0O Cryptogram",
       summary:
-        "My favorite Alpine Meadows coincidence: the classic circular Alpine Meadows logo holds the first initial of every member of my family right in plain sight (A for my daughter Adriana, M for my wife Marisa, and the O circle framing it all for Oscar).",
+        "Look closely at the classic circular Alpine Meadows logo and it reads like a hidden family cryptogram: the summit peak forms A for my daughter Adriana, the mountain ridge forms M for my wife Marisa, and the O circle framing the whole mark stands for Oscar.",
+      cipherNote: "Decoded from the logo geometry: A (peak) · M (ridges) · O (circle).",
       initials: [
-        { letter: "A", name: "Adriana", role: "Daughter" },
-        { letter: "M", name: "Marisa", role: "Wife" },
-        { letter: "O", name: "Oscar", role: "Ski Bear" }
+        { letter: "A", name: "Adriana", clue: "Summit Peak · Daughter" },
+        { letter: "M", name: "Marisa", clue: "Twin Ridges · Wife" },
+        { letter: "O", name: "Oscar", clue: "Outer Circle · Ski Bear" }
       ]
     },
     closingQuote:

@@ -104,14 +104,16 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(page.locator("#introVideoStage")).toContainText("1–3 Minute Intro Video");
   });
 
-  test("Section 5 highlights the brief A·M·O family initials detail (Adriana, Marisa, Oscar)", async ({ page }) => {
+  test("Section 5 highlights the A·M·O family cryptogram (Adriana, Marisa, Oscar)", async ({ page }) => {
     await page.goto("/");
 
     const amoCard = page.locator(".amo-card");
-    await expect(amoCard).toContainText("A · M · O");
+    await expect(amoCard).toContainText("Cryptogram");
+    await expect(amoCard).toContainText("A");
     await expect(amoCard).toContainText("Adriana");
     await expect(amoCard).toContainText("Marisa");
     await expect(amoCard).toContainText("Oscar");
+    await expect(page.locator("#amoCipherNote")).toContainText("Decoded from the logo geometry");
   });
 
   test("responsive mobile layout (390px) has zero horizontal overflow and working mobile drawer", async ({ page }) => {
