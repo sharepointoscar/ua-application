@@ -1,28 +1,131 @@
 {
-  "name": "ua-application",
-  "world": "official-alpine-meadows-olive-pine",
-  "mode": "persuade-experience",
-  "colors": {
-    "alpineOlive": "#566c12",
-    "alpinePine": "#465a0e",
-    "alpinePineDeep": "#2c3a07",
-    "alpineForest": "#192306",
-    "alpineSageLight": "#e3ecd0",
-    "snowGround": "#f6f8f1",
-    "powderWhite": "#ffffff",
-    "evergreen": "#384a0b",
-    "evergreenDeep": "#263306",
-    "sunGold": "#f2c94c",
-    "signalRust": "#c64720"
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-20T21:22:00Z",
+  "title": "Design System: Unofficial Alpine — Ski Bear Internship Application",
+  "extensions": {
+    "colorMeta": {
+      "alpine-olive": {
+        "role": "primary",
+        "displayName": "Alpine Meadows Olive",
+        "canonical": "#566c12",
+        "tonalRamp": ["#1a2205", "#2b3808", "#3d4f0c", "#566c12", "#708a24", "#95ad4c", "#c3d48e", "#edf2dc"]
+      },
+      "ski-jacket-rust": {
+        "role": "secondary",
+        "displayName": "Ski-Jacket Rust",
+        "canonical": "#c94a22",
+        "tonalRamp": ["#3b1205", "#61200b", "#8a2f12", "#a43513", "#c94a22", "#df734f", "#f0a990", "#fae4dc"]
+      },
+      "tahoe-sky": {
+        "role": "tertiary",
+        "displayName": "Tahoe Cerulean Sky",
+        "canonical": "#1a659e",
+        "tonalRamp": ["#0a2338", "#10395a", "#154f7c", "#1a659e", "#3c83b8", "#74add4", "#b4d4ea", "#e8f2f9"]
+      },
+      "snow-paper": {
+        "role": "neutral",
+        "displayName": "Snow Paper",
+        "canonical": "#f8f8f3",
+        "tonalRamp": ["#131a0c", "#1c2612", "#435036", "#748066", "#a5ae98", "#d7dccd", "#eceee8", "#f8f8f3"]
+      },
+      "timberline-pine": {
+        "role": "neutral",
+        "displayName": "Timberline Pine",
+        "canonical": "#1c2612",
+        "tonalRamp": ["#0d1208", "#131a0c", "#1c2612", "#2c3a1d", "#435036", "#6c7a5c", "#a8b49a", "#e4edd0"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headline in condensed vintage ski-poster capitals." },
+      "headline": { "displayName": "Headline", "purpose": "Numbered application section headings (01–05)." },
+      "title": { "displayName": "Title", "purpose": "Interactive map, video reel, gallery, and A·M·O card titles." },
+      "body": { "displayName": "Body", "purpose": "Editorial answers and mountain field notes (64–74ch measure)." },
+      "label": { "displayName": "Label", "purpose": "Elevation datums, nav indices, and metadata (>= 12px floor)." }
+    },
+    "shadows": [
+      { "name": "hanging-badge", "value": "0 12px 26px rgba(14, 24, 10, 0.32)", "purpose": "Lifts the hanging AM olive flag badge above the full-bleed hero." },
+      { "name": "framed-mat", "value": "0 10px 28px rgba(24, 34, 16, 0.08)", "purpose": "Soft ambient lift on portrait mat, ledger, and trail-map container." },
+      { "name": "map-pin", "value": "0 4px 14px rgba(18, 28, 14, 0.36)", "purpose": "Separates interactive mountain zone pins from bright snow slopes." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Crisp alpine deceleration on hero reveal, tile zoom, and hover lifts." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1080px" },
+      { "name": "mobile", "value": "780px" }
+    ]
   },
-  "fonts": {
-    "display": "Barlow Condensed",
-    "body": "Work Sans",
-    "mono": "JetBrains Mono"
-  },
-  "selfHostedFonts": true,
-  "breakpoints": {
-    "tablet": 980,
-    "mobile": 640
+  "components": [
+    {
+      "name": "Primary Rust CTA",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action anchored in the Kodachrome hero leading straight to Ski Bear's embedded off-piste reel.",
+      "html": "<a href=\"#show-us\" class=\"ds-btn-rust\">Watch Off-Piste Reel</a>",
+      "css": ".ds-btn-rust { display: inline-flex; align-items: center; padding: 13px 28px; background: var(--am-rust, #c94a22); color: #ffffff; font-family: 'Barlow Condensed', sans-serif; font-size: 1.15rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; text-decoration: none; border-radius: 3px; transition: background-color 0.2s ease, transform 0.22s cubic-bezier(0.16,1,0.3,1); } .ds-btn-rust:hover { background: var(--am-rust-hover, #ad3c18); transform: translateY(-2px); }"
+    },
+    {
+      "name": "Hanging Alpine Meadows Flag Badge",
+      "kind": "custom",
+      "refersTo": "hanging-badge",
+      "description": "Moment Skis–inspired olive-pine vertical badge overlapping the top-left hero edge.",
+      "html": "<div class=\"ds-hanging-badge\"><span class=\"ds-badge-ring\">AM</span><span class=\"ds-badge-name\">Alpine Meadows</span><span class=\"ds-badge-est\">Est. 1961</span></div>",
+      "css": ".ds-hanging-badge { width: 146px; padding: 14px 12px 15px; background: var(--am-olive, #566c12); color: #ffffff; display: flex; flex-direction: column; align-items: center; text-align: center; border-radius: 0 0 3px 3px; box-shadow: 0 12px 26px rgba(14,24,10,0.32); } .ds-badge-ring { width: 64px; height: 64px; border-radius: 50%; background: #ffffff; color: #566c12; display: grid; place-items: center; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1.5rem; margin-bottom: 8px; } .ds-badge-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; } .ds-badge-est { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.12em; margin-top: 3px; }"
+    },
+    {
+      "name": "Interactive Map Zone Pin",
+      "kind": "chip",
+      "description": "Selectable terrain marker positioned over the vintage Alpine Meadows trail map.",
+      "html": "<button type=\"button\" class=\"ds-map-pin\" aria-selected=\"true\"><span class=\"ds-dot\"></span>Ward Peak</button>",
+      "css": ".ds-map-pin { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: var(--am-rust, #c94a22); color: #ffffff; border: 2px solid #ffffff; border-radius: 999px; font-family: 'Barlow Condensed', sans-serif; font-size: 0.92rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; box-shadow: 0 4px 14px rgba(18,28,14,0.36); cursor: pointer; } .ds-dot { width: 8px; height: 8px; border-radius: 50%; background: #ffffff; }"
+    },
+    {
+      "name": "Top Mountain Navigation",
+      "kind": "nav",
+      "description": "Snow-gray horizontal chapter navigation with diamond separators and active olive states.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link\" aria-current=\"true\" href=\"#about-you\">01 About</a><span class=\"ds-sep\"></span><a class=\"ds-nav-link\" href=\"#ski-life\">02 Ski Life</a></nav>",
+      "css": ".ds-nav { display: inline-flex; align-items: center; gap: 14px; background: var(--am-nav-bar, #eceee8); padding: 12px 18px; } .ds-nav-link { font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; text-decoration: none; color: #1a2214; padding: 5px 8px; border-radius: 3px; } .ds-nav-link[aria-current='true'], .ds-nav-link:hover { background: var(--am-olive, #566c12); color: #ffffff; } .ds-sep { width: 5px; height: 5px; background: #a5ae98; transform: rotate(45deg); }"
+    },
+    {
+      "name": "Editorial Q&A Card",
+      "kind": "card",
+      "refersTo": "editorial-card",
+      "description": "Flat crisp white editorial card used for Mark's Ski Life answers.",
+      "html": "<article class=\"ds-qa-card\"><h3>Where do you typically ski?</h3><p>Alpine Meadows is home mountain: Summit Six, Scott Chair, Roundhouse, Lakeview, and Sherwood Bowl.</p></article>",
+      "css": ".ds-qa-card { background: #ffffff; border: 1px solid var(--rule-light, #d7dccd); border-radius: 3px; padding: 22px 24px; } .ds-qa-card h3 { margin: 0 0 10px; font-family: 'Barlow Condensed', sans-serif; font-size: 1.32rem; font-weight: 700; text-transform: uppercase; color: #41530c; } .ds-qa-card p { margin: 0; font-family: 'Work Sans', sans-serif; font-size: 0.96rem; line-height: 1.62; color: #1a2214; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Vintage Sierra Field Dispatch",
+    "overview": "This design system fuses classic independent Tahoe ski-brand web craft (anchored by Moment Skis' hanging top-left flag badge, pale snow-gray navigation bar, centered dark notch tab, full-bleed Kodachrome mountain hero, and edge-to-edge 5-tile visual proof strip) with mid-century hand-painted Alpine Meadows poster artistry. Every surface celebrates real Alpine Meadows terrain, photography, and storytelling without corporate resort polish, job-portal form chrome, or speed-bragging telemetry.",
+    "keyCharacteristics": [
+      "Hanging official Alpine Meadows olive-pine (#566c12) circular AM flag badge overlapping the hero edge.",
+      "Real Alpine Meadows geography only (Ward Peak 8,637 FT, Scott Peak 8,289 FT, Summit Six, Alpine Bowl, Roundhouse, Scott Chair, Lakeview, Sherwood Bowl, Base Lodge 6,835 FT).",
+      "Zero Palisades Tahoe branding, zero email/submit buttons, zero speed bragging.",
+      "Self-hosted condensed poster display type paired with humanist editorial prose and crisp tabular monospace elevation markers."
+    ],
+    "rules": [
+      {
+        "name": "The Real Mountain Palette Rule",
+        "body": "Saturated color enters through Bear's real Alpine Meadows photography, the hand-painted trail map, the hanging AM olive flag, and burnt-rust actions — never through wall-to-wall tinted form banners or corporate gradients.",
+        "section": "colors"
+      },
+      {
+        "name": "The Zero-Eyebrow Rule",
+        "body": "Headings carry their own weight without micro-tracked eyebrow labels stacked above them. Location tags and metadata sit cleanly beneath titles.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do use only real Alpine Meadows geography, lifts, and the official #566c12 circular brushstroke AM emblem.",
+      "Do refer to Oscar Medina as \"Ski Bear\" and keep the A · M · O family initials story brief, warm, and unbroken on one line.",
+      "Do keep all shipping fonts self-hosted in assets/fonts/ and all shipping rasters tagged with provenance."
+    ],
+    "donts": [
+      "Don't include any Palisades Tahoe branding, colors, or copy anywhere on the site.",
+      "Don't add email buttons, submit forms, edit-mode toolbars, or job-portal input chrome — the website itself is the application.",
+      "Don't highlight skiing speed stats or racing telemetry (Mark Fisher does not care for speed).",
+      "Don't stack uppercase eyebrow kickers above section or card headings, or let text drop below 12px (0.75rem)."
+    ]
   }
 }

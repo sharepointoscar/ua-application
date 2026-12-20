@@ -2,18 +2,15 @@
 
 Authoritative capability inventory for `sharepointoscar/ua-application`. Every tracked GitHub issue maps to a capability defined here.
 
-## F1 · Interactive Unofficial Alpine Internship Application (`#1`)
+## F1 · Unofficial Alpine Vintage Mountain Application Site (`#1`)
 
-- **Official Alpine Meadows Brand Identity**: Authentic Alpine Meadows olive-pine palette (`#566C12` sampled directly from the official Alpine Meadows logo, deep pine `#465A0E` / `#2C3A07`, snowfield white `#F6F8F1`, and Sierra sun gold `#F2C94C`) anchored by the official Alpine Meadows logo (`assets/images/alpine-meadows-logo.png`) and circular AM emblem (`assets/images/alpine-meadows-mark.png`). Zero Palisades Tahoe branding anywhere in copy, marks, or tokens.
-- **Single-Source Application Data (`data/application-data.js`)**: All applicant metadata, 5-section answers, GPS telemetry, photo gallery entries, off-piste video reel clips, intro video link, and Mark Fisher's target email live in one editable JS config file with clearly flagged placeholders where Bear will drop final details.
-- **Complete 5-Section Interactive Application**:
-  1. **About You**: Applicant dossier (name, handles, contact details, background/college/major, portrait) with inline quick-edit mode so Bear can update placeholder values right in the browser or in `data/application-data.js`.
-  2. **Your Ski Life**: Years skiing, typical terrain/lifts at Alpine Meadows, visit frequency, personal ski manifesto, and interactive **Fastest Laps** GPS telemetry proof (`64.7 mph`, `2:01` Summit-to-Base, `28.8 s` quarter mile).
-  3. **Your Creative Side**: Interactive interest checklist matching Mark's exact 7 checkboxes (including customizable `Other` field) that live-updates the compiled submission summary, paired with Bear's creative portfolio & ski photography lightbox.
-  4. **Show Us What You've Got!**: Dedicated **Off-Piste Skiing Video Reel** (Mark's requirement — supporting local MP4/WebM edits in `assets/videos/` and external links) plus the **1–3 Minute Intro Video** player/link validator (YouTube, Vimeo, Google Drive, or local MP4 with live URL validation and clear inline error state).
-  5. **The Final Question**: Why Unofficial Alpine should pick Bear as an intern — editorial pitch highlighting mountain loyalty, storytelling, humor, and reliability.
-- **Zero-Backend Submission & Export (GitHub Pages Native)**:
-  - **Email Mark Fisher (`mailto:`)**: Compiles all 5 sections, checked creative areas, off-piste reel links, and intro video URL into a cleanly formatted email body.
-  - **Copy Formatted Application**: Copies the complete plain-text application to clipboard with instant visual confirmation.
-  - **Export / Print PDF**: Clean print stylesheet that strips interactive chrome and formats the full application for PDF archiving.
-- **Headed Playwright E2E Verification (`tests/feature-1-ua-application.spec.ts`)**: Automated browser verification covering brand integrity, all 5 interactive sections, photo lightbox, off-piste video switching, intro video URL validation (positive + negative), and zero-backend submission/copy flows.
+- **Moment Skis × Vintage Alpine Meadows Brand Identity**: Hanging official Alpine Meadows olive-pine (`#566C12`) circular **AM** flag badge, crisp pale snow-gray top navigation bar, centered dark vintage notch tab (`★ UNOFFICIAL ALPINE INTERNSHIP ★`), full-bleed vintage-Kodachrome Alpine Meadows Ward Peak hero featuring Bear's real steep-chute skiing, and a 5-tile edge-to-edge visual proof strip right below the fold. Zero Palisades Tahoe branding anywhere.
+- **Application-Is-The-Site Architecture**: Zero submit buttons, zero email buttons, zero form inputs or edit-mode chrome — Mark Fisher opens the URL and reads the complete finished application directly on the page.
+- **Single-Source Application Data (`data/application-data.js`)**: All copy, Ski Bear metadata, Alpine Meadows interactive mountain zone notes, photography captions, and embedded off-piste/intro video paths live in one clean static config file for zero-backend GitHub Pages hosting.
+- **Complete 5-Section Editorial Application**:
+  1. **About You**: Editorial profile for Oscar Medina (**"Ski Bear"**) — chairlift portrait, social handles, Academy of Art University SF + visual storytelling background, and Tahoe mountain base.
+  2. **Your Ski Life**: Interactive vintage hand-painted **Alpine Meadows Trail Map** (real Ward Peak, Summit Six, Alpine Bowl, Roundhouse, Scott Peak, Scott Chair, Lakeview, Sherwood Bowl, Base Lodge geography) with clickable lift/zone notes, Mark's Ski Life answers focused on terrain, snow, and community (zero speed bragging), plus an on-mountain stills lightbox gallery.
+  3. **Your Creative Side**: Clean editorial presentation of Mark's 7 interest areas paired with Bear's creative proof (4 published books, art-school visual craft, live mountain photo/video dispatches).
+  4. **Show Us What You've Got!**: Native embedded **Off-Piste Skiing Video Reel** (switching smoothly across Bear's Alpine off-piste edits with local MP4/WebM or YouTube/Vimeo playback right inside the page) plus the embedded **1–3 Minute Intro Video** player.
+  5. **The Final Question**: Why Unofficial Alpine should pick Ski Bear — authentic mountain-first closing pitch paired with a brief, warm **A · M · O** family-initials spotlight (**A**driana, **M**arisa, **O**scar inside the classic circular Alpine Meadows emblem).
+- **Headed Playwright E2E Verification (`tests/feature-1-ua-application.spec.ts`)**: Automated visible-browser test suite verifying brand integrity, zero Palisades branding, zero submit/email form clutter, zero speed highlights, Ski Bear moniker, all 5 sections, interactive Alpine Meadows trail map, photo lightbox, embedded video reel switcher, and A·M·O initials story.

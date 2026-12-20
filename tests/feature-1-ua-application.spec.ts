@@ -1,7 +1,7 @@
 const { test, expect } = require("@playwright/test");
 
-test.describe("Feature #1 — Unofficial Alpine Interactive Internship Application", () => {
-  test("renders classic Alpine Meadows identity, all 5 sections, loaded photos, and zero console errors", async ({ page }) => {
+test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Site", () => {
+  test("renders Alpine Meadows identity, Ski Bear moniker, all 5 sections, zero forms/speed bragging, and zero console errors", async ({ page }) => {
     const consoleErrors = [];
     page.on("console", (msg) => {
       if (msg.type() === "error") consoleErrors.push(msg.text());
@@ -10,24 +10,34 @@ test.describe("Feature #1 — Unofficial Alpine Interactive Internship Applicati
 
     await page.goto("/");
 
-    // Hero & official Alpine Meadows logo identity
-    await expect(page.locator("h1")).toContainText("UNOFFICIAL ALPINE");
-    await expect(page.locator("h1")).toContainText("Ski Blog Internship Application");
-    await expect(page.locator(".crest-mountain")).toContainText("ALPINE MEADOWS");
-    await expect(page.locator('img[src="assets/images/alpine-meadows-logo.png"]')).toBeVisible();
-    await expect(page.locator('header img[src="assets/images/alpine-meadows-mark.png"]')).toBeVisible();
+    // Hero, hanging official AM badge, and Ski Bear moniker
+    await expect(page.locator(".hanging-badge")).toBeVisible();
+    await expect(page.locator('.hanging-badge img[src="assets/images/alpine-meadows-mark.png"]')).toBeVisible();
+    await expect(page.locator("h1")).toContainText("Ski Bear");
+    await expect(page.locator("#heroNotchLabel")).toContainText("Unofficial Alpine Internship");
 
-    // All 5 numbered application sections present
-    await expect(page.locator("#about-you h2")).toHaveText("1. About You");
-    await expect(page.locator("#ski-life h2")).toHaveText("2. Your Ski Life");
-    await expect(page.locator("#creative-side h2")).toHaveText("3. Your Creative Side");
-    await expect(page.locator("#show-us h2")).toHaveText("4. Show Us What You’ve Got!");
-    await expect(page.locator("#final-question h2")).toHaveText("5. The Final Question");
+    // Application IS the site: zero email/submit buttons or form inputs
+    await expect(page.locator('a[href^="mailto:"]')).toHaveCount(0);
+    await expect(page.locator('button[type="submit"], input, textarea')).toHaveCount(0);
 
-    // Verify all visible ski images loaded with non-zero naturalWidth
-    const images = page.locator("main img");
+    // Zero speed highlighting and zero Palisades Tahoe mentions anywhere on the page
+    const bodyText = await page.locator("body").innerText();
+    expect(bodyText).not.toMatch(/64\.7\s*mph/i);
+    expect(bodyText).not.toMatch(/fastest\s*laps/i);
+    expect(bodyText).not.toMatch(/top\s*speed/i);
+    expect(bodyText).not.toMatch(/palisades\s*tahoe/i);
+
+    // All 5 Mark Fisher application sections present
+    await expect(page.locator("#about-you h2")).toContainText("About You");
+    await expect(page.locator("#ski-life h2")).toContainText("Your Ski Life");
+    await expect(page.locator("#creative-side h2")).toContainText("Your Creative Side");
+    await expect(page.locator("#show-us h2")).toContainText("Show Us What You’ve Got!");
+    await expect(page.locator("#final-question h2")).toContainText("The Final Question");
+
+    // Verify all visible shipping images load cleanly with non-zero naturalWidth
+    const images = page.locator("main img, header img");
     const count = await images.count();
-    expect(count).toBeGreaterThanOrEqual(6);
+    expect(count).toBeGreaterThanOrEqual(8);
     for (let i = 0; i < count; i++) {
       const img = images.nth(i);
       await img.scrollIntoViewIfNeeded();
@@ -36,7 +46,7 @@ test.describe("Feature #1 — Unofficial Alpine Interactive Internship Applicati
         .toBeTruthy();
     }
 
-    // No horizontal overflow at desktop viewport
+    // No horizontal overflow on desktop
     const overflow = await page.evaluate(
       () => document.documentElement.scrollWidth > window.innerWidth
     );
@@ -44,140 +54,67 @@ test.describe("Feature #1 — Unofficial Alpine Interactive Internship Applicati
     expect(consoleErrors).toEqual([]);
   });
 
-  test("photo lightbox opens for Fastest Laps telemetry poster and closes on Escape", async ({ page }) => {
+  test("interactive vintage Alpine Meadows trail map updates zone notes across Ward Peak, Scott Peak, Sherwood, and Base Lodge", async ({ page }) => {
+    await page.goto("/");
+
+    await expect(page.locator("#mapZoneLabel")).toContainText("Ward Peak");
+
+    await page.locator('.map-pin[data-zone-id="scott-peak"]').click();
+    await expect(page.locator('.map-pin[data-zone-id="scott-peak"]')).toHaveAttribute("aria-selected", "true");
+    await expect(page.locator("#mapZoneLabel")).toContainText("Scott Peak");
+    await expect(page.locator("#mapZoneLift")).toContainText("Scott Chair");
+    await expect(page.locator("#mapZoneNote")).toContainText("Old-school Alpine soul");
+
+    await page.locator('.map-pin[data-zone-id="sherwood"]').click();
+    await expect(page.locator("#mapZoneLabel")).toContainText("Sherwood");
+
+    await page.locator('.map-pin[data-zone-id="base-lodge"]').click();
+    await expect(page.locator("#mapZoneLabel")).toContainText("Alpine Base Lodge");
+  });
+
+  test("on-mountain stills photo lightbox opens cleanly and closes on Escape", async ({ page }) => {
     await page.goto("/");
 
     const lightbox = page.locator("#photoLightbox");
     await expect(lightbox).toBeHidden();
 
-    await page.locator("#inspectTelemetryBtn").click();
+    await page.locator('[data-photo-id="chute"]').click();
     await expect(lightbox).toBeVisible();
-    await expect(page.locator("#lightboxImage")).toHaveAttribute("src", /fastest-laps\.jpg$/);
-    await expect(page.locator("#lightboxCaption")).toContainText("Fastest Laps");
+    await expect(page.locator("#lightboxImg")).toHaveAttribute("src", /skiing-chute\.jpg$/);
+    await expect(page.locator("#lightboxTitle")).toContainText("Steep Chutes");
 
     await page.keyboard.press("Escape");
     await expect(lightbox).toBeHidden();
   });
 
-  test("Section 3 creative checkboxes and Other input sync live to compiled email preview", async ({ page }) => {
+  test("Section 4 embedded off-piste reel switches clips cleanly and displays 1–3 minute intro video slot", async ({ page }) => {
     await page.goto("/");
 
-    const preview = page.locator("#compiledEmailPreview");
-    await expect(preview).toContainText("[x] Photography");
+    await expect(page.locator("#offPisteStage")).toContainText("Steep Chutes & Alpine Terrain");
 
-    // Uncheck Photography
-    const photoBox = page.locator('input[data-interest-id="photography"]');
-    await photoBox.uncheck();
-    await expect(preview).toContainText("[ ] Photography");
-
-    // Edit Other detail
-    const otherInput = page.locator("#otherInterestInput");
-    await otherInput.fill("Morning Alpine Bowl snow-stake telemetry");
-    await expect(preview).toContainText("Other: Morning Alpine Bowl snow-stake telemetry");
-  });
-
-  test("Section 4 off-piste reel clip switching and intro video URL validation (negative + positive)", async ({ page }) => {
-    await page.goto("/");
-
-    // Switch to Clip 2 in Off-Piste Reel
-    const clip2Tab = page.locator('[data-clip-index="1"]');
-    await clip2Tab.click();
-    await expect(clip2Tab).toHaveAttribute("aria-selected", "true");
+    const clip2 = page.locator('[data-clip-id="offpiste-2"]');
+    await clip2.click();
+    await expect(clip2).toHaveAttribute("aria-selected", "true");
     await expect(page.locator("#offPisteStage")).toContainText("Storm Cycle & Trees");
 
-    // Negative test: invalid off-piste clip URL
-    await page.locator("#activeClipUrlInput").fill("not-a-valid-video");
-    await page.locator("#applyClipUrlBtn").click();
-    await expect(page.locator("#clipUrlError")).toBeVisible();
+    const clip3 = page.locator('[data-clip-id="offpiste-3"]');
+    await clip3.click();
+    await expect(page.locator("#offPisteStage")).toContainText("Spring Corn & Ridgeline Traverse");
 
-    // Positive test: attach local MP4 path to Clip 2
-    await page.locator("#activeClipUrlInput").fill("assets/videos/offpiste-storm.mp4");
-    await page.locator("#applyClipUrlBtn").click();
-    await expect(page.locator("#clipUrlError")).toBeHidden();
-    await expect(page.locator("#offPisteStage video source")).toHaveAttribute(
-      "src",
-      "assets/videos/offpiste-storm.mp4"
-    );
-    await expect(page.locator("#compiledEmailPreview")).toContainText("assets/videos/offpiste-storm.mp4");
-
-    // Negative test: javascript: injection rejected on Intro Video Link
-    const introInput = page.locator("#introVideoUrlInput");
-    await introInput.fill("javascript:alert(1)");
-    await page.locator('#introVideoForm button[type="submit"]').click();
-    await expect(page.locator("#introVideoError")).toBeVisible();
-    await expect(page.locator("#introVideoError")).toContainText("Unsupported URL scheme");
-
-    // Positive test: valid YouTube URL updates preview iframe & compiled email
-    await introInput.fill("https://youtu.be/dQw4w9WgXcQ");
-    await page.locator('#introVideoForm button[type="submit"]').click();
-    await expect(page.locator("#introVideoError")).toBeHidden();
-    await expect(page.locator("#introVideoSuccess")).toBeVisible();
-    await expect(page.locator("#introVideoPreview iframe")).toHaveAttribute(
-      "src",
-      /youtube-nocookie\.com\/embed\/dQw4w9WgXcQ/
-    );
-    await expect(page.locator("#compiledEmailPreview")).toContainText(
-      "INTRO VIDEO LINK (1-3 min): https://youtu.be/dQw4w9WgXcQ"
-    );
+    await expect(page.locator("#introVideoStage")).toContainText("1–3 Minute Intro Video");
   });
 
-  test("Edit Answers mode updates pending fields, persists across reload, and compiles mailto link", async ({ page }) => {
+  test("Section 5 highlights the brief A·M·O family initials detail (Adriana, Marisa, Oscar)", async ({ page }) => {
     await page.goto("/");
 
-    // Toggle edit mode and fill pending details
-    await page.locator("#toggleEditModeBtn").click();
-    await expect(page.locator("#editToolbar")).toBeVisible();
-
-    await page.locator('[data-bind="aboutYou.email"]').fill("oscar@example.com");
-    await page.locator('[data-bind="skiLife.yearsSkiing"]').fill("22 seasons");
-    await page.locator("#doneEditBtn").click();
-
-    await expect(page.locator("#about-you")).toContainText("oscar@example.com");
-    await expect(page.locator("#ski-life")).toContainText("22 seasons");
-
-    // Save recipient email & verify mailto href + negative email check
-    await page.locator("#recipientEmailInput").fill("invalid-email");
-    await page.locator("#saveRecipientBtn").click();
-    await expect(page.locator("#recipientEmailError")).toBeVisible();
-
-    await page.locator("#recipientEmailInput").fill("mark@unofficialalpine.com");
-    await page.locator("#saveRecipientBtn").click();
-    await expect(page.locator("#recipientEmailError")).toBeHidden();
-
-    const mailtoHref = await page.locator("#mailtoSubmitBtn").getAttribute("href");
-    expect(mailtoHref).toContain("mailto:mark%40unofficialalpine.com?subject=");
-    expect(mailtoHref).toContain("oscar%40example.com");
-    expect(mailtoHref).toContain("22%20seasons");
-
-    // Reload and verify localStorage persistence
-    await page.reload();
-    await expect(page.locator("#about-you")).toContainText("oscar@example.com");
-    await expect(page.locator("#ski-life")).toContainText("22 seasons");
+    const amoCard = page.locator(".amo-card");
+    await expect(amoCard).toContainText("A · M · O");
+    await expect(amoCard).toContainText("Adriana");
+    await expect(amoCard).toContainText("Marisa");
+    await expect(amoCard).toContainText("Oscar");
   });
 
-  test("Section 5 A·M·O logo spotlight highlights Adriana, Marisa, and Oscar interactively and appears in compiled email", async ({ page }) => {
-    await page.goto("/");
-
-    const stage = page.locator(".amo-emblem-stage");
-    await expect(stage).toHaveAttribute("data-active-initial", "all");
-
-    await page.locator('[data-amo-initial="a"]').click();
-    await expect(stage).toHaveAttribute("data-active-initial", "a");
-    await expect(page.locator("#amoCaption")).toContainText("Adriana");
-
-    await page.locator('[data-amo-initial="m"]').click();
-    await expect(stage).toHaveAttribute("data-active-initial", "m");
-    await expect(page.locator("#amoCaption")).toContainText("Marisa");
-
-    await page.locator('[data-amo-initial="o"]').click();
-    await expect(stage).toHaveAttribute("data-active-initial", "o");
-    await expect(page.locator("#amoCaption")).toContainText("Oscar");
-
-    await expect(page.locator("#compiledEmailPreview")).toContainText("Adriana");
-    await expect(page.locator("#compiledEmailPreview")).toContainText("Marisa");
-  });
-
-  test("responsive mobile layout (390px) has no horizontal overflow and working mobile nav", async ({ page }) => {
+  test("responsive mobile layout (390px) has zero horizontal overflow and working mobile drawer", async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.goto("/");
 
@@ -186,11 +123,11 @@ test.describe("Feature #1 — Unofficial Alpine Interactive Internship Applicati
     );
     expect(overflow).toBe(false);
 
-    const mobileBtn = page.locator("#mobileMenuBtn");
-    await expect(mobileBtn).toBeVisible();
-    await mobileBtn.click();
-    await expect(page.locator("#mobileNav")).toBeVisible();
-    await page.locator('#mobileNav a[href="#show-us"]').click();
-    await expect(page.locator("#mobileNav")).toBeHidden();
+    const toggle = page.locator("#mobileNavToggle");
+    await expect(toggle).toBeVisible();
+    await toggle.click();
+    await expect(page.locator("#mobileNavDrawer")).toBeVisible();
+    await page.locator('#mobileNavDrawer a[href="#show-us"]').click();
+    await expect(page.locator("#mobileNavDrawer")).toBeHidden();
   });
 });

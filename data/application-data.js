@@ -1,241 +1,265 @@
 /**
  * Unofficial Alpine — Ski Blog Internship Application Data
- * Single source of truth for Oscar Medina ("Bear")'s interactive application.
+ * Single source of truth for Oscar Medina ("Ski Bear")'s living application site.
  *
- * Update placeholder values (marked with TODO comments) and drop edited off-piste
- * MP4/WebM files into assets/videos/ (or paste YouTube/Vimeo/Google Drive URLs)
- * before publishing to GitHub Pages.
+ * The site itself IS the application — drop edited off-piste MP4/WebM cuts
+ * and your 1–3 minute intro video into assets/videos/ (or paste YouTube/Vimeo URLs)
+ * and update any personal fields below before publishing to GitHub Pages.
  */
 window.UA_APPLICATION_DATA = {
   meta: {
     publication: "Unofficial Alpine",
     tagline: "The Unofficial Voice of Alpine Meadows",
     blogUrl: "https://unofficialalpine.com",
-    recipientName: "Mark Fisher",
-    // TODO: Add Mark Fisher's Unofficial Alpine email address before sending via mailto:
-    recipientEmail: "",
-    emailSubject: "UA Intern Application — Oscar Medina (Bear)",
     homeMountain: "Alpine Meadows",
+    founded: "Est. 1961",
     summitElevation: "8,637 FT",
     baseElevation: "6,835 FT",
     seasonLabel: "2026–27 Season"
   },
 
-  intro: {
-    headline: "Ski Blog Internship Application",
-    lead: "Love skiing? Have something to say about it? Want to be part of the unofficial voice of Alpine Meadows and Palisades Tahoe? We’d like to hear from you.",
-    body: "Unofficial Alpine is looking for enthusiastic ski-minded interns to contribute to our independent ski blog. We’re interested in people who love the mountains, have a sense of humor, enjoy telling stories, and want to share their perspective on skiing and mountain life."
+  hero: {
+    notchLabel: "Unofficial Alpine Internship",
+    title: "Oscar Medina (“Ski Bear”)",
+    subtitle: "Home Mountain: Alpine Meadows · 8,637 FT · Summit Six, Scott & Sherwood",
+    lead: "Love skiing? Have something to say about it? Want to be part of the unofficial voice of Alpine Meadows? Here is my living application, straight from the mountain.",
+    ctaLabel: "Watch Off-Piste Reel",
+    ctaHref: "#show-us",
+    backdropImage: "assets/images/alpine-hero-plate.jpg",
+    backdropAlt: "Oscar Medina (Ski Bear) carving a steep sunlit chute at Alpine Meadows beneath Ward Peak and Sierra pines under a bluebird Tahoe sky"
   },
 
   aboutYou: {
-    name: "Oscar Medina (Bear)",
+    sectionTitle: "About You",
+    sectionSubtitle: "The human behind the goggles, known around the lifts as Ski Bear.",
+    name: "Oscar Medina",
+    skiName: "Ski Bear",
     handles: "@DevOpsOscar · @sharepointoscar",
-    // TODO: Fill in your preferred email address for Mark to reply to
-    email: "",
-    // TODO: Fill in your mobile number for mountain-day coordination
-    phone: "",
-    schoolCollege: "Academy of Art University, San Francisco (Digital Arts & Visual Foundation)",
-    yearMajor: "Alumnus · Digital Arts, Visual Storytelling & Hands-On Principal Architect (34+ yrs)",
     homeBase: "Lake Tahoe & California",
+    schoolCollege: "Academy of Art University, San Francisco (Digital Arts & Visual Foundation)",
+    background: "Alumnus · Visual Storytelling, Photography, Published Author & Hands-On Principal Architect (34+ yrs)",
+    bioLead:
+      "Around the lifts and in my ski life, people know me as Ski Bear. I started out studying digital arts and visual storytelling in San Francisco before spending three-plus decades building complex systems, publishing four books, and chasing Sierra storm cycles every chance I get.",
+    bioBody:
+      "Unofficial Alpine has been my go-to morning read for real Alpine Meadows conditions since long before corporate rebrands arrived. I’m not applying to pad a resume; I’m applying because Alpine Meadows is where my head clears, my family skis, and where the best mountain stories still live.",
     portrait: "assets/images/oscar-portrait.jpg",
-    portraitAlt: "Oscar Medina on the chairlift wearing a white KASK helmet with mirrored visor reflecting the sunny snow slope and Sierra pines",
-    aboutMeUrl: "https://sharepointoscar.github.io/about-me/#beyond",
-    xUrl: "https://x.com/DevOpsOscar"
+    portraitAlt: "Oscar Medina (Ski Bear) riding an Alpine Meadows chairlift wearing a white KASK helmet with mirrored visor reflecting the sunny snow slope and Sierra pines",
+    links: [
+      { label: "About Me (Beyond Tech)", url: "https://sharepointoscar.github.io/about-me/#beyond" },
+      { label: "X · @DevOpsOscar", url: "https://x.com/DevOpsOscar" },
+      { label: "Unofficial Alpine", url: "https://unofficialalpine.com" }
+    ]
   },
 
   skiLife: {
-    // TODO: Replace with your exact years skiing (e.g., "20+ seasons chasing Sierra snow")
-    yearsSkiing: "",
-    typicalSkiLocation:
-      "Alpine Meadows is home mountain — Summit Six, Scott Chair, Sherwood, Lakeview, and steep chutes off the Alpine ridgeline.",
-    // TODO: Replace with your typical days per season at Alpine Meadows (e.g., "35–45+ days per season out of our Tahoe home")
-    alpineFrequency: "",
+    sectionTitle: "Your Ski Life",
+    sectionSubtitle: "Home mountain, favorite lifts, and why Alpine Meadows still has no equal in Tahoe.",
+    questions: [
+      {
+        prompt: "How long have you been skiing?",
+        answer:
+          "Over two decades of chasing Sierra snow, from crisp bluebird corn days in April to waist-deep Pacific storm cycles when the road up Alpine Meadows Road feels like its own expedition."
+      },
+      {
+        prompt: "Where do you typically ski?",
+        answer:
+          "Alpine Meadows is home mountain: Summit Six, Scott Chair, Roundhouse, Lakeview, Sherwood Bowl, and the steep off-piste chutes and traverses across the Alpine ridgeline."
+      },
+      {
+        prompt: "How often do you ski at Alpine Meadows?",
+        answer:
+          "All season long out of our Tahoe ski home, from early-season first turns in November through late-spring corn laps, prioritizing mid-week storm mornings and bell-to-bell weekends on the Alpine side."
+      }
+    ],
+    loveMostPrompt: "What do you love most about skiing?",
     loveMost:
-      "Chasing steep Sierra chutes under a bluebird sky, linking high-speed Summit-to-Base laps before the crowds wake up, and the fiercely independent, zero-ego community on the Alpine Meadows deck. Walking through the door to Thanksgiving dinner after a 51.1 mph morning at Alpine — and still getting outrun by the Alpine Meadows patrol dog — sums up why there is nowhere else I’d rather ski.",
-    telemetry: {
-      headline: "Fastest Laps — Two Seasons, Two Lines at Alpine Meadows",
-      summary:
-        "Same summit, same base, two seasons apart, two different lines. 2023 wins on the clock (2:01). 2024 wins the drag race (28.8 s @ 65 mph).",
-      posterImage: "assets/images/fastest-laps.jpg",
-      posterAlt:
-        "Fastest Laps GPS telemetry infographic comparing 2023 Strava and 2024 Slopes top-to-base ski runs at Alpine Meadows alongside Oscar's gated-manual Audi R8",
-      stats: [
-        { value: "64.7 mph", label: "2024 Slopes Top Speed" },
-        { value: "2:01", label: "2023 Top-to-Base (1,561 ft)" },
-        { value: "28.8 s", label: "2024 Quarter Mile @ 65 mph" },
-        { value: "51.1 mph", label: "Nov 2026 Early-Season Lap" }
-      ],
-      note: "GPS tracks recorded on Strava (Feb 17, 2023) and Slopes (Jan 23, 2024) at Alpine Meadows."
+      "Stepping onto the snow early under a deep Sierra bluebird sky, reading wind transport and chalk along the upper ridgelines, dropping quiet off-piste chutes with good rhythm, and soaking in the fiercely independent, zero-ego community on the Alpine Meadows deck. Walking through the door to Thanksgiving dinner after an early-season morning at Alpine, and watching the Alpine Meadows patrol dog steal the show in the base area, sums up why there is nowhere else I’d rather spend winter.",
+    trailMap: {
+      title: "Ski Bear’s Alpine Meadows Map",
+      subtitle: "Click any zone on Alpine Meadows to read my real on-hill notes from Ward Peak down to the Base Lodge.",
+      image: "assets/images/alpine-meadows-trail-map.jpg",
+      alt: "Vintage hand-painted trail map of Alpine Meadows showing Ward Peak, Summit Six, Alpine Bowl, Roundhouse, Scott Peak, Scott Chair, Lakeview, Sherwood Bowl, and the Base Lodge",
+      zones: [
+        {
+          id: "ward-peak",
+          label: "Ward Peak · 8,637 FT",
+          lift: "Summit Six & High Traverse",
+          x: 64,
+          y: 22,
+          terrain: "Steep Bowls, Cornices & Off-Piste Chutes",
+          note: "The heartbeat of Alpine Meadows. Watching patrol work the upper ridge after a storm cycle and stepping out onto the High Traverse into Wolverine, Beaver, or Estelle Bowl is pure Sierra magic."
+        },
+        {
+          id: "alpine-bowl",
+          label: "Alpine Bowl & Roundhouse",
+          lift: "Summit Six / Roundhouse Express",
+          x: 50,
+          y: 46,
+          terrain: "Classic Frontside Amphitheater",
+          note: "My daily barometer for snow quality, wind loading, and visibility. Great place to shoot crisp morning storm stills and check how the surface is setting up before heading deeper off-piste."
+        },
+        {
+          id: "scott-peak",
+          label: "Scott Peak · 8,289 FT",
+          lift: "Scott Chair",
+          x: 20,
+          y: 40,
+          terrain: "Chutes, Glades & Quiet Ridgelines",
+          note: "Old-school Alpine soul. Tighter chutes, tree pockets that hold soft snow long after the frontside gets tracked, and some of the best candid chairlift conversations on the hill."
+        },
+        {
+          id: "sherwood",
+          label: "Sherwood & Lakeview",
+          lift: "Lakeview / Sherwood Express",
+          x: 33,
+          y: 21,
+          terrain: "South-Facing Bowls & Spring Corn",
+          note: "When the sun warms the backside in March and April, dropping over Lakeview into Sherwood Bowl for velvet spring corn feels like having a private Sierra valley to yourself."
+        },
+        {
+          id: "base-lodge",
+          label: "Alpine Base Lodge · 6,835 FT",
+          lift: "The Deck & Morning Roll Call",
+          x: 56,
+          y: 79,
+          terrain: "Independent Alpine Culture",
+          note: "Zero velvet ropes and zero resort pretension: just locals comparing snow notes on the sun deck, boots clacking on the stairs, and the spirit Unofficial Alpine has captured since 2008."
+        }
+      ]
     },
     gallery: [
       {
         id: "chute",
         image: "assets/images/skiing-chute.jpg",
-        alt: "Oscar Medina carving a steep sunlit alpine chute in a rust-orange jacket and red skis under a deep cobalt Sierra sky",
+        alt: "Ski Bear carving a steep sunlit alpine chute in a rust-orange jacket and red skis under a deep bluebird Sierra sky",
         title: "Steep Chutes Under Bluebird Sierra Sky",
-        caption: "Pointing them down steep sunlit chalk on the Alpine side — where high-altitude focus meets pure mountain flow.",
-        location: "Alpine Meadows · Steep Pitch"
+        caption: "Pointing them down steep sunlit chalk on the Alpine side — high-altitude focus, clean fall-line rhythm, and pure Sierra joy.",
+        location: "Alpine Meadows · Steep Off-Piste"
       },
       {
         id: "steeze",
         image: "assets/images/skiing-steeze.jpg",
-        alt: "Oscar Medina catching mid-air on skis in cobalt blue pants above a snowy run framed by tall pines and a chairlift",
+        alt: "Ski Bear catching mid-air on skis in cobalt blue pants above a snowy run framed by tall Sierra pines and a classic chairlift",
         title: "Working on the Steeze",
-        caption: "Air under the chairlift with Sierra pines in the backdrop — proof that skiing is equal parts precision and not taking yourself too seriously.",
+        caption: "Air under the chairlift with Sierra pines in the backdrop — proof that skiing is equal parts craft and never taking yourself too seriously.",
         location: "Sierra Winter · Under the Chairs"
       },
       {
         id: "lift",
         image: "assets/images/oscar-portrait.jpg",
-        alt: "Oscar Medina riding an Alpine chairlift with the sunlit snow run reflected in his mirrored visor",
+        alt: "Ski Bear riding an Alpine Meadows chairlift with the sunlit snow run reflected in his mirrored visor",
         title: "Chairlift Dispatch Ready",
-        caption: "Phone out on the ride up, eyes on wind transport, snow quality, and lift lines — ready to send quick field notes straight to Unofficial Alpine.",
+        caption: "Eyes on wind transport, snow quality, and lift lines on the ride up — ready to file quick, honest mountain notes straight for Unofficial Alpine.",
         location: "Alpine Meadows · Morning Lift"
       }
     ]
   },
 
   creativeSide: {
+    sectionTitle: "Your Creative Side",
+    sectionSubtitle: "Every box Mark listed fits how I already explore, photograph, film, and write about mountain life.",
+    interestsHeading: "Which areas interest you?",
     interests: [
-      {
-        id: "writing",
-        label: "Writing ski reports and blog posts",
-        checked: true
-      },
-      {
-        id: "photography",
-        label: "Photography",
-        checked: true
-      },
-      {
-        id: "video",
-        label: "Video production and editing",
-        checked: true
-      },
-      {
-        id: "social",
-        label: "Social media",
-        checked: true
-      },
-      {
-        id: "culture",
-        label: "Ski culture, humor and storytelling",
-        checked: true
-      },
-      {
-        id: "weather",
-        label: "Weather, snow science and mountain conditions",
-        checked: true
-      },
+      { id: "writing", label: "Writing ski reports and blog posts" },
+      { id: "photography", label: "Photography" },
+      { id: "video", label: "Video production and editing" },
+      { id: "social", label: "Social media" },
+      { id: "culture", label: "Ski culture, humor and storytelling" },
+      { id: "weather", label: "Weather, snow science and mountain conditions" },
       {
         id: "other",
-        label: "Other",
-        checked: true,
-        isOther: true,
-        otherValue: "GPS run telemetry graphics, trail-condition field notes & interactive web storytelling"
+        label: "Other — Illustrated trail stories, snowpack field notes & interactive web storytelling"
       }
     ],
+    experienceHeading: "Have you written, photographed, filmed, or created content before? Tell us about it.",
     experience:
-      "Visual storytelling has been part of my DNA since my art-school days at the Academy of Art University in San Francisco. I’ve written four published books, delivered 91+ live talks worldwide, designed custom GPS ski telemetry posters (like Fastest Laps), shot action stills and off-piste ski edits around Tahoe, and built interactive web experiences — including this application. Whether it’s a punchy storm-day photo dispatch, a 60-second off-piste clip, or a humorous mountain observation from the Summit lift line, I know how to ship stories people actually enjoy reading and sharing.",
+      "Visual storytelling has been part of my DNA since my art-school days at the Academy of Art University in San Francisco. I’ve written four published books, delivered 91+ live talks worldwide, shot on-mountain photography and off-piste ski edits around Tahoe, and built bespoke web storytelling experiences — including this application. Whether it’s an honest storm-day photo report, a tight off-piste clip from the Alpine ridge, or a funny observation from the Summit Six line, I love crafting stories skiers actually enjoy reading and sharing.",
     highlights: [
       {
-        metric: "4 Books",
-        detail: "Published author (Apress, Manning, Wrox) — comfortable turning complex observations into crisp, readable prose."
+        metric: "4 Published Books",
+        detail: "Author with Apress, Manning, and Wrox — comfortable turning technical or weather/snow observations into crisp, readable plain English."
       },
       {
-        metric: "Art School + Visual Craft",
-        detail: "Trained in visual composition & digital arts in San Francisco; designs custom telemetry graphics and ski posters."
+        metric: "Art School Visual Craft",
+        detail: "Trained in digital arts & composition in San Francisco — bringing vintage ski-editorial taste to photography, graphics, and layouts."
       },
       {
-        metric: "Live Mountain Media",
-        detail: "Regularly shoots on-mountain photography, POV/follow-cam off-piste video, and rapid Tahoe dispatches on X (@DevOpsOscar)."
+        metric: "On-Hill Photo & Video",
+        detail: "Shoots real on-mountain stills, POV and follow-cam off-piste skiing clips, and live Tahoe mountain dispatches on X (@DevOpsOscar)."
       }
     ]
   },
 
   showUs: {
+    sectionTitle: "Show Us What You’ve Got!",
+    sectionSubtitle: "My off-piste skiing video reel and 1–3 minute Unofficial Alpine intro, embedded right here inside the application.",
     requirementNote:
-      "Mark’s requirement for UA Interns: real off-piste skiing footage alongside the 1–3 minute intro video. Drop finished MP4/WebM cuts into assets/videos/ or paste a shareable URL below.",
+      "Mark’s requirement for UA Interns: real off-piste skiing footage alongside the 1–3 minute intro video. All clips play directly inside this page.",
     offPisteClips: [
       {
         id: "offpiste-1",
         title: "Off-Piste Edit 01 — Steep Chutes & Alpine Terrain",
         terrain: "Alpine Meadows · Off-Piste / Steep Chutes",
         duration: "0:45 – 1:15",
-        // TODO: Set to "assets/videos/offpiste-chutes.mp4" or a YouTube/Vimeo/Drive link once edited from Mac footage
+        // Drop MP4/WebM in assets/videos/ (e.g. "assets/videos/offpiste-chutes.mp4") or set a YouTube/Vimeo URL
         videoUrl: "",
         posterImage: "assets/images/skiing-chute.jpg",
         description:
-          "Primary off-piste skiing reel cut from local Mac footage — showing steep pitch control, variable Sierra snow, and clean fall-line skiing on the Alpine side."
+          "Primary off-piste reel cut from my Alpine Meadows footage — steep pitch control, variable Sierra snow, and clean fall-line skiing on the Alpine side."
       },
       {
         id: "offpiste-2",
         title: "Off-Piste Edit 02 — Storm Cycle & Trees",
         terrain: "Alpine Meadows · Powder & Glades",
         duration: "0:30 – 1:00",
-        // TODO: Set to "assets/videos/offpiste-storm.mp4" or a shareable link
         videoUrl: "",
         posterImage: "assets/images/skiing-steeze.jpg",
         description:
-          "Off-piste storm-day turns, natural hits, and mountain atmosphere from early-morning laps."
+          "Storm-day turns, tree pockets off Scott Chair, natural hits, and the joy of early-morning Sierra snow."
       },
       {
         id: "offpiste-3",
         title: "Off-Piste Edit 03 — Spring Corn & Ridgeline Traverse",
-        terrain: "Alpine Meadows · High Traverse & Bowls",
+        terrain: "Alpine Meadows · High Traverse & Sherwood",
         duration: "0:30 – 1:00",
-        // TODO: Set to "assets/videos/offpiste-bowls.mp4" or a shareable link
         videoUrl: "",
         posterImage: "assets/images/oscar-portrait.jpg",
         description:
-          "High-elevation traverses, wide-open bowl turns, and the spring Alpine Meadows experience."
+          "High-elevation traverses, wide-open bowl turns, and the unmistakable spring Alpine Meadows experience."
       }
     ],
     introVideo: {
+      title: "1–3 Minute Intro Video — Meet Ski Bear",
       prompt:
         "Share a short video (1–3 minutes) introducing yourself, telling us why you love skiing, or showing us something you think belongs on Unofficial Alpine.",
-      helper: "YouTube, Vimeo, Google Drive, or a local MP4 path (assets/videos/intro.mp4).",
-      // TODO: Paste your 1–3 minute intro video URL or local path (e.g., "assets/videos/ua-intro.mp4")
-      videoUrl: ""
+      posterImage: "assets/images/oscar-portrait.jpg",
+      // Drop local MP4 in assets/videos/ua-intro.mp4 or paste YouTube/Vimeo embed link
+      videoUrl: "",
+      standbyNote:
+        "Intro video slot wired directly into this page — drop assets/videos/ua-intro.mp4 (or paste a YouTube/Vimeo URL in data/application-data.js) for instant inline playback."
     }
   },
 
   finalQuestion: {
+    sectionTitle: "The Final Question",
     question: "Why should Unofficial Alpine pick you as an intern?",
     paragraphs: [
-      "First: Alpine Meadows isn’t a weekend novelty for me — it’s my home mountain. I ski it early season through spring corn, pay close attention to wind, snowpack, and lift operations, and genuinely care about preserving the independent, laid-back Alpine Meadows culture that Unofficial Alpine has championed since 2008.",
-      "Second: I actually follow through and ship. Between photography, off-piste video edits, custom GPS telemetry breakdowns, and plain-English storytelling with a healthy sense of humor, I can hand Mark clean, publish-ready photos, clips, and mountain reports straight from the hill — zero corporate PR speak, zero drama.",
-      "Third: there’s a personal detail I love sharing with fellow Alpine regulars — the classic circular Alpine Meadows logo literally holds the first initials of my whole family: A for my daughter Adriana, M for my wife Marisa, and the O circle framing it all for Oscar. That mountain has our family’s initials baked right into its emblem.",
-      "Finally: anyone willing to build an Alpine Meadows–branded interactive site instead of replying to a blank text form clearly has the right mix of enthusiasm, creativity, and appreciation for the glorious absurdities of ski life."
+      "First, Alpine Meadows isn’t a weekend novelty for me; it is home. I ski it from early-season turns through spring corn, pay close attention to wind, snowpack, and lift operations, and genuinely care about preserving the independent, laid-back Alpine Meadows culture Unofficial Alpine has championed since 2008.",
+      "Second, I show up, follow through, and ship. Between mountain photography, off-piste video edits, weather and terrain field notes, and plain-English storytelling with a healthy sense of humor, I can hand Mark clean, publish-ready photos, clips, and reports straight from the hill with zero corporate resort PR speak.",
+      "Finally, anyone who builds a custom vintage Alpine Meadows website just to apply for an independent ski blog clearly brings the right blend of obsession, creativity, and appreciation for the glorious absurdities of ski life."
     ],
     logoStory: {
-      title: "A Cool Detail for Mark: A · M · O",
-      intro: "The classic Alpine Meadows circular logo carries the first initials of my daughter, my wife, and me — hidden right in plain sight.",
+      title: "Hidden in the Logo: A\u00A0·\u00A0M\u00A0·\u00A0O",
+      summary:
+        "My favorite Alpine Meadows coincidence: the classic circular Alpine Meadows logo holds the first initial of every member of my family right in plain sight (A for my daughter Adriana, M for my wife Marisa, and the O circle framing it all for Oscar).",
       initials: [
-        {
-          id: "a",
-          letter: "A",
-          name: "Adriana",
-          role: "Daughter",
-          note: "The bold A climbing toward the summit peak — for my daughter, Adriana."
-        },
-        {
-          id: "m",
-          letter: "M",
-          name: "Marisa",
-          role: "Wife",
-          note: "The sweeping M mountain ridges anchoring the base — for my wife, Marisa."
-        },
-        {
-          id: "o",
-          letter: "O",
-          name: "Oscar",
-          role: "Me (Bear)",
-          note: "The O circle holding the whole mountain together — for Oscar. A · M · O."
-        }
+        { letter: "A", name: "Adriana", role: "Daughter" },
+        { letter: "M", name: "Marisa", role: "Wife" },
+        { letter: "O", name: "Oscar", role: "Ski Bear" }
       ]
     },
-    closingNote:
-      "We’re looking for enthusiasm, creativity, mountain knowledge, and a healthy appreciation for the absurdities of ski life. Previous professional experience is not required."
+    closingQuote:
+      "“We’re looking for enthusiasm, creativity, mountain knowledge, and a healthy appreciation for the absurdities of ski life. Previous professional experience is not required.”",
+    signoff: "— Oscar Medina (“Ski Bear”) · Alpine Meadows, Lake Tahoe"
   }
 };

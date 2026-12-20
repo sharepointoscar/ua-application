@@ -1,432 +1,421 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Unofficial Alpine — Ski Blog Internship Application | Oscar Medina (Bear)</title>
-  <meta name="description" content="Interactive Ski Blog Internship Application for Unofficial Alpine (unofficialalpine.com), crafted in classic Alpine Meadows style by Oscar Medina (Bear)." />
-  <meta property="og:title" content="Unofficial Alpine — Ski Blog Internship Application" />
-  <meta property="og:description" content="Oscar Medina (Bear)'s interactive Alpine Meadows internship dossier, GPS telemetry, photography, and off-piste ski video reel for Unofficial Alpine." />
-  <meta property="og:type" content="website" />
-  <link rel="icon" type="image/png" href="assets/images/alpine-meadows-mark.png" />
-  <link rel="stylesheet" href="css/styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unofficial Alpine — Ski Blog Internship Application · Oscar Medina (“Ski Bear”)</title>
+  <meta name="description" content="Oscar Medina (“Ski Bear”) — living Unofficial Alpine Ski Blog Internship application built around classic Alpine Meadows mountain culture, photography, off-piste skiing video, and storytelling.">
+  <link rel="icon" type="image/png" href="assets/images/alpine-meadows-mark.png">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to application</a>
+  <a class="skip-link" href="#about-you">Skip to application</a>
 
-  <!-- STICKY ALPINE MEADOWS PASS NAVIGATION -->
-  <header class="site-header" id="siteHeader">
-    <div class="container header-inner">
-      <a class="brand-lockup" href="#top" aria-label="Unofficial Alpine — Alpine Meadows Home">
-        <span class="brand-mark-badge">
-          <img class="alpine-mark" src="assets/images/alpine-meadows-mark.png" alt="Alpine Meadows AM emblem" width="40" height="40" />
-        </span>
-        <span class="brand-text">
-          <span class="brand-name">UNOFFICIAL ALPINE</span>
-          <span class="brand-sub">Alpine Meadows · Est. 2008</span>
-        </span>
+  <!-- Top Vintage Mountain Navigation Bar -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="hanging-badge" href="#top" aria-label="Alpine Meadows Est. 1961 — Return to top">
+        <img
+          src="assets/images/alpine-meadows-mark.png"
+          alt="Official circular Alpine Meadows AM logo"
+          class="hanging-badge-mark"
+          width="78"
+          height="78"
+        >
+        <span class="hanging-badge-name">Alpine Meadows</span>
+        <span class="hanging-badge-est">Est. 1961</span>
       </a>
 
-      <nav class="primary-nav" aria-label="Application sections">
-        <a href="#about-you">1. About</a>
-        <a href="#ski-life">2. Ski Life</a>
-        <a href="#creative-side">3. Creative</a>
-        <a href="#show-us">4. Video Reel</a>
-        <a href="#final-question">5. Final Q</a>
-        <a href="#submit-application" class="nav-cta">Submit</a>
+      <nav class="main-nav" aria-label="Application sections">
+        <a href="#about-you" class="nav-link"><span class="nav-num">01</span> About</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#ski-life" class="nav-link"><span class="nav-num">02</span> Ski Life</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#creative-side" class="nav-link"><span class="nav-num">03</span> Creative</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#show-us" class="nav-link"><span class="nav-num">04</span> Video Reel</a>
+        <span class="nav-sep" aria-hidden="true"></span>
+        <a href="#final-question" class="nav-link"><span class="nav-num">05</span> Why Ski Bear</a>
       </nav>
 
-      <div class="header-controls">
-        <button type="button" class="btn btn-outline-light btn-sm" id="toggleEditModeBtn" aria-pressed="false">
-          <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9" /><path d="M16.5 3.5a2.12 2.12 0 1 1 3 3L7 19l-4 1 1-4Z" /></svg>
-          <span>Edit Answers</span>
-        </button>
-        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Open section menu" aria-expanded="false" aria-controls="mobileNav">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
-        </button>
-      </div>
+      <button
+        type="button"
+        class="mobile-nav-toggle"
+        id="mobileNavToggle"
+        aria-expanded="false"
+        aria-controls="mobileNavDrawer"
+        aria-label="Toggle section navigation"
+      >
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5H17M3 10H17M3 15H17" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+        </svg>
+        <span>Sections</span>
+      </button>
     </div>
 
-    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile section menu" hidden>
-      <div class="container mobile-nav-inner">
-        <a href="#about-you">1. About You</a>
-        <a href="#ski-life">2. Your Ski Life</a>
-        <a href="#creative-side">3. Your Creative Side</a>
-        <a href="#show-us">4. Show Us What You’ve Got!</a>
-        <a href="#final-question">5. The Final Question</a>
-        <a href="#submit-application">Submit Your Application</a>
-      </div>
-    </nav>
+    <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
+      <a href="#about-you" class="mobile-nav-link">01 · About You</a>
+      <a href="#ski-life" class="mobile-nav-link">02 · Your Ski Life</a>
+      <a href="#creative-side" class="mobile-nav-link">03 · Your Creative Side</a>
+      <a href="#show-us" class="mobile-nav-link">04 · Off-Piste &amp; Intro Video</a>
+      <a href="#final-question" class="mobile-nav-link">05 · Why Pick Ski Bear</a>
+    </div>
   </header>
 
-  <!-- EDIT MODE BANNER (hidden until Edit Answers toggled) -->
-  <div class="edit-toolbar" id="editToolbar" hidden>
-    <div class="container edit-toolbar-inner">
-      <p class="edit-toolbar-msg">
-        <strong>Editing active:</strong> Changes save automatically to your browser and update the compiled email immediately.
-      </p>
-      <div class="edit-toolbar-actions">
-        <button type="button" class="btn btn-sm btn-gold" id="copyConfigBtn">Copy Updated data/application-data.js</button>
-        <button type="button" class="btn btn-sm btn-outline-light" id="resetEditsBtn">Reset Defaults</button>
-        <button type="button" class="btn btn-sm btn-outline-light" id="doneEditBtn">Done Editing</button>
+  <main>
+    <!-- Full-Bleed Vintage Kodachrome Alpine Meadows Hero -->
+    <section class="hero-stage" aria-labelledby="hero-title">
+      <div class="hero-notch" aria-label="Unofficial Alpine Internship">
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+          <polygon points="6,1 7.45,4.35 11,4.65 8.25,7 9.1,10.5 6,8.6 2.9,10.5 3.75,7 1,4.65 4.55,4.35"/>
+        </svg>
+        <span id="heroNotchLabel">Unofficial Alpine Internship</span>
+        <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
+          <polygon points="6,1 7.45,4.35 11,4.65 8.25,7 9.1,10.5 6,8.6 2.9,10.5 3.75,7 1,4.65 4.55,4.35"/>
+        </svg>
       </div>
-    </div>
-  </div>
 
-  <main id="main-content">
-    <!-- FULL-BLEED CLASSIC ALPINE MEADOWS HERO POSTER -->
-    <section class="hero-band" id="top">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="hero-crest">
-            <div class="hero-logo-plate">
-              <img class="alpine-logo-img" src="assets/images/alpine-meadows-logo.png" alt="Alpine Meadows official logo" width="96" height="96" />
-            </div>
-            <div class="crest-meta">
-              <span class="crest-mountain">ALPINE MEADOWS · LAKE TAHOE</span>
-              <span class="crest-elev tabular-nums">SUMMIT 8,637 FT · BASE 6,835 FT · 2026–27</span>
-            </div>
-          </div>
+      <img
+        id="heroBackdropImg"
+        src="assets/images/alpine-hero-plate.jpg"
+        alt="Oscar Medina (Ski Bear) carving a steep sunlit chute at Alpine Meadows beneath Ward Peak and Sierra pines under a bluebird Tahoe sky"
+        class="hero-backdrop-img"
+      >
+      <div class="hero-scrim" aria-hidden="true"></div>
 
-          <h1 class="hero-title">
-            UNOFFICIAL ALPINE
-            <span class="hero-subtitle">Ski Blog Internship Application</span>
-          </h1>
-
-          <p class="hero-lead" id="heroLead"></p>
-          <p class="hero-body" id="heroBody"></p>
-
-          <div class="hero-actions">
-            <a href="#show-us" class="btn btn-gold">
-              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3" /></svg>
-              <span>Watch Off-Piste &amp; Intro Reel</span>
-            </a>
-            <a href="#submit-application" class="btn btn-outline-light">
-              <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
-              <span>Submit to Mark Fisher</span>
-            </a>
-          </div>
-
-          <div class="readiness-strip" id="readinessStrip" aria-live="polite"></div>
+      <div class="hero-content">
+        <h1 id="hero-title" class="hero-title">Oscar Medina (“Ski Bear”)</h1>
+        <p id="heroSubtitle" class="hero-subtitle">
+          Home Mountain: Alpine Meadows · 8,637 FT · Summit Six, Scott &amp; Sherwood
+        </p>
+        <div class="hero-actions">
+          <a href="#show-us" id="heroPrimaryCta" class="btn-rust">Watch Off-Piste Reel</a>
         </div>
+      </div>
+    </section>
 
-        <figure class="hero-plate">
-          <button type="button" class="photo-trigger hero-photo-btn" data-lightbox="assets/images/skiing-chute.jpg" data-caption="Oscar Medina (Bear) carving a steep sunlit Sierra chute under bluebird sky — Alpine Meadows home terrain.">
-            <img src="assets/images/skiing-chute.jpg" alt="Oscar Medina carving a steep sunlit alpine chute in a rust-orange jacket and red skis under a deep cobalt Sierra sky" width="800" height="1067" />
-          </button>
-          <figcaption class="hero-pass-bar">
-            <div class="pass-bar-item">
-              <span class="pass-label">APPLICANT</span>
-              <span class="pass-val">Oscar Medina (Bear)</span>
-            </div>
-            <div class="pass-bar-item">
-              <span class="pass-label">HOME MOUNTAIN</span>
-              <span class="pass-val">Alpine Meadows</span>
-            </div>
-            <div class="pass-bar-item">
-              <span class="pass-label">TOP SPEED</span>
-              <span class="pass-val tabular-nums">64.7 MPH</span>
-            </div>
-            <div class="pass-bar-item">
-              <span class="pass-label">TOP-TO-BASE</span>
-              <span class="pass-val tabular-nums">2:01</span>
-            </div>
-          </figcaption>
-        </figure>
+    <!-- 5-Tile Moment Skis Edge-to-Edge Editorial Proof Strip -->
+    <section class="proof-strip" aria-label="Application visual highlights">
+      <a href="#about-you" class="proof-tile proof-tile--photo">
+        <img
+          src="assets/images/oscar-portrait.jpg"
+          alt="Ski Bear on an Alpine Meadows chairlift wearing a white KASK helmet with mirrored visor"
+          loading="eager"
+        >
+        <span class="proof-tile-label">Meet Ski Bear</span>
+      </a>
+
+      <a href="#ski-life" class="proof-tile proof-tile--olive">
+        <svg class="proof-topo" viewBox="0 0 320 220" fill="none" aria-hidden="true">
+          <path d="M-10 175 C55 150, 95 118, 155 130 C215 142, 260 95, 330 112" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+          <path d="M-10 195 C65 170, 115 145, 175 154 C235 163, 275 128, 330 142" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+          <path d="M-10 152 C45 128, 88 92, 145 104 C202 116, 250 74, 330 88" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
+        </svg>
+        <span class="proof-olive-big">Alpine Meadows</span>
+        <span class="proof-olive-sub">Home Mountain · 8,637 FT · Summit Six, Scott &amp; Sherwood</span>
+      </a>
+
+      <a href="#creative-side" class="proof-tile proof-tile--photo">
+        <img
+          src="assets/images/skiing-steeze.jpg"
+          alt="Ski Bear catching mid-air under a chairlift framed by Sierra pines"
+          loading="eager"
+        >
+        <span class="proof-tile-label">Photo, Video &amp; Stories</span>
+      </a>
+
+      <a href="#final-question" class="proof-tile proof-tile--seal">
+        <div class="proof-seal-media">
+          <img
+            src="assets/images/amo-vintage-seal.jpg"
+            alt="Vintage Alpine Meadows Est. 1961 olive letterpress seal reading A · M · O for Adriana, Marisa, and Oscar"
+            loading="eager"
+          >
+        </div>
+        <span class="proof-tile-label proof-tile-label--light">The A·M·O Family Detail</span>
+      </a>
+
+      <a href="#alpine-map" class="proof-tile proof-tile--map">
+        <img
+          src="assets/images/alpine-meadows-trail-map.jpg"
+          alt="Vintage hand-painted trail map of Alpine Meadows showing Ward Peak, Scott Peak, Summit Six, and Alpine Bowl"
+          loading="eager"
+        >
+        <span class="proof-tile-label">Interactive Alpine Map</span>
+      </a>
+    </section>
+
+    <!-- Editorial Application Lead Strip -->
+    <section class="intro-dispatch" aria-label="Unofficial Alpine internship overview">
+      <div class="container intro-dispatch-inner">
+        <div class="intro-crest">
+          <img
+            src="assets/images/alpine-meadows-logo.png"
+            alt="Official Alpine Meadows logo and wordmark"
+            width="92"
+            height="92"
+            loading="lazy"
+          >
+        </div>
+        <div class="intro-copy">
+          <p class="intro-lead" id="introLead">
+            Love skiing? Have something to say about it? Want to be part of the unofficial voice of Alpine Meadows? Here is my living application, straight from the mountain.
+          </p>
+          <p class="intro-note">
+            No forms to submit and no corporate cover letter. Every answer to Mark’s five questions, my Alpine Meadows terrain notes, photography, and embedded off-piste video reel live right here on this page.
+          </p>
+        </div>
       </div>
     </section>
 
     <!-- SECTION 1: ABOUT YOU -->
-    <section class="app-section section-snow" id="about-you">
+    <section class="app-section section-paper" id="about-you" aria-labelledby="heading-about">
       <div class="container">
-        <header class="section-head">
-          <h2 class="section-title">1. About You</h2>
-          <p class="section-intro">Applicant profile and mountain contact sheet for Mark Fisher.</p>
+        <header class="section-header">
+          <h2 id="heading-about" class="section-title"><span class="section-index">01</span> About You</h2>
+          <p class="section-subtitle" id="aboutSubtitle">The human behind the goggles, known around the lifts as Ski Bear.</p>
         </header>
 
-        <div class="dossier-layout">
-          <figure class="portrait-frame">
-            <button type="button" class="photo-trigger" data-lightbox="assets/images/oscar-portrait.jpg" data-caption="Chairlift perspective — Oscar Medina (Bear) at Alpine Meadows.">
-              <img id="applicantPortrait" src="assets/images/oscar-portrait.jpg" alt="Oscar Medina on the chairlift wearing a white KASK helmet with mirrored visor reflecting the sunny snow slope and Sierra pines" width="400" height="400" loading="lazy" />
-            </button>
+        <div class="about-grid">
+          <figure class="portrait-plate">
+            <img
+              id="aboutPortrait"
+              src="assets/images/oscar-portrait.jpg"
+              alt="Oscar Medina (Ski Bear) riding an Alpine Meadows chairlift wearing a white KASK helmet with mirrored visor reflecting the sunny snow slope and Sierra pines"
+              loading="lazy"
+            >
             <figcaption class="portrait-caption">
-              <strong id="portraitName">Oscar Medina (Bear)</strong>
-              <span id="portraitHandles">@DevOpsOscar · @sharepointoscar</span>
-              <div class="portrait-links">
-                <a id="aboutMeLink" href="https://sharepointoscar.github.io/about-me/#beyond" target="_blank" rel="noopener noreferrer">
-                  about-me/#beyond
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /><polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" /></svg>
-                </a>
-                <a id="xProfileLink" href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">
-                  @DevOpsOscar
-                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /><polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" /></svg>
-                </a>
-              </div>
+              <strong>Oscar Medina (“Ski Bear”)</strong>
+              <span id="aboutHandles">@DevOpsOscar · @sharepointoscar</span>
             </figcaption>
           </figure>
 
-          <dl class="field-ledger" id="aboutYouLedger"></dl>
+          <div class="about-story">
+            <p class="lead-paragraph" id="aboutBioLead"></p>
+            <p class="body-paragraph" id="aboutBioBody"></p>
+
+            <dl class="dossier-list">
+              <div class="dossier-row">
+                <dt>Name &amp; Mountain Moniker</dt>
+                <dd id="aboutNameField">Oscar Medina — “Ski Bear”</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Social Media Handles</dt>
+                <dd id="aboutHandlesField">@DevOpsOscar · @sharepointoscar</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Home Base</dt>
+                <dd id="aboutHomeBase">Lake Tahoe &amp; California</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>School / College</dt>
+                <dd id="aboutSchool">Academy of Art University, San Francisco (Digital Arts &amp; Visual Foundation)</dd>
+              </div>
+              <div class="dossier-row">
+                <dt>Background</dt>
+                <dd id="aboutBackground">Alumnus · Visual Storytelling, Photography, Published Author &amp; Hands-On Principal Architect (34+ yrs)</dd>
+              </div>
+            </dl>
+
+            <div class="about-links" id="aboutLinks"></div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- SECTION 2: YOUR SKI LIFE -->
-    <section class="app-section section-powder" id="ski-life">
+    <section class="app-section section-parchment" id="ski-life" aria-labelledby="heading-ski-life">
       <div class="container">
-        <header class="section-head">
-          <h2 class="section-title">2. Your Ski Life</h2>
-          <p class="section-intro">Home terrain, days on the hill, and GPS-verified Alpine Meadows receipts.</p>
+        <header class="section-header">
+          <h2 id="heading-ski-life" class="section-title"><span class="section-index">02</span> Your Ski Life</h2>
+          <p class="section-subtitle" id="skiLifeSubtitle">Home mountain, favorite lifts, and why Alpine Meadows still has no equal in Tahoe.</p>
         </header>
 
-        <dl class="qa-ledger" id="skiLifeLedger"></dl>
+        <!-- Ski Life Q&A Editorial Columns -->
+        <div class="qa-grid" id="skiLifeQaGrid"></div>
 
-        <!-- FASTEST LAPS TELEMETRY FEATURE -->
-        <div class="telemetry-band" aria-labelledby="telemetryHeading">
-          <div class="telemetry-copy">
-            <h3 id="telemetryHeading" class="telemetry-title"></h3>
-            <p class="telemetry-summary" id="telemetrySummary"></p>
-            <div class="telemetry-grid" id="telemetryStats"></div>
-            <p class="telemetry-note" id="telemetryNote"></p>
-            <button type="button" class="btn btn-gold btn-sm" id="inspectTelemetryBtn">
-              <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /><line x1="11" y1="8" x2="11" y2="14" /><line x1="8" y1="11" x2="14" y2="11" /></svg>
-              <span>Inspect Full Telemetry Poster</span>
-            </button>
+        <article class="love-most-callout">
+          <h3 class="callout-question" id="loveMostPrompt">What do you love most about skiing?</h3>
+          <p class="callout-answer" id="loveMostAnswer"></p>
+        </article>
+
+        <!-- Interactive Vintage Alpine Meadows Trail Map -->
+        <div class="alpine-map-feature" id="alpine-map">
+          <div class="map-feature-head">
+            <div>
+              <h3 class="map-title" id="trailMapTitle">Ski Bear’s Alpine Meadows Map</h3>
+              <p class="map-subtitle" id="trailMapSubtitle">Click any zone on Alpine Meadows to read my real on-hill notes from Ward Peak down to the Base Lodge.</p>
+            </div>
+            <span class="map-datum">Alpine Meadows · 6,835 FT – 8,637 FT</span>
           </div>
-          <button type="button" class="photo-trigger telemetry-poster-trigger" id="telemetryPosterTrigger" aria-label="Open full-size Fastest Laps telemetry poster">
-            <img id="telemetryPosterImg" src="assets/images/fastest-laps.jpg" alt="Fastest Laps GPS telemetry infographic comparing 2023 Strava and 2024 Slopes top-to-base ski runs at Alpine Meadows" loading="lazy" />
-          </button>
+
+          <div class="map-stage">
+            <img
+              id="trailMapImg"
+              src="assets/images/alpine-meadows-trail-map.jpg"
+              alt="Vintage hand-painted trail map of Alpine Meadows showing Ward Peak, Summit Six, Alpine Bowl, Roundhouse, Scott Peak, Scott Chair, Lakeview, Sherwood Bowl, and the Base Lodge"
+              class="map-artwork"
+              loading="lazy"
+            >
+            <div class="map-pins" id="trailMapPins" role="tablist" aria-label="Alpine Meadows terrain zones"></div>
+          </div>
+
+          <div class="map-mobile-tabs" id="trailMapMobileTabs" aria-label="Select Alpine Meadows zone"></div>
+
+          <div class="map-note-panel" id="trailMapNotePanel" role="tabpanel" aria-live="polite">
+            <div class="map-note-meta">
+              <strong id="mapZoneLabel">Ward Peak · 8,637 FT</strong>
+              <span id="mapZoneLift">Summit Six &amp; High Traverse</span>
+              <span class="map-zone-terrain" id="mapZoneTerrain">Steep Bowls, Cornices &amp; Off-Piste Chutes</span>
+            </div>
+            <p class="map-note-body" id="mapZoneNote"></p>
+          </div>
         </div>
 
-        <!-- ALPINE MEADOWS PHOTO STRIP -->
+        <!-- On-Mountain Stills Gallery -->
         <div class="gallery-block">
-          <div class="subhead-row">
-            <h3 class="sub-title">On-Mountain Stills from Alpine Meadows</h3>
-            <span class="sub-hint">Select any photograph to inspect full-size</span>
+          <div class="gallery-head">
+            <h3 class="subsection-title">On-Mountain Stills from Alpine Meadows</h3>
+            <p class="gallery-hint">Click any photograph to inspect full-size.</p>
           </div>
-          <div class="photo-strip" id="skiGallery"></div>
+          <div class="photo-grid" id="skiGalleryGrid"></div>
         </div>
       </div>
     </section>
 
     <!-- SECTION 3: YOUR CREATIVE SIDE -->
-    <section class="app-section section-snow" id="creative-side">
+    <section class="app-section section-paper" id="creative-side" aria-labelledby="heading-creative">
       <div class="container">
-        <header class="section-head">
-          <h2 class="section-title">3. Your Creative Side</h2>
-          <p class="section-intro">Interactive areas of interest (toggling any item updates the compiled email live) plus storytelling track record.</p>
+        <header class="section-header">
+          <h2 id="heading-creative" class="section-title"><span class="section-index">03</span> Your Creative Side</h2>
+          <p class="section-subtitle" id="creativeSubtitle">Every box Mark listed fits how I already explore, photograph, film, and write about mountain life.</p>
         </header>
 
-        <div class="creative-grid">
-          <fieldset class="checklist-panel">
-            <legend class="panel-legend">Which areas interest you? <span class="legend-hint">(Check all that apply)</span></legend>
-            <div class="checkbox-list" id="interestChecklist"></div>
-            <div class="other-field-row">
-              <label for="otherInterestInput" class="other-label">Other focus details:</label>
-              <input type="text" id="otherInterestInput" class="text-input" placeholder="e.g., GPS run telemetry graphics & field notes" />
-            </div>
-            <p class="checklist-status" id="checklistStatus" aria-live="polite"></p>
-          </fieldset>
+        <div class="creative-layout">
+          <div class="interests-ledger">
+            <h3 class="ledger-title" id="interestsHeading">Which areas interest you?</h3>
+            <ul class="interests-list" id="interestsList"></ul>
+          </div>
 
-          <div class="experience-panel">
-            <h3 class="question-prompt">Have you written, photographed, filmed, or created content before? Tell us about it.</h3>
-            <div class="editable-answer" id="creativeExperienceBlock"></div>
-            <ul class="proof-list" id="creativeHighlights"></ul>
+          <div class="creative-story">
+            <h3 class="story-question" id="experienceHeading">Have you written, photographed, filmed, or created content before? Tell us about it.</h3>
+            <p class="body-paragraph" id="experienceAnswer"></p>
+            <div class="highlights-stack" id="creativeHighlights"></div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 4: SHOW US WHAT YOU'VE GOT! -->
-    <section class="app-section section-powder" id="show-us">
+    <!-- SECTION 4: SHOW US WHAT YOU'VE GOT! (EMBEDDED VIDEOS) -->
+    <section class="app-section section-slate" id="show-us" aria-labelledby="heading-show-us">
       <div class="container">
-        <header class="section-head">
-          <h2 class="section-title">4. Show Us What You’ve Got!</h2>
-          <p class="section-intro">Off-piste skiing video reel (Mark’s requirement) plus the 1–3 minute Unofficial Alpine intro video.</p>
+        <header class="section-header section-header--dark">
+          <h2 id="heading-show-us" class="section-title"><span class="section-index">04</span> Show Us What You’ve Got!</h2>
+          <p class="section-subtitle" id="showUsSubtitle">My off-piste skiing video reel and 1–3 minute Unofficial Alpine intro, embedded right here inside the application.</p>
         </header>
 
-        <!-- PART A: OFF-PISTE VIDEO REEL -->
-        <div class="reel-container">
-          <div class="reel-header">
+        <!-- Primary Off-Piste Skiing Video Reel -->
+        <div class="reel-showcase">
+          <div class="reel-header-row">
             <div>
-              <h3 class="sub-title">Off-Piste Skiing Video Reel</h3>
-              <p class="reel-note" id="offPisteNote"></p>
+              <h3 class="reel-title">Off-Piste Skiing Video Reel</h3>
+              <p class="reel-note" id="showUsRequirementNote"></p>
             </div>
-            <span class="req-pill">Required by Mark · Off-Piste Footage</span>
+            <span class="reel-badge">Required by Mark · Off-Piste Footage</span>
           </div>
 
-          <div class="reel-layout">
-            <div class="reel-stage" id="offPisteStage" aria-live="polite"></div>
-
-            <div class="reel-sidebar">
-              <div class="clip-selector" id="offPisteClipList" role="tablist" aria-label="Off-piste ski clips"></div>
-
-              <div class="clip-attach-box">
-                <label for="activeClipUrlInput" class="attach-label">Attach or test URL for selected clip:</label>
-                <div class="inline-form-row">
-                  <input type="text" id="activeClipUrlInput" class="text-input" placeholder="assets/videos/offpiste-chutes.mp4 or YouTube/Vimeo/Drive URL" />
-                  <button type="button" class="btn btn-cobalt btn-sm" id="applyClipUrlBtn">Set Clip</button>
-                </div>
-                <p class="field-error" id="clipUrlError" role="alert" hidden></p>
-                <div class="local-preview-row">
-                  <label for="localVideoFileInput" class="btn btn-outline-dark btn-sm file-pick-label">
-                    <svg class="btn-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><polyline points="17 8 12 3 7 8" /><line x1="12" y1="3" x2="12" y2="15" /></svg>
-                    <span>Preview Local Mac Video File</span>
-                  </label>
-                  <input type="file" id="localVideoFileInput" accept="video/mp4,video/webm,video/quicktime,video/*" class="sr-only" />
-                  <span class="local-hint">Plays locally in browser without uploading</span>
-                </div>
-              </div>
-            </div>
+          <div class="reel-grid">
+            <div class="video-stage" id="offPisteStage" aria-live="polite"></div>
+            <div class="clip-selector" id="offPisteClipList" role="tablist" aria-label="Off-piste skiing clips"></div>
           </div>
         </div>
 
-        <!-- PART B: 1–3 MINUTE INTRO VIDEO LINK -->
-        <div class="intro-video-panel" id="introVideoPanel">
+        <!-- 1-3 Minute Intro Video -->
+        <div class="intro-video-showcase">
           <div class="intro-video-copy">
-            <h3 class="sub-title">1–3 Minute Intro Video</h3>
-            <p class="question-prompt" id="introVideoPrompt"></p>
-            <p class="field-helper" id="introVideoHelper"></p>
-
-            <form class="video-link-form" id="introVideoForm" novalidate>
-              <label for="introVideoUrlInput" class="attach-label">VIDEO LINK</label>
-              <div class="inline-form-row">
-                <input
-                  type="url"
-                  id="introVideoUrlInput"
-                  class="text-input"
-                  placeholder="https://youtu.be/... or https://vimeo.com/... or assets/videos/ua-intro.mp4"
-                  aria-describedby="introVideoError"
-                />
-                <button type="submit" class="btn btn-cobalt">Update Video Link</button>
-              </div>
-              <p class="field-error" id="introVideoError" role="alert" hidden></p>
-              <p class="field-success" id="introVideoSuccess" aria-live="polite" hidden></p>
-            </form>
+            <h3 class="reel-title" id="introVideoTitle">1–3 Minute Intro Video — Meet Ski Bear</h3>
+            <p class="intro-video-prompt" id="introVideoPrompt"></p>
+            <p class="intro-video-status" id="introVideoStatus"></p>
           </div>
-
-          <div class="intro-video-preview" id="introVideoPreview" aria-live="polite"></div>
+          <div class="video-stage video-stage--intro" id="introVideoStage"></div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 5: THE FINAL QUESTION -->
-    <section class="app-section section-evergreen" id="final-question">
+    <!-- SECTION 5: THE FINAL QUESTION + BRIEF A·M·O DETAIL -->
+    <section class="app-section section-timberline" id="final-question" aria-labelledby="heading-final">
       <div class="container">
-        <header class="section-head section-head-light">
-          <h2 class="section-title">5. The Final Question</h2>
-          <p class="section-intro" id="finalQuestionPrompt"></p>
+        <header class="section-header section-header--dark">
+          <h2 id="heading-final" class="section-title"><span class="section-index">05</span> The Final Question</h2>
+          <p class="section-subtitle" id="finalQuestionPrompt">Why should Unofficial Alpine pick you as an intern?</p>
         </header>
 
-        <div class="final-pitch-layout">
-          <div class="final-pitch-body" id="finalPitchBody"></div>
-          <aside class="mountain-ethos" id="amoLogoSpotlight" aria-labelledby="amoSpotlightHeading">
-            <h3 class="amo-title" id="amoSpotlightHeading">A Cool Detail for Mark: A · M · O</h3>
-            <p class="amo-intro" id="amoIntro"></p>
+        <div class="final-grid">
+          <div class="final-pitch" id="finalPitchBody"></div>
 
-            <div class="amo-visual-wrap">
-              <div class="amo-emblem-stage" data-active-initial="all">
-                <img src="assets/images/alpine-meadows-mark.png" alt="Circular Alpine Meadows logo showing the A, M, and surrounding O circle" width="144" height="144" />
-                <svg class="amo-overlay-svg" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
-                  <!-- O outer circle highlight -->
-                  <circle class="amo-ring amo-ring-o" cx="80" cy="80" r="74" fill="none" stroke="#F2C94C" stroke-width="5" />
-                  <!-- A upper peak highlight -->
-                  <ellipse class="amo-ring amo-ring-a" cx="80" cy="46" rx="34" ry="30" fill="none" stroke="#F2C94C" stroke-width="4" stroke-dasharray="6 4" />
-                  <!-- M lower mountain highlight -->
-                  <ellipse class="amo-ring amo-ring-m" cx="76" cy="112" rx="46" ry="32" fill="none" stroke="#F2C94C" stroke-width="4" stroke-dasharray="6 4" />
-                </svg>
-              </div>
-
-              <div class="amo-pills" id="amoButtons" role="group" aria-label="Highlight family initials in the Alpine Meadows logo"></div>
+          <aside class="amo-card" aria-labelledby="amoCardTitle">
+            <div class="amo-card-crest">
+              <img
+                src="assets/images/alpine-meadows-mark.png"
+                alt="Official circular Alpine Meadows AM logo containing the letters A, M, and the framing O circle"
+                width="104"
+                height="104"
+                loading="lazy"
+              >
             </div>
-
-            <p class="amo-caption" id="amoCaption" aria-live="polite"></p>
-            <p class="ethos-quote" id="finalClosingNote"></p>
-            <p class="ethos-signoff">— Oscar Medina (Bear) · Alpine Meadows</p>
+            <h3 id="amoCardTitle" class="amo-title">Hidden in the Logo: A&nbsp;·&nbsp;M&nbsp;·&nbsp;O</h3>
+            <p class="amo-summary" id="amoSummary"></p>
+            <ul class="amo-initials" id="amoInitialsList"></ul>
           </aside>
         </div>
-      </div>
-    </section>
 
-    <!-- SUBMIT YOUR APPLICATION (ZERO-BACKEND STATIC FLOW) -->
-    <section class="app-section section-snow" id="submit-application">
-      <div class="container">
-        <header class="section-head">
-          <h2 class="section-title">Submit Your Application</h2>
-          <p class="section-intro">Email your completed application to Unofficial Alpine along with any writing samples, photographs, or other creative work you’d like Mark to see.</p>
-        </header>
-
-        <div class="submit-layout">
-          <div class="submit-controls">
-            <div class="recipient-row">
-              <label for="recipientEmailInput" class="attach-label">Mark Fisher / Unofficial Alpine Email (for mailto:)</label>
-              <div class="inline-form-row">
-                <input type="email" id="recipientEmailInput" class="text-input" placeholder="mark@unofficialalpine.com" />
-                <button type="button" class="btn btn-outline-dark btn-sm" id="saveRecipientBtn">Save</button>
-              </div>
-              <p class="field-error" id="recipientEmailError" role="alert" hidden></p>
-              <p class="field-helper">Leave blank to open your mail app with the subject &amp; formatted body pre-filled, or save Mark’s address here or in <code>data/application-data.js</code>.</p>
-            </div>
-
-            <div class="submit-button-row">
-              <a id="mailtoSubmitBtn" class="btn btn-gold" href="#">
-                <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></svg>
-                <span>Email Mark Fisher</span>
-              </a>
-
-              <button type="button" class="btn btn-cobalt" id="copyApplicationBtn">
-                <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" /><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" /></svg>
-                <span>Copy Formatted Application</span>
-              </button>
-
-              <button type="button" class="btn btn-outline-dark" id="printPdfBtn">
-                <svg class="btn-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9" /><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /><rect x="6" y="14" width="12" height="8" /></svg>
-                <span>Print / Save PDF</span>
-              </button>
-            </div>
-
-            <p class="submit-feedback" id="submitFeedback" aria-live="polite" hidden></p>
-          </div>
-
-          <div class="dispatch-preview">
-            <div class="dispatch-preview-head">
-              <h3>Compiled Plain-Text Application</h3>
-              <button type="button" class="text-toggle-btn" id="togglePreviewBtn" aria-expanded="true" aria-controls="compiledEmailPreview">Hide Preview</button>
-            </div>
-            <pre class="compiled-preview" id="compiledEmailPreview"></pre>
-          </div>
-        </div>
+        <blockquote class="closing-quote">
+          <p id="closingQuoteText"></p>
+          <footer id="closingSignoff"></footer>
+        </blockquote>
       </div>
     </section>
   </main>
 
+  <!-- Vintage Alpine Colophon Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
-        <span class="brand-mark-badge">
-          <img class="alpine-mark" src="assets/images/alpine-meadows-mark.png" alt="Alpine Meadows AM emblem" width="38" height="38" />
-        </span>
+        <img
+          src="assets/images/alpine-meadows-mark.png"
+          alt="Alpine Meadows circular AM emblem"
+          width="36"
+          height="36"
+          loading="lazy"
+        >
         <div>
-          <p class="footer-title">Unofficial Alpine — The Unofficial Voice of Alpine Meadows</p>
-          <p class="footer-sub">Independent Alpine Meadows ski culture · Zero corporate resort fluff.</p>
+          <strong>Unofficial Alpine · Internship Application</strong>
+          <span>Oscar Medina (“Ski Bear”) · Alpine Meadows, Lake Tahoe · Est. 1961</span>
         </div>
       </div>
+
       <div class="footer-links">
         <a href="https://unofficialalpine.com" target="_blank" rel="noopener noreferrer">unofficialalpine.com</a>
-        <a href="https://sharepointoscar.github.io/about-me/#beyond" target="_blank" rel="noopener noreferrer">Oscar’s About Me (#beyond)</a>
+        <a href="https://sharepointoscar.github.io/about-me/#beyond" target="_blank" rel="noopener noreferrer">About Ski Bear</a>
         <a href="#top">Back to Summit</a>
       </div>
     </div>
   </footer>
 
-  <!-- ACCESSIBLE FULL-SCREEN PHOTO LIGHTBOX -->
-  <div class="lightbox" id="photoLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption" hidden>
-    <div class="lightbox-backdrop" data-close-lightbox="true"></div>
-    <div class="lightbox-dialog">
-      <button type="button" class="lightbox-close" id="lightboxCloseBtn" aria-label="Close full-size image">
-        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+  <!-- Full-Size Photo Lightbox -->
+  <div class="lightbox" id="photoLightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-frame">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photograph">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+        </svg>
       </button>
-      <img id="lightboxImage" src="assets/images/skiing-chute.jpg" alt="Oscar Medina carving a steep sunlit alpine chute" />
-      <p class="lightbox-caption" id="lightboxCaption"></p>
+      <img id="lightboxImg" src="assets/images/skiing-chute.jpg" alt="Full-size Alpine Meadows ski photograph" class="lightbox-img">
+      <div class="lightbox-meta">
+        <strong id="lightboxTitle"></strong>
+        <p id="lightboxCaption"></p>
+      </div>
     </div>
   </div>
 

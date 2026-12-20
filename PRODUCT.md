@@ -1,23 +1,25 @@
 # Product Truth — Unofficial Alpine Internship Application
 
 ## What This Is
-An interactive, single-page GitHub Pages application (`sharepointoscar.github.io/ua-application`) built by Oscar Medina ("Bear") to submit his **Unofficial Alpine** Ski Blog Internship application to Mark Fisher (`unofficialalpine.com`). Instead of sending back a flat text form, Bear sends a living Alpine Meadows–branded experience containing all five sections of Mark's application, real Alpine Meadows photography and GPS telemetry, an off-piste skiing video reel (Mark's explicit requirement), and a 1–3 minute intro video slot.
+A single-page, self-contained GitHub Pages website (`sharepointoscar.github.io/ua-application`) built by Oscar Medina (**"Ski Bear"**) that **is** his complete **Unofficial Alpine** Ski Blog Internship application to Mark Fisher (`unofficialalpine.com`). There are no email buttons, no submit forms, and no job-portal chrome — Mark opens the link and reads every answer to all five application sections, sees real Alpine Meadows photography and mountain geography, explores the embedded off-piste skiing video reel and 1–3 minute intro video, and feels Bear's genuine love for skiing Alpine Meadows directly on the page.
 
 ## Audience & Scene
-- **Primary reader**: Mark Fisher (founder of `unofficialalpine.com`), reviewing the link on desktop or phone — possibly from Tahoe after a storm cycle or morning skin/ski session.
+- **Primary reader**: Mark Fisher (founder of `unofficialalpine.com`), opening the link on desktop or phone in Tahoe — likely after a storm cycle or morning laps.
 - **Secondary reader**: Fellow Alpine Meadows regulars and UA community skiers if Mark shares it.
-- **Tone**: Genuine, mountain-first, witty, confident without corporate polish, deeply loyal to Alpine Meadows' independent soul.
+- **Tone**: Genuine, mountain-first, witty, zero-ego, deeply loyal to Alpine Meadows' independent soul. Never brags about speed (Mark does not care for speed).
 
 ## Surface Mode
-**Persuade + Experience** — Mark should recognize immediately that this applicant actually skis Alpine Meadows hard, respects the mountain's classic culture, brings photography/video/writing chops, and has a sense of humor.
+**Persuade + Experience** — Mark should feel within three seconds that Ski Bear actually skis Alpine Meadows with love and craft, respects the mountain's classic culture, brings photography/video/writing chops, and has a sense of humor.
 
 ## Brand Commitments (Non-Negotiable)
-- **Official Alpine Meadows identity ONLY** — built around Bear's supplied Alpine Meadows brushstroke AM circle & wordmark (`#566C12` olive-pine green), deep Sierra pine (`#465A0E` / `#2C3A07`), clean snow white (`#F6F8F1` / `#FFFFFF`), and warm alpine sun gold (`#F2C94C`).
-- **Zero Palisades Tahoe branding** — no Palisades Tahoe colors, logos, or corporate ski-resort polish. (Mark's original prompt mentions "Alpine Meadows / Palisades Tahoe" in two questions, which we keep strictly faithful to the mountain's Alpine Meadows soul while honoring Mark's exact question wording.)
-- **Zero-backend static deployment** — must work 100% statically on GitHub Pages with `mailto:`, Copy to Clipboard, and Print/PDF export.
-- **Single-file content management** — `data/application-data.js` holds all answers, placeholder flags, photo metadata, and video links/paths so Bear can swap in final personal details and edited off-piste MP4 clips in minutes.
+- **Official Alpine Meadows identity ONLY** — anchored by Bear's supplied official Alpine Meadows olive-pine (`#566C12`) circular brushstroke **AM** emblem & wordmark, paired with vintage mid-century ski-poster warmth (cerulean Sierra sky, snow-paper white, deep timberline pine, burnt ski-jacket rust) and Moment Skis vintage mountain web architecture.
+- **Real Alpine Meadows geography ONLY** — any trail map or mountain artwork depicts real Alpine Meadows peaks, bowls, and lifts (Ward Peak `8,637 FT`, Scott Peak `8,289 FT`, Summit Six, Roundhouse, Alpine Bowl, Scott Chair, Lakeview, Sherwood Bowl, Base Lodge `6,835 FT`). Zero Palisades Tahoe branding, zero other mountains.
+- **Application IS the site** — zero submit buttons, zero `mailto:` forms, zero edit-mode banners. All 5 Mark Fisher sections and answers live cleanly on the page, with Bear's off-piste skiing reel and 1–3 minute intro video embedded natively in Section 4.
+- **Moniker & Story** — use **"Ski Bear"** (`Oscar Medina ("Ski Bear")`), omit speed bragging, and include a brief, warm note on how the classic circular Alpine Meadows logo holds his family's first initials (**A**driana, **M**arisa, **O**scar — `A · M · O`).
+- **Single-file content management** — `data/application-data.js` holds all answers, lift/zone notes, photo entries, and video paths/URLs so Bear can drop edited MP4 clips into `assets/videos/` cleanly.
 
 ## What Would Make It Feel Wrong
-- Looking like a generic SaaS job portal, corporate HR form, or dark-mode developer template.
-- Using Palisades Tahoe branding or generic stock ski clip-art instead of Bear's actual Alpine Meadows shots.
-- Hiding Mark's 5 required sections or burying the off-piste video requirement below the fold without clear navigation.
+- Looking like a job-application form, HR questionnaire, or corporate SaaS template.
+- Highlighting top skiing speeds or racing telemetry (Mark does not care for speed).
+- Using Palisades Tahoe branding or depicting any mountain other than Alpine Meadows.
+- Cluttering the page with email/submit buttons or placeholder-editing chrome.
