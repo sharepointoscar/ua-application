@@ -385,9 +385,6 @@
     if ($("amoCipherNote")) {
       $("amoCipherNote").textContent = f.logoStory.cipherNote;
     }
-
-    $("closingQuoteText").textContent = f.closingQuote;
-    $("closingSignoff").textContent = f.signoff;
   }
 
   function initLightbox() {

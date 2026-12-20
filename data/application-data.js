@@ -258,9 +258,6 @@ window.UA_APPLICATION_DATA = {
         { letter: "M", name: "Marisa", clue: "Twin Ridges" },
         { letter: "O", name: "Oscar", clue: "Outer Circle" }
       ]
-    },
-    closingQuote:
-      "“We’re looking for enthusiasm, creativity, mountain knowledge, and a healthy appreciation for the absurdities of ski life. Previous professional experience is not required.”",
-    signoff: "— Oscar Medina (“Ski Bear”) · Alpine Meadows, Lake Tahoe"
+    }
   }
 };
