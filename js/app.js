@@ -42,9 +42,9 @@
   }
 
   function renderHeroAndIntro() {
-    $("heroNotchLabel").textContent = DATA.hero.notchLabel;
-    $("hero-title").textContent = DATA.hero.title;
-    $("heroSubtitle").textContent = DATA.hero.subtitle;
+    if ($("heroMotto")) $("heroMotto").textContent = DATA.hero.motto;
+    if ($("heroLocation")) $("heroLocation").textContent = DATA.hero.locationLine;
+    $("hero-title").innerHTML = `${escapeHtml(DATA.hero.titlePrimary)} <span class="plaque-title-break">${escapeHtml(DATA.hero.titleSecondary)}</span>`;
     $("heroPrimaryCta").textContent = DATA.hero.ctaLabel;
     $("heroPrimaryCta").setAttribute("href", DATA.hero.ctaHref);
     $("heroBackdropImg").src = DATA.hero.backdropImage;

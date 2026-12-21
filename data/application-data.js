@@ -19,14 +19,15 @@ window.UA_APPLICATION_DATA = {
   },
 
   hero: {
-    notchLabel: "Unofficial Alpine Internship",
-    title: "Oscar Medina (“Ski Bear”)",
-    subtitle: "Home Mountain: Alpine Meadows · 8,637 FT · Summit Six, Scott & Sherwood",
+    motto: "Where Traditions Begin",
+    locationLine: "lake tahoe, california usa",
+    titlePrimary: "Oscar Medina (“Ski Bear”)",
+    titleSecondary: "Unofficial Alpine Internship",
     lead: "Love skiing? Have something to say about it? Want to be part of the unofficial voice of Alpine Meadows? Here is my living application, straight from the mountain.",
     ctaLabel: "Watch Off-Piste Reel",
     ctaHref: "#show-us",
     backdropImage: "assets/images/alpine-hero-plate.jpg",
-    backdropAlt: "Oscar Medina (Ski Bear) carving a steep sunlit chute at Alpine Meadows beneath Ward Peak and Sierra pines under a bluebird Tahoe sky"
+    backdropAlt: "Oscar Medina (Ski Bear) carving a sunlit Alpine Meadows slope in his white KASK helmet with Alpine Meadows AM sticker, rust-orange jacket, plum-panel ski pants, and red-and-black skis beneath golden alpenglow over Ward Peak"
   },
 
   aboutYou: {

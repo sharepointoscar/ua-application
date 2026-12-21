@@ -4,26 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Unofficial Alpine — Ski Blog Internship Application · Oscar Medina (“Ski Bear”)</title>
-  <meta name="description" content="Oscar Medina (“Ski Bear”) — living Unofficial Alpine Ski Blog Internship application built around classic Alpine Meadows mountain culture, photography, off-piste skiing video, and storytelling.">
+  <meta name="description" content="Oscar Medina (“Ski Bear”) — living Unofficial Alpine Ski Blog Internship application modeled on classic Alpine Meadows vintage lodge heritage, real Alpine Meadows trail maps, photography, and embedded off-piste skiing video.">
   <link rel="icon" type="image/png" href="assets/images/alpine-meadows-mark.png">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#about-you">Skip to application</a>
 
-  <!-- Top Vintage Mountain Navigation Bar -->
+  <!-- Top Aged-Parchment Lodge Navigation Bar -->
   <header class="site-header" id="top">
     <div class="header-inner">
-      <a class="hanging-badge" href="#top" aria-label="Alpine Meadows Est. 1961 — Return to top">
+      <a class="header-mini-brand" href="#top" aria-label="Alpine Meadows — Return to top">
         <img
           src="assets/images/alpine-meadows-mark.png"
           alt="Official circular Alpine Meadows AM logo"
-          class="hanging-badge-mark"
-          width="78"
-          height="78"
+          width="32"
+          height="32"
         >
-        <span class="hanging-badge-name">Alpine Meadows</span>
-        <span class="hanging-badge-est">Est. 1961</span>
+        <span>Alpine Meadows</span>
       </a>
 
       <nav class="main-nav" aria-label="Application sections">
@@ -53,6 +51,8 @@
       </button>
     </div>
 
+    <div class="header-double-rule" aria-hidden="true"></div>
+
     <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
       <a href="#about-you" class="mobile-nav-link">01 · About You</a>
       <a href="#ski-life" class="mobile-nav-link">02 · Your Ski Life</a>
@@ -63,121 +63,75 @@
   </header>
 
   <main>
-    <!-- Full-Bleed Vintage Kodachrome Alpine Meadows Hero -->
-    <section class="hero-stage" aria-labelledby="hero-title">
-      <div class="hero-notch" aria-label="Unofficial Alpine Internship">
-        <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-          <polygon points="6,1 7.45,4.35 11,4.65 8.25,7 9.1,10.5 6,8.6 2.9,10.5 3.75,7 1,4.65 4.55,4.35"/>
-        </svg>
-        <span id="heroNotchLabel">Unofficial Alpine Internship</span>
-        <svg width="11" height="11" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
-          <polygon points="6,1 7.45,4.35 11,4.65 8.25,7 9.1,10.5 6,8.6 2.9,10.5 3.75,7 1,4.65 4.55,4.35"/>
-        </svg>
-      </div>
+    <!-- Vintage Wood-Plaque Framed Hero with Real Ski Bear & Vertical WELCOME Rail -->
+    <section class="plaque-hero-band" aria-labelledby="hero-title">
+      <div class="plaque-wood-frame">
+        <div class="plaque-canvas">
+          <!-- Main Alpenglow Mountain Plate -->
+          <div class="plaque-scene">
+            <img
+              id="heroBackdropImg"
+              src="assets/images/alpine-hero-plate.jpg"
+              alt="Oscar Medina (Ski Bear) carving a sunlit Alpine Meadows slope in his white KASK helmet with Alpine Meadows AM sticker, rust-orange jacket, plum-panel ski pants, and red-and-black skis beneath golden alpenglow over Ward Peak"
+              class="plaque-scene-img"
+            >
+            <div class="plaque-vignette" aria-hidden="true"></div>
 
-      <img
-        id="heroBackdropImg"
-        src="assets/images/alpine-hero-plate.jpg"
-        alt="Oscar Medina (Ski Bear) carving a steep sunlit chute at Alpine Meadows beneath Ward Peak and Sierra pines under a bluebird Tahoe sky"
-        class="hero-backdrop-img"
-      >
-      <div class="hero-scrim" aria-hidden="true"></div>
+            <!-- Upper Sky Motto from Classic Alpine Meadows Plaque -->
+            <p class="plaque-motto" id="heroMotto">Where Traditions Begin</p>
 
-      <div class="hero-content">
-        <h1 id="hero-title" class="hero-title">Oscar Medina (“Ski Bear”)</h1>
-        <p id="heroSubtitle" class="hero-subtitle">
-          Home Mountain: Alpine Meadows · 8,637 FT · Summit Six, Scott &amp; Sherwood
-        </p>
-        <div class="hero-actions">
-          <a href="#show-us" id="heroPrimaryCta" class="btn-rust">Watch Off-Piste Reel</a>
+            <!-- Lower-Left Classic Alpine Meadows Lockup + Ski Bear Application Banner -->
+            <div class="plaque-lower-bar">
+              <div class="plaque-lockup">
+                <img
+                  src="assets/images/alpine-meadows-mark.png"
+                  alt="Official Alpine Meadows circular AM emblem"
+                  class="plaque-am-mark"
+                  width="76"
+                  height="76"
+                >
+                <div class="plaque-wordmark">
+                  <span class="plaque-wordmark-main">Alpine<br>Meadows</span>
+                  <span class="plaque-wordmark-loc" id="heroLocation">lake tahoe, california usa</span>
+                </div>
+              </div>
+
+              <div class="plaque-headline-group">
+                <h1 id="hero-title" class="plaque-title">
+                  Oscar Medina (“Ski Bear”) <span class="plaque-title-break">Unofficial Alpine Internship</span>
+                </h1>
+              </div>
+
+              <div class="plaque-cta-wrap">
+                <a href="#show-us" id="heroPrimaryCta" class="btn-lodge-rust">Watch Off-Piste Reel</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Iconic Vertical Deep-Spruce WELCOME Rail -->
+          <aside class="welcome-rail" aria-label="Welcome to Alpine Meadows">
+            <span class="welcome-letter" aria-hidden="true">W</span>
+            <span class="welcome-letter" aria-hidden="true">E</span>
+            <span class="welcome-letter" aria-hidden="true">L</span>
+            <span class="welcome-letter" aria-hidden="true">C</span>
+            <span class="welcome-letter" aria-hidden="true">O</span>
+            <span class="welcome-letter" aria-hidden="true">M</span>
+            <span class="welcome-letter" aria-hidden="true">E</span>
+          </aside>
         </div>
       </div>
     </section>
 
-    <!-- 5-Tile Moment Skis Edge-to-Edge Editorial Proof Strip -->
-    <section class="proof-strip" aria-label="Application visual highlights">
-      <a href="#about-you" class="proof-tile proof-tile--photo">
-        <img
-          src="assets/images/oscar-portrait.jpg"
-          alt="Ski Bear on an Alpine Meadows chairlift wearing a white KASK helmet with mirrored visor"
-          loading="eager"
-        >
-        <span class="proof-tile-label">Meet Ski Bear</span>
-      </a>
-
-      <a href="#ski-life" class="proof-tile proof-tile--olive">
-        <svg class="proof-topo" viewBox="0 0 320 220" fill="none" aria-hidden="true">
-          <path d="M-10 175 C55 150, 95 118, 155 130 C215 142, 260 95, 330 112" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
-          <path d="M-10 195 C65 170, 115 145, 175 154 C235 163, 275 128, 330 142" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
-          <path d="M-10 152 C45 128, 88 92, 145 104 C202 116, 250 74, 330 88" stroke="rgba(255,255,255,0.12)" stroke-width="1.1"/>
-        </svg>
-        <span class="proof-olive-big">Alpine Meadows</span>
-        <span class="proof-olive-sub">Home Mountain · 8,637 FT · Summit Six, Scott &amp; Sherwood</span>
-      </a>
-
-      <a href="#creative-side" class="proof-tile proof-tile--photo">
-        <img
-          src="assets/images/skiing-steeze.jpg"
-          alt="Ski Bear catching mid-air under a chairlift framed by Sierra pines"
-          loading="eager"
-        >
-        <span class="proof-tile-label">Photo, Video &amp; Stories</span>
-      </a>
-
-      <a href="#final-question" class="proof-tile proof-tile--seal">
-        <div class="proof-seal-media">
-          <img
-            src="assets/images/amo-vintage-seal.jpg"
-            alt="Vintage Alpine Meadows Est. 1961 olive letterpress seal reading A · M · O for Adriana, Marisa, and Oscar"
-            loading="eager"
-          >
-        </div>
-        <span class="proof-tile-label proof-tile-label--light">The A·M·O Cryptogram</span>
-      </a>
-
-      <a href="#alpine-map" class="proof-tile proof-tile--map">
-        <img
-          src="assets/images/alpine-meadows-trail-map.jpg"
-          alt="Vintage hand-painted trail map of Alpine Meadows showing Ward Peak, Scott Peak, Summit Six, and Alpine Bowl"
-          loading="eager"
-        >
-        <span class="proof-tile-label">Interactive Alpine Map</span>
-      </a>
-    </section>
-
-    <!-- Editorial Application Lead Strip -->
-    <section class="intro-dispatch" aria-label="Unofficial Alpine internship overview">
-      <div class="container intro-dispatch-inner">
-        <div class="intro-crest">
-          <img
-            src="assets/images/alpine-meadows-logo.png"
-            alt="Official Alpine Meadows logo and wordmark"
-            width="92"
-            height="92"
-            loading="lazy"
-          >
-        </div>
-        <div class="intro-copy">
-          <p class="intro-lead" id="introLead">
-            Love skiing? Have something to say about it? Want to be part of the unofficial voice of Alpine Meadows? Here is my living application, straight from the mountain.
-          </p>
-          <p class="intro-note">
-            No forms to submit and no corporate cover letter. Every answer to Mark’s five questions, my Alpine Meadows terrain notes, photography, and embedded off-piste video reel live right here on this page.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 1: ABOUT YOU -->
-    <section class="app-section section-paper" id="about-you" aria-labelledby="heading-about">
+    <!-- SECTION 01: ABOUT YOU (Directly beneath the Plaque Frame, matching Mockup B) -->
+    <section class="app-section section-parchment-light" id="about-you" aria-labelledby="heading-about">
       <div class="container">
         <header class="section-header">
           <h2 id="heading-about" class="section-title"><span class="section-index">01</span> About You</h2>
           <p class="section-subtitle" id="aboutSubtitle">The human behind the goggles, known around the lifts as Ski Bear.</p>
         </header>
 
-        <div class="about-grid">
-          <figure class="portrait-plate">
+        <div class="about-editorial-trio">
+          <figure class="vintage-photo-mat">
             <img
               id="aboutPortrait"
               src="assets/images/oscar-portrait.jpg"
@@ -190,48 +144,62 @@
             </figcaption>
           </figure>
 
-          <div class="about-story">
+          <div class="about-columns">
             <p class="lead-paragraph" id="aboutBioLead"></p>
             <p class="body-paragraph" id="aboutBioBody"></p>
-
-            <dl class="dossier-list">
-              <div class="dossier-row">
-                <dt>Name &amp; Mountain Moniker</dt>
-                <dd id="aboutNameField">Oscar Medina — “Ski Bear”</dd>
-              </div>
-              <div class="dossier-row">
-                <dt>Social Media Handles</dt>
-                <dd id="aboutHandlesField">@DevOpsOscar · @sharepointoscar</dd>
-              </div>
-              <div class="dossier-row">
-                <dt>Home Base</dt>
-                <dd id="aboutHomeBase">Lake Tahoe &amp; California</dd>
-              </div>
-              <div class="dossier-row">
-                <dt>School / College</dt>
-                <dd id="aboutSchool">Academy of Art University, San Francisco (Digital Arts &amp; Visual Foundation)</dd>
-              </div>
-              <div class="dossier-row">
-                <dt>Background</dt>
-                <dd id="aboutBackground">Alumnus · Visual Storytelling, Photography, Published Author &amp; Hands-On Principal Architect (34+ yrs)</dd>
-              </div>
-            </dl>
-
-            <div class="about-links" id="aboutLinks"></div>
+            <p class="body-paragraph intro-plain-note" id="introLead"></p>
           </div>
+
+          <a href="#alpine-map" class="map-inset-card" aria-label="Jump to interactive Alpine Meadows trail map">
+            <div class="map-inset-frame">
+              <img
+                src="assets/images/alpine-meadows-trail-map.jpg"
+                alt="Vintage hand-painted Alpine Meadows trail map preview"
+                loading="lazy"
+              >
+            </div>
+            <span class="map-inset-caption">Alpine Meadows Trail Map</span>
+            <span class="map-inset-sub">8,637 FT Summit · Click to explore zones</span>
+          </a>
+        </div>
+
+        <div class="dossier-band">
+          <dl class="dossier-grid">
+            <div class="dossier-cell">
+              <dt>Name &amp; Ski Moniker</dt>
+              <dd id="aboutNameField">Oscar Medina — “Ski Bear”</dd>
+            </div>
+            <div class="dossier-cell">
+              <dt>Social Media Handles</dt>
+              <dd id="aboutHandlesField">@DevOpsOscar · @sharepointoscar</dd>
+            </div>
+            <div class="dossier-cell">
+              <dt>Home Base</dt>
+              <dd id="aboutHomeBase">Lake Tahoe &amp; California</dd>
+            </div>
+            <div class="dossier-cell">
+              <dt>School / College</dt>
+              <dd id="aboutSchool">Academy of Art University, San Francisco (Digital Arts &amp; Visual Foundation)</dd>
+            </div>
+            <div class="dossier-cell dossier-cell--wide">
+              <dt>Background</dt>
+              <dd id="aboutBackground">Alumnus · Visual Storytelling, Photography, Published Author &amp; Hands-On Principal Architect (34+ yrs)</dd>
+            </div>
+          </dl>
+
+          <div class="about-links" id="aboutLinks"></div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 2: YOUR SKI LIFE -->
-    <section class="app-section section-parchment" id="ski-life" aria-labelledby="heading-ski-life">
+    <!-- SECTION 02: YOUR SKI LIFE -->
+    <section class="app-section section-parchment-warm" id="ski-life" aria-labelledby="heading-ski-life">
       <div class="container">
         <header class="section-header">
           <h2 id="heading-ski-life" class="section-title"><span class="section-index">02</span> Your Ski Life</h2>
           <p class="section-subtitle" id="skiLifeSubtitle">Home mountain, favorite lifts, and why Alpine Meadows still has no equal in Tahoe.</p>
         </header>
 
-        <!-- Ski Life Q&A Editorial Columns -->
         <div class="qa-grid" id="skiLifeQaGrid"></div>
 
         <article class="love-most-callout">
@@ -283,8 +251,8 @@
       </div>
     </section>
 
-    <!-- SECTION 3: YOUR CREATIVE SIDE -->
-    <section class="app-section section-paper" id="creative-side" aria-labelledby="heading-creative">
+    <!-- SECTION 03: YOUR CREATIVE SIDE -->
+    <section class="app-section section-parchment-light" id="creative-side" aria-labelledby="heading-creative">
       <div class="container">
         <header class="section-header">
           <h2 id="heading-creative" class="section-title"><span class="section-index">03</span> Your Creative Side</h2>
@@ -306,8 +274,8 @@
       </div>
     </section>
 
-    <!-- SECTION 4: SHOW US WHAT YOU'VE GOT! (EMBEDDED VIDEOS) -->
-    <section class="app-section section-slate" id="show-us" aria-labelledby="heading-show-us">
+    <!-- SECTION 04: SHOW US WHAT YOU'VE GOT! (EMBEDDED VIDEOS) -->
+    <section class="app-section section-lodge-cinema" id="show-us" aria-labelledby="heading-show-us">
       <div class="container">
         <header class="section-header section-header--dark">
           <h2 id="heading-show-us" class="section-title"><span class="section-index">04</span> Show Us What You’ve Got!</h2>
@@ -342,8 +310,8 @@
       </div>
     </section>
 
-    <!-- SECTION 5: THE FINAL QUESTION + BRIEF A·M·O DETAIL -->
-    <section class="app-section section-timberline" id="final-question" aria-labelledby="heading-final">
+    <!-- SECTION 05: THE FINAL QUESTION + THE A·M·O CRYPTOGRAM -->
+    <section class="app-section section-spruce-finale" id="final-question" aria-labelledby="heading-final">
       <div class="container">
         <header class="section-header section-header--dark">
           <h2 id="heading-final" class="section-title"><span class="section-index">05</span> The Final Question</h2>
@@ -358,8 +326,8 @@
               <img
                 src="assets/images/alpine-meadows-mark.png"
                 alt="Official circular Alpine Meadows AM logo containing the hidden A, M, and O family cryptogram"
-                width="104"
-                height="104"
+                width="96"
+                height="96"
                 loading="lazy"
               >
             </div>
@@ -373,7 +341,7 @@
     </section>
   </main>
 
-  <!-- Vintage Alpine Colophon Footer -->
+  <!-- Vintage Alpine Lodge Colophon Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
       <div class="footer-brand">
@@ -385,8 +353,8 @@
           loading="lazy"
         >
         <div>
-          <strong>Unofficial Alpine · Internship Application</strong>
-          <span>Oscar Medina (“Ski Bear”) · Alpine Meadows, Lake Tahoe · Est. 1961</span>
+          <strong>Unofficial Alpine · Where Traditions Begin</strong>
+          <span>Oscar Medina (“Ski Bear”) · Alpine Meadows, Lake Tahoe, California USA</span>
         </div>
       </div>
 

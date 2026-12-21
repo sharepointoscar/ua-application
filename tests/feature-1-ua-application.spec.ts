@@ -10,11 +10,12 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
 
     await page.goto("/");
 
-    // Hero, hanging official AM badge, and Ski Bear moniker
-    await expect(page.locator(".hanging-badge")).toBeVisible();
-    await expect(page.locator('.hanging-badge img[src="assets/images/alpine-meadows-mark.png"]')).toBeVisible();
+    // Hero vintage plaque frame, vertical WELCOME rail, Where Traditions Begin motto, official AM logo, and Ski Bear moniker
+    await expect(page.locator(".plaque-wood-frame")).toBeVisible();
+    await expect(page.locator(".welcome-rail")).toBeVisible();
+    await expect(page.locator("#heroMotto")).toContainText("Where Traditions Begin");
+    await expect(page.locator('.plaque-lockup img[src="assets/images/alpine-meadows-mark.png"]')).toBeVisible();
     await expect(page.locator("h1")).toContainText("Ski Bear");
-    await expect(page.locator("#heroNotchLabel")).toContainText("Unofficial Alpine Internship");
 
     // Application IS the site: zero email/submit buttons or form inputs
     await expect(page.locator('a[href^="mailto:"]')).toHaveCount(0);
@@ -35,9 +36,9 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(page.locator("#final-question h2")).toContainText("The Final Question");
 
     // Verify all visible shipping images load cleanly with non-zero naturalWidth
-    const images = page.locator("main img, header img");
+    const images = page.locator("main img:visible, header img:visible");
     const count = await images.count();
-    expect(count).toBeGreaterThanOrEqual(8);
+    expect(count).toBeGreaterThanOrEqual(7);
     for (let i = 0; i < count; i++) {
       const img = images.nth(i);
       await img.scrollIntoViewIfNeeded();

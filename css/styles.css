@@ -1,8 +1,25 @@
 /* ==========================================================================
-   Unofficial Alpine — Vintage Alpine Meadows × Moment Skis Editorial Design
-   Official Alpine Meadows olive-pine (#566C12) + vintage Sierra Kodachrome
-   Zero Palisades Tahoe branding · Zero submit/email forms
+   Unofficial Alpine — Vintage Alpine Meadows Lodge Plaque Design System
+   Sampled directly from Bear's vintage "WELCOME · Where Traditions Begin"
+   Alpine Meadows wood plaque (#2D4639 spruce, #EFE4D7 aged parchment,
+   #E1B372 golden alpenglow, #24201E charcoal timber, #B5492B rust)
    ========================================================================== */
+
+@font-face {
+  font-family: "Uncial Antiqua";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fonts/uncial-antiqua-400-latin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Cinzel Decorative";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/fonts/cinzel-decorative-700-latin.woff2") format("woff2");
+}
 
 @font-face {
   font-family: "Barlow Condensed";
@@ -37,43 +54,46 @@
 }
 
 :root {
-  /* Core Vintage Alpine Meadows Palette */
-  --am-olive: #566c12;
-  --am-olive-dark: #41530c;
-  --am-timberline: #1c2612;
-  --am-timberline-deep: #131a0c;
-  --am-notch: #273428;
-  --am-rust: #c94a22;
-  --am-rust-hover: #ad3c18;
-  --am-sky: #1a659e;
-  --am-nav-bar: #eceee8;
-  --am-paper: #f8f8f3;
-  --am-parchment: #f1eee4;
-  --am-white: #ffffff;
-  --am-slate-bg: #18211b;
-  --am-slate-surface: #222e26;
+  /* Vintage Alpine Meadows Plaque Palette */
+  --lodge-spruce: #273b30;
+  --lodge-spruce-deep: #1b2a22;
+  --lodge-spruce-darkest: #131e18;
+  --lodge-olive: #4b5f12;
+  --lodge-wood-frame: #3f2f22;
+  --lodge-wood-dark: #251b13;
+  --lodge-parchment: #f3e8d2;
+  --lodge-parchment-warm: #eadbc0;
+  --lodge-paper-card: #faf3e4;
+  --lodge-gold: #e7c482;
+  --lodge-gold-bright: #f4dfae;
+  --lodge-rust: #b5492b;
+  --lodge-rust-hover: #96381e;
+  --lodge-index-rust: #93361b;
+  --lodge-cinema: #19241e;
+  --lodge-cinema-surface: #23332a;
 
   /* Inks & Rules */
-  --ink-primary: #1a2214;
-  --ink-secondary: #435036;
-  --ink-on-dark: #f4f6ef;
-  --ink-on-dark-muted: #d2dcc6;
-  --rule-light: #d7dccd;
-  --rule-dark: rgba(244, 246, 239, 0.18);
+  --ink-primary: #24201e;
+  --ink-secondary: #4a4035;
+  --ink-on-dark: #f4ebd8;
+  --ink-on-dark-muted: #d8ccb3;
+  --rule-ink: #24201e;
+  --rule-parchment: #c9b899;
+  --rule-dark: rgba(244, 235, 216, 0.2);
 
   /* Typography */
+  --font-lodge: "Uncial Antiqua", Georgia, serif;
+  --font-welcome: "Cinzel Decorative", Georgia, serif;
   --font-display: "Barlow Condensed", "Helvetica Neue", Arial, sans-serif;
   --font-body: "Work Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Rhythm & Radii */
+  /* Radii & Shadows */
   --radius-sm: 3px;
-  --radius-md: 6px;
-  --shadow-badge: 0 12px 26px rgba(14, 24, 10, 0.32);
-  --shadow-card: 0 10px 28px rgba(24, 34, 16, 0.08);
-  --shadow-pin: 0 4px 14px rgba(18, 28, 14, 0.36);
-
-  /* Motion */
+  --radius-md: 5px;
+  --shadow-plaque: 0 18px 40px rgba(24, 17, 10, 0.28);
+  --shadow-mat: 0 8px 22px rgba(36, 28, 18, 0.1);
+  --shadow-pin: 0 4px 12px rgba(18, 24, 16, 0.4);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -85,7 +105,7 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: var(--am-timberline-deep);
+  background-color: var(--lodge-spruce-darkest);
   color: var(--ink-primary);
   font-family: var(--font-body);
   font-size: 16px;
@@ -95,19 +115,19 @@ html {
 
 body {
   margin: 0;
-  background-color: var(--am-paper);
+  background-color: var(--lodge-parchment);
   color: var(--ink-primary);
   overflow-x: clip;
 }
 
 /* Browser Surface Theming */
 ::selection {
-  background: var(--am-olive);
-  color: var(--am-white);
+  background: var(--lodge-spruce);
+  color: var(--lodge-gold-bright);
 }
 
 :focus-visible {
-  outline: 2px solid var(--am-rust);
+  outline: 2px solid var(--lodge-rust);
   outline-offset: 3px;
 }
 
@@ -116,12 +136,12 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--am-parchment);
+  background: var(--lodge-parchment-warm);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--am-olive);
-  border: 2px solid var(--am-parchment);
+  background: var(--lodge-spruce);
+  border: 2px solid var(--lodge-parchment-warm);
   border-radius: 6px;
 }
 
@@ -141,8 +161,8 @@ a {
   left: -9999px;
   top: 0;
   z-index: 1000;
-  background: var(--am-timberline);
-  color: var(--am-white);
+  background: var(--lodge-spruce);
+  color: var(--lodge-gold-bright);
   padding: 0.75rem 1.25rem;
   font-weight: 600;
   text-decoration: none;
@@ -154,115 +174,81 @@ a {
 }
 
 .container {
-  width: min(1160px, calc(100% - 3rem));
+  width: min(1180px, calc(100% - 3rem));
   margin-inline: auto;
 }
 
 /* ==========================================================================
-   Header & Hanging Alpine Meadows Olive Flag Badge (Moment Skis Grammar)
+   Aged-Parchment Lodge Navigation Bar with Double Hairline Rule
    ========================================================================== */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 200;
-  background: var(--am-nav-bar);
-  border-bottom: 3px solid var(--am-timberline);
+  background: var(--lodge-parchment);
 }
 
 .header-inner {
-  position: relative;
   width: min(1320px, calc(100% - 2.5rem));
-  height: 62px;
+  min-height: 58px;
   margin-inline: auto;
   display: flex;
   align-items: center;
   justify-content: center;
+  position: relative;
 }
 
-.hanging-badge {
-  position: absolute;
-  left: 0;
-  top: 0;
-  width: 146px;
-  padding: 14px 12px 15px;
-  background: var(--am-olive);
-  color: var(--am-white);
-  text-decoration: none;
-  display: flex;
-  flex-direction: column;
+.header-mini-brand {
+  display: none;
   align-items: center;
-  text-align: center;
-  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
-  box-shadow: var(--shadow-badge);
-  z-index: 220;
-  transition: transform 0.28s var(--ease-out), background-color 0.2s ease;
-}
-
-.hanging-badge:hover {
-  background: var(--am-olive-dark);
-  transform: translateY(2px);
-}
-
-.hanging-badge-mark {
-  width: 78px;
-  height: 78px;
-  border-radius: 50%;
-  background: var(--am-white);
-  padding: 3px;
-  margin-bottom: 9px;
-  object-fit: contain;
-}
-
-.hanging-badge-name {
+  gap: 0.55rem;
+  text-decoration: none;
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 1.15rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  line-height: 1.05;
+  color: var(--lodge-spruce);
 }
 
-.hanging-badge-est {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  color: #ffffff;
-  margin-top: 3px;
+.header-mini-brand img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
 }
 
 .main-nav {
   display: flex;
   align-items: center;
-  gap: 0.9rem;
-  padding-left: 110px;
+  gap: 1.05rem;
+  padding: 0.5rem 0;
 }
 
 .nav-link {
   font-family: var(--font-body);
-  font-size: 0.82rem;
+  font-size: 0.84rem;
   font-weight: 700;
   letter-spacing: 0.09em;
   text-transform: uppercase;
   text-decoration: none;
   color: var(--ink-primary);
-  padding: 0.35rem 0.45rem;
+  padding: 0.35rem 0.5rem;
   border-radius: var(--radius-sm);
   transition: color 0.18s ease, background-color 0.18s ease;
 }
 
 .nav-link:hover,
 .nav-link[aria-current="true"] {
-  color: var(--am-white);
-  background: var(--am-olive);
+  background: var(--lodge-spruce);
+  color: var(--lodge-gold-bright);
 }
 
 .nav-num {
   font-family: var(--font-mono);
-  font-size: 0.76rem;
+  font-size: 0.78rem;
   font-variant-numeric: tabular-nums;
-  opacity: 0.72;
-  margin-right: 0.25rem;
+  opacity: 0.78;
+  margin-right: 0.22rem;
 }
 
 .nav-link:hover .nav-num,
@@ -271,11 +257,19 @@ a {
 }
 
 .nav-sep {
-  width: 5px;
-  height: 5px;
-  background: #a5ae98;
-  transform: rotate(45deg);
+  width: 4px;
+  height: 4px;
+  background: var(--ink-secondary);
+  border-radius: 50%;
+  opacity: 0.65;
   flex: none;
+}
+
+.header-double-rule {
+  height: 6px;
+  border-top: 2px solid var(--rule-ink);
+  border-bottom: 1px solid var(--rule-ink);
+  background: var(--lodge-parchment);
 }
 
 .mobile-nav-toggle {
@@ -283,11 +277,11 @@ a {
   margin-left: auto;
   align-items: center;
   gap: 0.45rem;
-  background: var(--am-timberline);
-  color: var(--am-white);
-  border: none;
+  background: var(--lodge-spruce);
+  color: var(--lodge-gold-bright);
+  border: 1px solid var(--rule-ink);
   border-radius: var(--radius-sm);
-  padding: 0.48rem 0.78rem;
+  padding: 0.45rem 0.75rem;
   font-family: var(--font-body);
   font-size: 0.8rem;
   font-weight: 700;
@@ -297,22 +291,22 @@ a {
 }
 
 .mobile-nav-drawer {
-  background: var(--am-timberline);
+  background: var(--lodge-spruce-deep);
   padding: 0.75rem 1.25rem 1rem;
-  border-top: 1px solid var(--rule-dark);
+  border-bottom: 2px solid var(--rule-ink);
 }
 
 .mobile-nav-link {
   display: block;
-  padding: 0.65rem 0.25rem;
-  color: var(--am-white);
+  padding: 0.68rem 0.25rem;
+  color: var(--lodge-gold-bright);
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 1.18rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   text-decoration: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--rule-dark);
 }
 
 .mobile-nav-link:last-child {
@@ -320,76 +314,95 @@ a {
 }
 
 /* ==========================================================================
-   Full-Bleed Vintage Kodachrome Alpine Meadows Hero
+   Vintage Wood-Plaque Framed Hero (Mockup B Architecture)
    ========================================================================== */
-.hero-stage {
+.plaque-hero-band {
+  background: var(--lodge-parchment);
+  padding: clamp(0.85rem, 1.8vw, 1.35rem) clamp(0.85rem, 2.2vw, 2rem) clamp(1.35rem, 2.5vw, 2rem);
+}
+
+.plaque-wood-frame {
+  width: min(1360px, 100%);
+  margin-inline: auto;
+  padding: clamp(10px, 1.15vw, 16px);
+  background:
+    repeating-linear-gradient(
+      92deg,
+      rgba(255, 224, 180, 0.04) 0px,
+      rgba(255, 224, 180, 0.04) 2px,
+      rgba(15, 10, 6, 0.09) 2px,
+      rgba(15, 10, 6, 0.09) 6px
+    ),
+    linear-gradient(150deg, #523e2e 0%, #3a2b1f 48%, #2a1e15 100%);
+  border: 2px solid var(--lodge-wood-dark);
+  box-shadow: var(--shadow-plaque);
+}
+
+.plaque-canvas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 92px;
+  border: 2px solid var(--rule-ink);
+  background: var(--lodge-parchment);
+  overflow: hidden;
+}
+
+.plaque-scene {
   position: relative;
-  width: 100%;
-  min-height: clamp(500px, 68vh, 640px);
+  min-height: clamp(470px, 60vh, 590px);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
+  justify-content: space-between;
   overflow: hidden;
-  background: var(--am-sky);
+  background-color: #2e241b;
 }
 
-.hero-notch {
-  position: relative;
-  z-index: 30;
-  display: inline-flex;
-  align-items: center;
-  gap: 0.65rem;
-  padding: 0.42rem 1.35rem 0.5rem;
-  background: var(--am-notch);
-  color: var(--am-white);
-  font-family: var(--font-display);
-  font-size: 0.98rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-  border-radius: 0 0 6px 6px;
-  box-shadow: 0 6px 16px rgba(10, 18, 12, 0.32);
-}
-
-.hero-backdrop-img {
+.plaque-scene-img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 44%;
+  object-position: center 40%;
   z-index: 1;
 }
 
-.hero-scrim {
+.plaque-vignette {
   position: absolute;
   inset: 0;
   z-index: 2;
-  background: linear-gradient(
-    to bottom,
-    rgba(13, 39, 64, 0.48) 0%,
-    rgba(13, 39, 64, 0.34) 38%,
-    rgba(13, 39, 64, 0.05) 66%,
-    rgba(18, 28, 16, 0.12) 100%
-  );
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(28, 20, 14, 0.24) 0%,
+      rgba(28, 20, 14, 0) 26%,
+      rgba(28, 20, 14, 0) 64%,
+      rgba(243, 232, 210, 0.92) 86%,
+      rgba(243, 232, 210, 0.98) 100%
+    );
   pointer-events: none;
 }
 
-.hero-content {
+.plaque-motto {
   position: relative;
   z-index: 10;
-  width: min(820px, calc(100% - 2.5rem));
-  margin-top: clamp(2.4rem, 6vh, 4.2rem);
-  text-align: center;
-  color: var(--am-white);
-  animation: heroReveal 0.75s var(--ease-out) both;
+  margin: 0;
+  padding: clamp(1rem, 2.2vw, 1.75rem) clamp(1.25rem, 2.8vw, 2.4rem) 0;
+  text-align: right;
+  font-family: var(--font-lodge);
+  font-size: clamp(1.55rem, 3.1vw, 2.65rem);
+  line-height: 1.08;
+  letter-spacing: 0.02em;
+  color: var(--lodge-gold-bright);
+  text-shadow:
+    0 2px 0 rgba(0, 0, 0, 0.72),
+    0 4px 16px rgba(0, 0, 0, 0.55);
+  animation: heroSettle 0.7s var(--ease-out) both;
 }
 
-@keyframes heroReveal {
+@keyframes heroSettle {
   from {
     opacity: 0.01;
-    transform: translateY(14px);
+    transform: translateY(10px);
   }
   to {
     opacity: 1;
@@ -397,282 +410,186 @@ a {
   }
 }
 
-.hero-title {
+.plaque-lower-bar {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.65rem;
+  padding: 1.05rem clamp(1.2rem, 2.5vw, 2rem) 1.15rem;
+  background: rgba(243, 232, 210, 0.9);
+  border-top: 1px solid rgba(36, 32, 30, 0.14);
+}
+
+.plaque-lockup {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex: none;
+}
+
+.plaque-am-mark {
+  width: 74px;
+  height: 74px;
+  border-radius: 50%;
+  background: var(--lodge-parchment);
+  padding: 2px;
+  object-fit: contain;
+  filter: hue-rotate(36deg) saturate(0.75) brightness(0.68);
+}
+
+.plaque-wordmark {
+  display: flex;
+  flex-direction: column;
+}
+
+.plaque-wordmark-main {
+  font-family: var(--font-body);
+  font-size: 1.65rem;
+  font-weight: 800;
+  line-height: 0.94;
+  letter-spacing: -0.025em;
+  color: var(--ink-primary);
+}
+
+.plaque-wordmark-loc {
+  margin-top: 0.22rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink-secondary);
+}
+
+.plaque-headline-group {
+  flex: 1 1 280px;
+  padding-left: 1.35rem;
+  border-left: 2px solid var(--rule-ink);
+}
+
+.plaque-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.85rem, 6.1vw, 4.8rem);
+  font-size: clamp(1.6rem, 2.45vw, 2.15rem);
   font-weight: 700;
-  line-height: 0.98;
-  letter-spacing: 0.025em;
+  line-height: 1.06;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
-  text-wrap: balance;
-  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.45);
+  color: var(--ink-primary);
 }
 
-.hero-subtitle {
-  margin: 0.85rem auto 0;
-  max-width: 58ch;
-  font-family: var(--font-body);
-  font-size: clamp(0.95rem, 1.3vw, 1.12rem);
-  font-weight: 600;
-  letter-spacing: 0.07em;
-  text-transform: uppercase;
-  color: #f3f7fa;
-  font-variant-numeric: tabular-nums;
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.55);
+.plaque-title-break {
+  display: block;
+  color: var(--lodge-spruce);
 }
 
-.hero-actions {
-  margin-top: 1.55rem;
-  display: flex;
-  justify-content: center;
+.plaque-cta-wrap {
+  flex: none;
 }
 
-.btn-rust {
+.btn-lodge-rust {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  padding: 0.82rem 1.75rem;
-  background: var(--am-rust);
-  color: var(--am-white);
+  padding: 0.8rem 1.55rem;
+  background: var(--lodge-rust);
+  color: #ffffff;
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 700;
-  letter-spacing: 0.09em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
   text-decoration: none;
+  border: 1px solid #752915;
   border-radius: var(--radius-sm);
-  box-shadow: 0 8px 22px rgba(24, 12, 6, 0.34);
-  transition: background-color 0.2s ease, transform 0.22s var(--ease-out);
+  box-shadow: 0 6px 16px rgba(36, 20, 12, 0.25);
+  transition: background-color 0.2s ease, transform 0.2s var(--ease-out);
 }
 
-.btn-rust:hover {
-  background: var(--am-rust-hover);
+.btn-lodge-rust:hover {
+  background: var(--lodge-rust-hover);
   transform: translateY(-2px);
 }
 
-/* ==========================================================================
-   5-Tile Moment Skis Edge-to-Edge Editorial Proof Strip
-   ========================================================================== */
-.proof-strip {
-  display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 8px;
-  padding: 8px;
-  background: var(--am-white);
-  border-top: 3px solid var(--am-timberline);
-  border-bottom: 1px solid var(--rule-light);
-}
-
-.proof-tile {
-  position: relative;
+/* Iconic Vertical Deep-Spruce WELCOME Rail */
+.welcome-rail {
   display: flex;
   flex-direction: column;
-  justify-content: flex-end;
-  aspect-ratio: 16 / 10;
-  overflow: hidden;
-  text-decoration: none;
-  background: var(--am-timberline);
-}
-
-.proof-tile img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform 0.45s var(--ease-out);
-}
-
-.proof-tile--photo img {
-  object-position: center 25%;
-}
-
-.proof-tile--seal {
-  background: #f4f1e6;
+  align-items: center;
   justify-content: space-between;
+  padding: clamp(1.3rem, 2.5vw, 2.1rem) 0.5rem;
+  background-color: #273b30;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.02) 0px,
+      rgba(255, 255, 255, 0.02) 2px,
+      rgba(0, 0, 0, 0.08) 2px,
+      rgba(0, 0, 0, 0.08) 5px
+    ),
+    linear-gradient(180deg, #273b30 0%, #1d2d24 100%);
+  border-left: 2px solid var(--rule-ink);
+  color: var(--lodge-gold);
+  user-select: none;
 }
 
-.proof-seal-media {
-  position: relative;
-  flex: 1;
-  min-height: 0;
-  overflow: hidden;
-}
-
-.proof-tile--seal img {
-  position: absolute;
-  inset: 4px 10px;
-  width: calc(100% - 20px);
-  height: calc(100% - 8px);
-  object-fit: contain;
-}
-
-.proof-tile:hover img {
-  transform: scale(1.04);
-}
-
-.proof-tile-label {
-  position: relative;
-  z-index: 3;
-  padding: 0.55rem 0.75rem;
-  background: linear-gradient(to top, rgba(18, 28, 12, 0.88), rgba(18, 28, 12, 0.1));
-  color: var(--am-white);
-  font-family: var(--font-display);
-  font-size: 0.96rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-
-.proof-tile-label--light {
-  background: var(--am-olive);
-  color: var(--am-white);
-  text-align: center;
-  padding: 0.36rem 0.6rem;
-  flex: none;
-}
-
-.proof-tile--olive {
-  background: linear-gradient(155deg, #4b5e0f 0%, #344308 100%);
-  color: var(--am-white);
-  padding: 1.05rem 1.15rem;
-  justify-content: center;
-  align-items: flex-start;
-}
-
-.proof-topo {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  pointer-events: none;
-}
-
-.proof-olive-kicker {
-  position: relative;
-  z-index: 2;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #ffffff;
-}
-
-.proof-olive-big {
-  position: relative;
-  z-index: 2;
-  margin-top: 0.18rem;
-  font-family: var(--font-display);
-  font-size: clamp(1.35rem, 2vw, 1.9rem);
+.welcome-letter {
+  font-family: var(--font-welcome);
+  font-size: clamp(2.1rem, 3.2vw, 2.95rem);
   font-weight: 700;
   line-height: 1;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-}
-
-.proof-olive-sub {
-  position: relative;
-  z-index: 2;
-  margin-top: 0.4rem;
-  font-size: 0.78rem;
-  font-weight: 500;
-  color: #edf3df;
-  line-height: 1.35;
+  color: var(--lodge-gold);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
 /* ==========================================================================
-   Editorial Lead Dispatch Band
-   ========================================================================== */
-.intro-dispatch {
-  background: var(--am-white);
-  border-bottom: 1px solid var(--rule-light);
-  padding: 2.25rem 0;
-}
-
-.intro-dispatch-inner {
-  display: flex;
-  align-items: center;
-  gap: 2rem;
-}
-
-.intro-crest {
-  flex: none;
-  width: 104px;
-  height: 104px;
-  padding: 8px;
-  background: var(--am-paper);
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-md);
-  display: grid;
-  place-items: center;
-}
-
-.intro-lead {
-  margin: 0;
-  font-family: var(--font-body);
-  font-size: clamp(1.08rem, 1.45vw, 1.24rem);
-  font-weight: 600;
-  line-height: 1.5;
-  color: var(--ink-primary);
-  max-width: 70ch;
-}
-
-.intro-note {
-  margin: 0.55rem 0 0;
-  font-size: 0.94rem;
-  color: var(--ink-secondary);
-  max-width: 68ch;
-}
-
-/* ==========================================================================
-   Shared Application Sections & Editorial Hierarchy
+   Shared Vintage Editorial Sections
    ========================================================================== */
 .app-section {
-  padding: clamp(3.6rem, 6.5vw, 5.4rem) 0;
+  padding: clamp(3.4rem, 6vw, 5rem) 0;
   scroll-margin-top: 72px;
 }
 
-.section-paper {
-  background: var(--am-paper);
-  border-bottom: 1px solid var(--rule-light);
+.section-parchment-light {
+  background: var(--lodge-parchment);
+  border-bottom: 1px solid var(--rule-parchment);
 }
 
-.section-parchment {
-  background: var(--am-parchment);
-  border-bottom: 1px solid var(--rule-light);
+.section-parchment-warm {
+  background: var(--lodge-parchment-warm);
+  border-bottom: 1px solid var(--rule-parchment);
 }
 
-.section-slate {
-  background: var(--am-slate-bg);
+.section-lodge-cinema {
+  background: var(--lodge-cinema);
   color: var(--ink-on-dark);
+  border-top: 2px solid var(--rule-ink);
 }
 
-.section-timberline {
-  background: var(--am-timberline);
+.section-spruce-finale {
+  background: var(--lodge-spruce-deep);
   color: var(--ink-on-dark);
-  border-top: 2px solid var(--am-olive);
+  border-top: 2px solid var(--lodge-gold);
 }
 
 .section-header {
-  margin-bottom: 2.4rem;
-  padding-bottom: 1.15rem;
-  border-bottom: 2px solid var(--am-olive);
+  margin-bottom: 2.2rem;
+  padding-bottom: 1rem;
+  border-bottom: 2px solid var(--lodge-spruce);
 }
 
 .section-header--dark {
-  border-bottom-color: rgba(244, 246, 239, 0.24);
+  border-bottom-color: rgba(231, 196, 130, 0.35);
 }
 
 .section-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.15rem, 3.9vw, 3.1rem);
+  font-size: clamp(2.15rem, 3.8vw, 3rem);
   font-weight: 700;
   line-height: 1.02;
-  letter-spacing: 0.025em;
+  letter-spacing: 0.03em;
   text-transform: uppercase;
   display: flex;
   align-items: baseline;
@@ -683,17 +600,17 @@ a {
   font-family: var(--font-mono);
   font-size: 1.35rem;
   font-weight: 700;
-  color: #a43513;
+  color: var(--lodge-index-rust);
   font-variant-numeric: tabular-nums;
 }
 
 .section-header--dark .section-index {
-  color: #f08a66;
+  color: var(--lodge-gold);
 }
 
 .section-subtitle {
-  margin: 0.65rem 0 0;
-  font-size: 1.04rem;
+  margin: 0.55rem 0 0;
+  font-size: 1.02rem;
   color: var(--ink-secondary);
   max-width: 66ch;
 }
@@ -704,58 +621,56 @@ a {
 
 .lead-paragraph {
   margin: 0 0 1rem;
-  font-size: 1.12rem;
+  font-size: 1.08rem;
   font-weight: 500;
-  line-height: 1.62;
+  line-height: 1.65;
   color: var(--ink-primary);
-  max-width: 66ch;
 }
 
 .body-paragraph {
-  margin: 0 0 1.2rem;
-  font-size: 1rem;
-  line-height: 1.7;
+  margin: 0 0 1.05rem;
+  font-size: 0.98rem;
+  line-height: 1.68;
   color: var(--ink-secondary);
-  max-width: 68ch;
 }
 
 /* ==========================================================================
-   Section 01 — About You
+   Section 01 — About You (Mockup B Vintage Editorial Trio + Dossier)
    ========================================================================== */
-.about-grid {
+.about-editorial-trio {
   display: grid;
-  grid-template-columns: minmax(270px, 340px) minmax(0, 1fr);
-  gap: clamp(2rem, 4vw, 3.5rem);
+  grid-template-columns: minmax(220px, 270px) minmax(0, 1.45fr) minmax(220px, 270px);
+  gap: clamp(1.5rem, 3vw, 2.5rem);
   align-items: start;
 }
 
-.portrait-plate {
+.vintage-photo-mat {
   margin: 0;
-  background: var(--am-white);
-  padding: 12px 12px 16px;
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-sm);
-  box-shadow: var(--shadow-card);
+  background: var(--lodge-paper-card);
+  padding: 10px 10px 14px;
+  border: 2px solid var(--rule-ink);
+  box-shadow: var(--shadow-mat);
 }
 
-.portrait-plate img {
+.vintage-photo-mat img {
   width: 100%;
-  aspect-ratio: 4 / 4.35;
+  aspect-ratio: 4 / 3.8;
   object-fit: cover;
   object-position: center 22%;
-  border-radius: 2px;
+  border: 1px solid var(--rule-parchment);
+  filter: sepia(0.14) contrast(1.03);
 }
 
 .portrait-caption {
-  margin-top: 0.9rem;
+  margin-top: 0.75rem;
   display: flex;
   flex-direction: column;
-  gap: 0.2rem;
+  gap: 0.18rem;
 }
 
 .portrait-caption strong {
   font-family: var(--font-display);
-  font-size: 1.35rem;
+  font-size: 1.25rem;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   color: var(--ink-primary);
@@ -763,43 +678,115 @@ a {
 
 .portrait-caption span {
   font-family: var(--font-mono);
-  font-size: 0.8rem;
-  color: var(--am-olive);
-  font-weight: 600;
-}
-
-.dossier-list {
-  margin: 1.65rem 0 0;
-  border-top: 1px solid var(--rule-light);
-}
-
-.dossier-row {
-  display: grid;
-  grid-template-columns: minmax(150px, 210px) minmax(0, 1fr);
-  gap: 1rem;
-  padding: 0.85rem 0;
-  border-bottom: 1px solid var(--rule-light);
-}
-
-.dossier-row dt {
-  font-family: var(--font-mono);
   font-size: 0.78rem;
+  color: var(--lodge-spruce);
+  font-weight: 700;
+}
+
+.about-columns {
+  column-count: 1;
+}
+
+.intro-plain-note {
+  margin-bottom: 0;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--rule-parchment);
+  font-style: italic;
+  color: var(--ink-primary);
+}
+
+.map-inset-card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  background: var(--lodge-paper-card);
+  padding: 10px 10px 14px;
+  border: 2px solid var(--rule-ink);
+  box-shadow: var(--shadow-mat);
+  transition: transform 0.22s var(--ease-out);
+}
+
+.map-inset-card:hover {
+  transform: translateY(-2px);
+}
+
+.map-inset-frame {
+  overflow: hidden;
+  border: 1px solid var(--rule-parchment);
+  aspect-ratio: 16 / 10;
+}
+
+.map-inset-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(0.18) contrast(1.02);
+  transition: transform 0.4s var(--ease-out);
+}
+
+.map-inset-card:hover .map-inset-frame img {
+  transform: scale(1.04);
+}
+
+.map-inset-caption {
+  margin-top: 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--lodge-spruce);
+}
+
+.map-inset-sub {
+  margin-top: 0.15rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--ink-secondary);
+}
+
+.dossier-band {
+  margin-top: 2.4rem;
+  padding-top: 1.8rem;
+  border-top: 1px solid var(--rule-parchment);
+}
+
+.dossier-grid {
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.1rem;
+}
+
+.dossier-cell {
+  background: var(--lodge-paper-card);
+  border: 1px solid var(--rule-parchment);
+  padding: 1rem 1.15rem;
+}
+
+.dossier-cell--wide {
+  grid-column: 1 / -1;
+}
+
+.dossier-cell dt {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--am-olive);
-  padding-top: 0.12rem;
+  color: var(--lodge-spruce);
+  margin-bottom: 0.3rem;
 }
 
-.dossier-row dd {
+.dossier-cell dd {
   margin: 0;
-  font-size: 0.98rem;
-  color: var(--ink-primary);
+  font-size: 0.96rem;
   font-weight: 500;
+  color: var(--ink-primary);
 }
 
 .about-links {
-  margin-top: 1.6rem;
+  margin-top: 1.35rem;
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
@@ -810,10 +797,10 @@ a {
   align-items: center;
   gap: 0.4rem;
   padding: 0.55rem 1rem;
-  background: var(--am-white);
-  border: 1px solid var(--am-olive);
+  background: var(--lodge-paper-card);
+  border: 1px solid var(--lodge-spruce);
   border-radius: var(--radius-sm);
-  color: var(--am-olive-dark);
+  color: var(--lodge-spruce);
   font-size: 0.88rem;
   font-weight: 700;
   text-decoration: none;
@@ -821,8 +808,8 @@ a {
 }
 
 .editorial-link:hover {
-  background: var(--am-olive);
-  color: var(--am-white);
+  background: var(--lodge-spruce);
+  color: var(--lodge-gold-bright);
 }
 
 /* ==========================================================================
@@ -831,24 +818,23 @@ a {
 .qa-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.4rem;
-  margin-bottom: 1.8rem;
+  gap: 1.35rem;
+  margin-bottom: 1.65rem;
 }
 
 .qa-entry {
-  background: var(--am-white);
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-sm);
+  background: var(--lodge-paper-card);
+  border: 1px solid var(--rule-parchment);
   padding: 1.45rem 1.5rem;
 }
 
 .qa-question {
   margin: 0 0 0.65rem;
   font-family: var(--font-display);
-  font-size: 1.32rem;
+  font-size: 1.35rem;
   font-weight: 700;
-  line-height: 1.15;
-  color: var(--am-olive-dark);
+  line-height: 1.14;
+  color: var(--lodge-spruce);
   text-transform: uppercase;
   letter-spacing: 0.02em;
 }
@@ -861,15 +847,14 @@ a {
 }
 
 .love-most-callout {
-  background: var(--am-white);
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-sm);
-  padding: 1.85rem 2rem;
-  margin-bottom: 2.8rem;
+  background: var(--lodge-paper-card);
+  border: 2px solid var(--rule-ink);
+  padding: 1.8rem 2rem;
+  margin-bottom: 2.6rem;
 }
 
 .callout-question {
-  margin: 0 0 0.7rem;
+  margin: 0 0 0.65rem;
   font-family: var(--font-display);
   font-size: 1.55rem;
   font-weight: 700;
@@ -880,7 +865,7 @@ a {
 
 .callout-answer {
   margin: 0;
-  font-size: 1.06rem;
+  font-size: 1.05rem;
   line-height: 1.72;
   color: var(--ink-secondary);
   max-width: 78ch;
@@ -888,12 +873,11 @@ a {
 
 /* Interactive Vintage Alpine Meadows Trail Map */
 .alpine-map-feature {
-  background: var(--am-white);
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-md);
+  background: var(--lodge-paper-card);
+  border: 2px solid var(--rule-ink);
   overflow: hidden;
-  box-shadow: var(--shadow-card);
-  margin-bottom: 3rem;
+  box-shadow: var(--shadow-mat);
+  margin-bottom: 2.8rem;
   scroll-margin-top: 84px;
 }
 
@@ -902,15 +886,15 @@ a {
   align-items: flex-end;
   justify-content: space-between;
   gap: 1.25rem;
-  padding: 1.5rem 1.8rem 1.25rem;
-  border-bottom: 1px solid var(--rule-light);
-  background: var(--am-paper);
+  padding: 1.45rem 1.75rem 1.2rem;
+  border-bottom: 1px solid var(--rule-parchment);
+  background: var(--lodge-parchment);
 }
 
 .map-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.75rem;
+  font-size: 1.78rem;
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
@@ -930,11 +914,10 @@ a {
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--am-olive-dark);
-  background: #e9efe0;
-  border: 1px solid #cad6b4;
+  color: var(--lodge-spruce);
+  background: var(--lodge-paper-card);
+  border: 1px solid var(--lodge-spruce);
   padding: 0.42rem 0.75rem;
-  border-radius: var(--radius-sm);
   font-variant-numeric: tabular-nums;
 }
 
@@ -942,7 +925,7 @@ a {
   position: relative;
   width: 100%;
   aspect-ratio: 16 / 9;
-  background: var(--am-sky);
+  background: #2f5c78;
   overflow: hidden;
 }
 
@@ -950,6 +933,7 @@ a {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  filter: sepia(0.14) saturate(0.95);
 }
 
 .map-pins {
@@ -963,10 +947,10 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  padding: 0.36rem 0.72rem;
-  background: rgba(24, 34, 18, 0.9);
-  color: var(--am-white);
-  border: 2px solid var(--am-white);
+  padding: 0.36rem 0.74rem;
+  background: rgba(27, 42, 34, 0.92);
+  color: var(--lodge-gold-bright);
+  border: 2px solid var(--lodge-parchment);
   border-radius: 999px;
   font-family: var(--font-display);
   font-size: 0.92rem;
@@ -983,7 +967,7 @@ a {
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: var(--am-rust);
+  background: var(--lodge-gold);
   flex: none;
 }
 
@@ -995,20 +979,37 @@ a {
   line-height: 1;
 }
 
+.map-pin:hover {
+  transform: translate(-50%, -56%) scale(1.04);
+  background: var(--lodge-spruce);
+}
+
+.map-pin[aria-selected="true"] {
+  background: var(--lodge-rust);
+  color: #ffffff;
+  border-color: #ffffff;
+  transform: translate(-50%, -56%) scale(1.06);
+  z-index: 5;
+}
+
+.map-pin[aria-selected="true"] .map-pin-dot {
+  background: #ffffff;
+}
+
 .map-mobile-tabs {
   display: none;
   flex-wrap: wrap;
   gap: 0.45rem;
   padding: 0.9rem 1rem;
-  background: var(--am-paper);
-  border-top: 1px solid var(--rule-light);
+  background: var(--lodge-parchment);
+  border-top: 1px solid var(--rule-parchment);
 }
 
 .map-mobile-tab {
   padding: 0.4rem 0.72rem;
-  background: var(--am-white);
+  background: var(--lodge-paper-card);
   color: var(--ink-primary);
-  border: 1px solid var(--rule-light);
+  border: 1px solid var(--rule-parchment);
   border-radius: var(--radius-sm);
   font-family: var(--font-display);
   font-size: 0.92rem;
@@ -1019,31 +1020,15 @@ a {
 }
 
 .map-mobile-tab[aria-selected="true"] {
-  background: var(--am-rust);
-  color: var(--am-white);
-  border-color: var(--am-rust);
-}
-
-.map-pin:hover {
-  transform: translate(-50%, -56%) scale(1.04);
-  background: var(--am-olive);
-}
-
-.map-pin[aria-selected="true"] {
-  background: var(--am-rust);
-  border-color: var(--am-white);
-  transform: translate(-50%, -56%) scale(1.06);
-  z-index: 5;
-}
-
-.map-pin[aria-selected="true"] .map-pin-dot {
-  background: var(--am-white);
+  background: var(--lodge-rust);
+  color: #ffffff;
+  border-color: var(--lodge-rust);
 }
 
 .map-note-panel {
   padding: 1.5rem 1.8rem 1.75rem;
-  background: var(--am-timberline);
-  color: var(--am-white);
+  background: var(--lodge-spruce-deep);
+  color: var(--ink-on-dark);
 }
 
 .map-note-meta {
@@ -1059,7 +1044,7 @@ a {
   font-size: 1.55rem;
   letter-spacing: 0.03em;
   text-transform: uppercase;
-  color: var(--am-white);
+  color: var(--lodge-gold-bright);
   font-variant-numeric: tabular-nums;
 }
 
@@ -1068,20 +1053,19 @@ a {
   font-size: 0.78rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: #d6e4be;
+  color: var(--ink-on-dark-muted);
 }
 
 .map-zone-terrain {
   padding: 0.18rem 0.55rem;
-  border: 1px solid rgba(255, 255, 255, 0.24);
-  border-radius: var(--radius-sm);
+  border: 1px solid rgba(231, 196, 130, 0.35);
 }
 
 .map-note-body {
   margin: 0;
   font-size: 1rem;
   line-height: 1.65;
-  color: var(--ink-on-dark-muted);
+  color: var(--ink-on-dark);
   max-width: 74ch;
 }
 
@@ -1097,7 +1081,7 @@ a {
 .subsection-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 1.7rem;
+  font-size: 1.72rem;
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
@@ -1118,9 +1102,8 @@ a {
 
 .photo-card {
   margin: 0;
-  background: var(--am-white);
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-sm);
+  background: var(--lodge-paper-card);
+  border: 2px solid var(--rule-ink);
   overflow: hidden;
   display: flex;
   flex-direction: column;
@@ -1130,7 +1113,8 @@ a {
   display: block;
   padding: 0;
   border: none;
-  background: var(--am-timberline);
+  border-bottom: 1px solid var(--rule-parchment);
+  background: var(--lodge-spruce-deep);
   cursor: zoom-in;
   overflow: hidden;
   aspect-ratio: 4 / 3;
@@ -1169,7 +1153,7 @@ a {
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--am-olive);
+  color: var(--lodge-spruce);
   margin-bottom: 0.5rem;
 }
 
@@ -1191,11 +1175,10 @@ a {
 }
 
 .interests-ledger {
-  background: var(--am-white);
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-sm);
+  background: var(--lodge-paper-card);
+  border: 2px solid var(--rule-ink);
   padding: 1.6rem 1.7rem;
-  box-shadow: var(--shadow-card);
+  box-shadow: var(--shadow-mat);
 }
 
 .ledger-title,
@@ -1223,9 +1206,8 @@ a {
   align-items: flex-start;
   gap: 0.75rem;
   padding: 0.72rem 0.85rem;
-  background: var(--am-paper);
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-sm);
+  background: var(--lodge-parchment);
+  border: 1px solid var(--rule-parchment);
   font-size: 0.95rem;
   font-weight: 600;
   color: var(--ink-primary);
@@ -1237,9 +1219,8 @@ a {
   width: 20px;
   height: 20px;
   margin-top: 1px;
-  border-radius: 3px;
-  background: var(--am-olive);
-  color: var(--am-white);
+  background: var(--lodge-spruce);
+  color: var(--lodge-gold-bright);
   display: grid;
   place-items: center;
 }
@@ -1252,9 +1233,8 @@ a {
 }
 
 .highlight-item {
-  background: var(--am-white);
-  border: 1px solid var(--rule-light);
-  border-radius: var(--radius-sm);
+  background: var(--lodge-paper-card);
+  border: 1px solid var(--rule-parchment);
   padding: 1.25rem 1.3rem;
 }
 
@@ -1265,7 +1245,7 @@ a {
   font-weight: 700;
   letter-spacing: 0.02em;
   text-transform: uppercase;
-  color: var(--am-olive-dark);
+  color: var(--lodge-spruce);
 }
 
 .highlight-detail {
@@ -1276,7 +1256,7 @@ a {
 }
 
 /* ==========================================================================
-   Section 04 — Show Us What You've Got! (Embedded Video Reel & Intro)
+   Section 04 — Show Us What You've Got! (Embedded Video Screening Bay)
    ========================================================================== */
 .reel-showcase {
   margin-bottom: 2.8rem;
@@ -1297,7 +1277,7 @@ a {
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
-  color: var(--am-white);
+  color: var(--lodge-gold-bright);
 }
 
 .reel-note {
@@ -1310,14 +1290,13 @@ a {
 .reel-badge {
   flex: none;
   padding: 0.4rem 0.78rem;
-  background: var(--am-rust);
-  color: var(--am-white);
+  background: var(--lodge-rust);
+  color: #ffffff;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  border-radius: var(--radius-sm);
 }
 
 .reel-grid {
@@ -1328,16 +1307,15 @@ a {
 }
 
 .video-stage {
-  background: #0e1410;
-  border: 1px solid var(--rule-dark);
-  border-radius: var(--radius-md);
+  background: #101713;
+  border: 1px solid rgba(231, 196, 130, 0.28);
   overflow: hidden;
 }
 
 .video-embed-wrap {
   position: relative;
   aspect-ratio: 16 / 9;
-  background: #0b100c;
+  background: #0b100d;
 }
 
 .video-embed-wrap video,
@@ -1352,7 +1330,7 @@ a {
   position: relative;
   aspect-ratio: 16 / 9;
   overflow: hidden;
-  background: #101812;
+  background: #101713;
 }
 
 .video-poster-frame img {
@@ -1370,7 +1348,7 @@ a {
   display: flex;
   flex-direction: column;
   justify-content: flex-end;
-  background: linear-gradient(to top, rgba(10, 16, 11, 0.92) 0%, rgba(10, 16, 11, 0.32) 55%, rgba(10, 16, 11, 0.08) 100%);
+  background: linear-gradient(to top, rgba(12, 18, 14, 0.92) 0%, rgba(12, 18, 14, 0.32) 55%, rgba(12, 18, 14, 0.08) 100%);
 }
 
 .video-status-pill {
@@ -1378,15 +1356,15 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
-  padding: 0.3rem 0.65rem;
-  background: rgba(86, 108, 18, 0.94);
-  color: var(--am-white);
+  padding: 0.32rem 0.65rem;
+  background: var(--lodge-spruce);
+  color: var(--lodge-gold-bright);
+  border: 1px solid rgba(231, 196, 130, 0.45);
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
-  border-radius: var(--radius-sm);
   margin-bottom: 0.65rem;
 }
 
@@ -1397,7 +1375,7 @@ a {
   font-weight: 700;
   letter-spacing: 0.025em;
   text-transform: uppercase;
-  color: var(--am-white);
+  color: #ffffff;
 }
 
 .video-poster-desc {
@@ -1415,7 +1393,7 @@ a {
   justify-content: space-between;
   gap: 0.75rem;
   padding: 0.9rem 1.25rem;
-  background: var(--am-slate-surface);
+  background: var(--lodge-cinema-surface);
   border-top: 1px solid var(--rule-dark);
   font-family: var(--font-mono);
   font-size: 0.76rem;
@@ -1432,22 +1410,21 @@ a {
   width: 100%;
   text-align: left;
   padding: 1.05rem 1.15rem;
-  background: var(--am-slate-surface);
+  background: var(--lodge-cinema-surface);
   color: var(--ink-on-dark);
   border: 1px solid var(--rule-dark);
-  border-radius: var(--radius-sm);
   cursor: pointer;
   transition: border-color 0.18s ease, background-color 0.18s ease, transform 0.2s var(--ease-out);
 }
 
 .clip-btn:hover {
-  border-color: rgba(244, 246, 239, 0.42);
+  border-color: var(--lodge-gold);
   transform: translateX(2px);
 }
 
 .clip-btn[aria-selected="true"] {
-  background: var(--am-olive);
-  border-color: #a9c553;
+  background: var(--lodge-spruce);
+  border-color: var(--lodge-gold);
 }
 
 .clip-btn-head {
@@ -1464,13 +1441,13 @@ a {
   font-weight: 700;
   letter-spacing: 0.025em;
   text-transform: uppercase;
-  color: var(--am-white);
+  color: var(--lodge-gold-bright);
 }
 
 .clip-btn-duration {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: #e4edd0;
+  font-size: 0.75rem;
+  color: var(--ink-on-dark-muted);
   font-variant-numeric: tabular-nums;
   flex: none;
 }
@@ -1479,10 +1456,6 @@ a {
   display: block;
   font-size: 0.86rem;
   color: var(--ink-on-dark-muted);
-}
-
-.clip-btn[aria-selected="true"] .clip-btn-terrain {
-  color: #f4f8eb;
 }
 
 .intro-video-showcase {
@@ -1504,20 +1477,19 @@ a {
 .intro-video-status {
   margin: 1rem 0 0;
   padding: 0.8rem 1rem;
-  background: var(--am-slate-surface);
+  background: var(--lodge-cinema-surface);
   border: 1px solid var(--rule-dark);
-  border-radius: var(--radius-sm);
   font-size: 0.86rem;
   line-height: 1.55;
-  color: #d7e3c7;
+  color: var(--ink-on-dark-muted);
 }
 
 /* ==========================================================================
-   Section 05 — The Final Question & Brief A·M·O Family Detail
+   Section 05 — The Final Question & The A·M·O Cryptogram
    ========================================================================== */
 .final-grid {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(290px, 0.85fr);
+  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.9fr);
   gap: clamp(2rem, 4vw, 3.5rem);
   align-items: start;
 }
@@ -1535,9 +1507,8 @@ a {
 }
 
 .amo-card {
-  background: var(--am-timberline-deep);
-  border: 1px solid rgba(185, 211, 108, 0.34);
-  border-radius: var(--radius-md);
+  background: var(--lodge-spruce-darkest);
+  border: 2px solid var(--lodge-gold);
   padding: 1.75rem 1.7rem;
 }
 
@@ -1551,7 +1522,7 @@ a {
   width: 96px;
   height: 96px;
   border-radius: 50%;
-  background: var(--am-white);
+  background: var(--lodge-parchment);
   padding: 4px;
   object-fit: contain;
 }
@@ -1559,18 +1530,18 @@ a {
 .amo-title {
   margin: 0 0 0.65rem;
   font-family: var(--font-display);
-  font-size: 1.48rem;
+  font-size: 1.52rem;
   font-weight: 700;
   letter-spacing: 0.03em;
   text-transform: uppercase;
   text-align: center;
-  color: var(--am-white);
+  color: var(--lodge-gold-bright);
 }
 
 .amo-summary {
   margin: 0 0 1.25rem;
   font-size: 0.94rem;
-  line-height: 1.6;
+  line-height: 1.62;
   color: var(--ink-on-dark-muted);
 }
 
@@ -1584,28 +1555,27 @@ a {
 }
 
 .amo-initial-item {
-  background: rgba(86, 108, 18, 0.28);
-  border: 1px solid rgba(185, 211, 108, 0.32);
-  border-radius: var(--radius-sm);
+  background: rgba(39, 59, 48, 0.55);
+  border: 1px solid rgba(231, 196, 130, 0.35);
   padding: 0.72rem 0.55rem;
   text-align: center;
 }
 
 .amo-letter {
   display: block;
-  font-family: var(--font-display);
-  font-size: 1.9rem;
+  font-family: var(--font-welcome);
+  font-size: 1.85rem;
   font-weight: 700;
   line-height: 1;
-  color: #f3c862;
+  color: var(--lodge-gold);
 }
 
 .amo-name {
   display: block;
-  margin-top: 0.3rem;
-  font-size: 0.88rem;
+  margin-top: 0.32rem;
+  font-size: 0.9rem;
   font-weight: 700;
-  color: var(--am-white);
+  color: #ffffff;
 }
 
 .amo-role {
@@ -1615,7 +1585,7 @@ a {
   line-height: 1.3;
   letter-spacing: 0.03em;
   color: var(--ink-on-dark-muted);
-  margin-top: 0.22rem;
+  margin-top: 0.2rem;
 }
 
 .amo-cipher-note {
@@ -1626,14 +1596,14 @@ a {
   font-size: 0.78rem;
   line-height: 1.45;
   text-align: center;
-  color: #e4edd0;
+  color: var(--lodge-gold-bright);
 }
 
 /* ==========================================================================
    Footer
    ========================================================================== */
 .site-footer {
-  background: var(--am-timberline-deep);
+  background: var(--lodge-spruce-darkest);
   color: var(--ink-on-dark-muted);
   border-top: 1px solid var(--rule-dark);
   padding: 1.8rem 0;
@@ -1657,21 +1627,21 @@ a {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  background: var(--am-white);
+  background: var(--lodge-parchment);
   padding: 2px;
 }
 
 .footer-brand strong {
   display: block;
   font-family: var(--font-display);
-  font-size: 1.12rem;
+  font-size: 1.15rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  color: var(--am-white);
+  color: var(--lodge-gold-bright);
 }
 
 .footer-brand span {
-  font-size: 0.85rem;
+  font-size: 0.86rem;
   color: var(--ink-on-dark-muted);
 }
 
@@ -1684,12 +1654,12 @@ a {
 }
 
 .footer-links a {
-  color: #e4edd0;
+  color: var(--lodge-gold-bright);
   text-decoration: none;
 }
 
 .footer-links a:hover {
-  color: var(--am-white);
+  color: #ffffff;
   text-decoration: underline;
 }
 
@@ -1712,16 +1682,15 @@ a {
 .lightbox-backdrop {
   position: absolute;
   inset: 0;
-  background: rgba(12, 18, 10, 0.88);
+  background: rgba(14, 18, 15, 0.9);
 }
 
 .lightbox-frame {
   position: relative;
   z-index: 2;
   width: min(960px, 100%);
-  background: var(--am-timberline-deep);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: var(--radius-md);
+  background: var(--lodge-spruce-darkest);
+  border: 2px solid var(--lodge-gold);
   overflow: hidden;
   box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
 }
@@ -1735,27 +1704,27 @@ a {
   height: 40px;
   display: grid;
   place-items: center;
-  background: rgba(18, 26, 12, 0.88);
-  color: var(--am-white);
-  border: 1px solid rgba(255, 255, 255, 0.28);
-  border-radius: var(--radius-sm);
+  background: rgba(19, 30, 24, 0.92);
+  color: var(--lodge-gold-bright);
+  border: 1px solid var(--lodge-gold);
   cursor: pointer;
 }
 
 .lightbox-close:hover {
-  background: var(--am-rust);
+  background: var(--lodge-rust);
+  color: #ffffff;
 }
 
 .lightbox-img {
   width: 100%;
   max-height: 72vh;
   object-fit: contain;
-  background: #090e09;
+  background: #0c120e;
 }
 
 .lightbox-meta {
   padding: 1.15rem 1.4rem 1.35rem;
-  color: var(--am-white);
+  color: var(--ink-on-dark);
 }
 
 .lightbox-meta strong {
@@ -1764,6 +1733,7 @@ a {
   font-size: 1.4rem;
   letter-spacing: 0.03em;
   text-transform: uppercase;
+  color: var(--lodge-gold-bright);
 }
 
 .lightbox-meta p {
@@ -1773,29 +1743,25 @@ a {
 }
 
 /* ==========================================================================
-   Responsive Breakpoints (Tablet & Mobile 390px)
+   Responsive Breakpoints (Tablet 1080px & Mobile 780px / 390px)
    ========================================================================== */
 @media (max-width: 1080px) {
-  .main-nav {
-    gap: 0.45rem;
-    padding-left: 145px;
+  .about-editorial-trio {
+    grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
   }
 
-  .nav-link {
-    font-size: 0.76rem;
-    padding: 0.3rem 0.35rem;
+  .map-inset-card {
+    grid-column: 1 / -1;
+    max-width: 420px;
   }
 
-  .proof-strip {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+  .dossier-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .qa-grid,
   .photo-grid,
-  .highlights-stack {
-    grid-template-columns: 1fr;
-  }
-
+  .highlights-stack,
   .creative-layout,
   .reel-grid,
   .intro-video-showcase,
@@ -1811,27 +1777,11 @@ a {
 
   .header-inner {
     width: calc(100% - 1.5rem);
-    height: 58px;
-    justify-content: flex-end;
+    justify-content: space-between;
   }
 
-  .hanging-badge {
-    width: 108px;
-    padding: 9px 8px 10px;
-  }
-
-  .hanging-badge-mark {
-    width: 52px;
-    height: 52px;
-    margin-bottom: 5px;
-  }
-
-  .hanging-badge-name {
-    font-size: 0.82rem;
-  }
-
-  .hanging-badge-est {
-    font-size: 0.7rem;
+  .header-mini-brand {
+    display: inline-flex;
   }
 
   .main-nav {
@@ -1842,62 +1792,90 @@ a {
     display: inline-flex;
   }
 
-  .hero-stage {
-    min-height: 490px;
+  .plaque-hero-band {
+    padding: 0.65rem 0.65rem 1.15rem;
   }
 
-  .hero-scrim {
-    background: linear-gradient(
-      to bottom,
-      rgba(12, 26, 40, 0.56) 0%,
-      rgba(12, 26, 40, 0.56) 58%,
-      rgba(12, 26, 40, 0.35) 85%,
-      rgba(18, 28, 16, 0.28) 100%
-    );
+  .plaque-wood-frame {
+    padding: 8px;
   }
 
-  .hero-notch {
-    align-self: flex-end;
-    margin-right: 0.75rem;
-    margin-left: 0;
-    font-size: 0.75rem;
-    padding: 0.36rem 0.72rem 0.42rem;
-    gap: 0.4rem;
+  .plaque-canvas {
+    grid-template-columns: 1fr;
   }
 
-  .hero-content {
-    margin-top: 4.9rem;
-    padding-bottom: 2.25rem;
+  /* On narrow phones, WELCOME rail becomes a horizontal vintage lodge cap */
+  .welcome-rail {
+    order: -1;
+    flex-direction: row;
+    justify-content: space-evenly;
+    padding: 0.55rem 0.75rem;
+    border-left: none;
+    border-bottom: 2px solid var(--rule-ink);
   }
 
-  .hero-backdrop-img {
-    object-position: 68% 45%;
+  .welcome-letter {
+    font-size: 1.25rem;
   }
 
-  .proof-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 6px;
-    padding: 6px;
+  .plaque-scene {
+    min-height: 440px;
   }
 
-  .proof-tile:last-child {
-    grid-column: 1 / -1;
-    aspect-ratio: 16 / 8;
+  .plaque-scene-img {
+    object-position: 64% 38%;
   }
 
-  .intro-dispatch-inner {
+  .plaque-vignette {
+    background:
+      linear-gradient(
+        to bottom,
+        rgba(22, 16, 12, 0.42) 0%,
+        rgba(22, 16, 12, 0.08) 32%,
+        rgba(243, 232, 210, 0.88) 68%,
+        rgba(243, 232, 210, 0.98) 100%
+      );
+  }
+
+  .plaque-motto {
+    text-align: center;
+    padding: 0.9rem 0.85rem 0;
+    font-size: 1.45rem;
+  }
+
+  .plaque-lower-bar {
     flex-direction: column;
     align-items: flex-start;
-    gap: 1.1rem;
+    gap: 0.85rem;
+    padding: 1rem 1rem 1.15rem;
   }
 
-  .about-grid {
-    grid-template-columns: 1fr;
+  .plaque-am-mark {
+    width: 54px;
+    height: 54px;
   }
 
-  .dossier-row {
+  .plaque-wordmark-main {
+    font-size: 1.32rem;
+  }
+
+  .plaque-headline-group {
+    flex: none;
+    width: 100%;
+    padding-left: 0;
+    padding-top: 0.65rem;
+    border-left: none;
+    border-top: 1px solid var(--rule-ink);
+  }
+
+  .plaque-cta-wrap,
+  .btn-lodge-rust {
+    width: 100%;
+  }
+
+  .about-editorial-trio,
+  .dossier-grid {
     grid-template-columns: 1fr;
-    gap: 0.2rem;
   }
 
   .map-feature-head,
@@ -1942,7 +1920,7 @@ a {
 
   .video-poster-overlay {
     position: static;
-    background: #101812;
+    background: #101713;
     padding: 1.15rem 1.2rem 1.25rem;
   }
 
@@ -1955,7 +1933,7 @@ a {
   html {
     scroll-behavior: auto;
   }
-  .hero-content {
+  .plaque-motto {
     animation: none;
   }
   *,

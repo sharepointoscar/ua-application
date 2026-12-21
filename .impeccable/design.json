@@ -1,213 +1,92 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-20T21:29:00Z",
-  "title": "Design System: Unofficial Alpine \u2014 Ski Bear Internship Application",
+  "generatedAt": "2026-12-21T02:23:00Z",
+  "title": "Design System: Unofficial Alpine — Vintage Alpine Meadows Lodge Plaque",
   "extensions": {
     "colorMeta": {
-      "alpine-olive": {
+      "lodge-spruce": {
         "role": "primary",
-        "displayName": "Alpine Meadows Olive",
-        "canonical": "#566c12",
-        "tonalRamp": [
-          "#1a2205",
-          "#2b3808",
-          "#3d4f0c",
-          "#566c12",
-          "#708a24",
-          "#95ad4c",
-          "#c3d48e",
-          "#edf2dc"
-        ]
+        "displayName": "Vintage Alpine Spruce",
+        "canonical": "#273b30",
+        "tonalRamp": ["#131e18", "#1b2a22", "#273b30", "#355041", "#4d6d5b", "#72907e", "#a7beaf", "#dce7e0"]
       },
-      "ski-jacket-rust": {
+      "lodge-rust": {
         "role": "secondary",
-        "displayName": "Ski-Jacket Rust",
-        "canonical": "#c94a22",
-        "tonalRamp": [
-          "#3b1205",
-          "#61200b",
-          "#8a2f12",
-          "#a43513",
-          "#c94a22",
-          "#df734f",
-          "#f0a990",
-          "#fae4dc"
-        ]
+        "displayName": "Alpenglow Terracotta Rust",
+        "canonical": "#b5492b",
+        "tonalRamp": ["#42160a", "#682411", "#93361b", "#b5492b", "#cf6e52", "#e29a84", "#f0c5b7", "#f9e7e1"]
       },
-      "tahoe-sky": {
+      "lodge-gold": {
         "role": "tertiary",
-        "displayName": "Tahoe Cerulean Sky",
-        "canonical": "#1a659e",
-        "tonalRamp": [
-          "#0a2338",
-          "#10395a",
-          "#154f7c",
-          "#1a659e",
-          "#3c83b8",
-          "#74add4",
-          "#b4d4ea",
-          "#e8f2f9"
-        ]
+        "displayName": "Lodge Plaque Gold",
+        "canonical": "#e7c482",
+        "tonalRamp": ["#4a3816", "#785c27", "#a8823c", "#d0a557", "#e7c482", "#f4dfae", "#f9edd0", "#fdf7ea"]
       },
-      "snow-paper": {
+      "lodge-parchment": {
         "role": "neutral",
-        "displayName": "Snow Paper",
-        "canonical": "#f8f8f3",
-        "tonalRamp": [
-          "#131a0c",
-          "#1c2612",
-          "#435036",
-          "#748066",
-          "#a5ae98",
-          "#d7dccd",
-          "#eceee8",
-          "#f8f8f3"
-        ]
-      },
-      "timberline-pine": {
-        "role": "neutral",
-        "displayName": "Timberline Pine",
-        "canonical": "#1c2612",
-        "tonalRamp": [
-          "#0d1208",
-          "#131a0c",
-          "#1c2612",
-          "#2c3a1d",
-          "#435036",
-          "#6c7a5c",
-          "#a8b49a",
-          "#e4edd0"
-        ]
+        "displayName": "Aged Sierra Parchment",
+        "canonical": "#f3e8d2",
+        "tonalRamp": ["#24201e", "#4a4035", "#766756", "#a4927a", "#c9b899", "#eadbc0", "#f3e8d2", "#faf3e4"]
       }
     },
     "typographyMeta": {
-      "display": {
-        "displayName": "Display",
-        "purpose": "Hero headline in condensed vintage ski-poster capitals."
-      },
-      "headline": {
-        "displayName": "Headline",
-        "purpose": "Numbered application section headings (01\u201305)."
-      },
-      "title": {
-        "displayName": "Title",
-        "purpose": "Interactive map, video reel, gallery, and A\u00b7M\u00b7O card titles."
-      },
-      "body": {
-        "displayName": "Body",
-        "purpose": "Editorial answers and mountain field notes (64\u201374ch measure)."
-      },
-      "label": {
-        "displayName": "Label",
-        "purpose": "Elevation datums, nav indices, and metadata (>= 12px floor)."
-      }
+      "lodge-motto": { "displayName": "Lodge Motto", "purpose": "Vintage Uncial Antiqua lettering for 'Where Traditions Begin'." },
+      "welcome-rail": { "displayName": "Welcome Rail", "purpose": "Cinzel Decorative vertical capitals for the spruce WELCOME plaque rail and A·M·O cryptogram letters." },
+      "display": { "displayName": "Display", "purpose": "Condensed uppercase headlines for Ski Bear and sections 01–05." },
+      "body": { "displayName": "Body", "purpose": "Editorial answers and mountain field notes." },
+      "label": { "displayName": "Label", "purpose": "Elevation datums, indices, and metadata (>= 12px floor)." }
     },
     "shadows": [
-      {
-        "name": "hanging-badge",
-        "value": "0 12px 26px rgba(14, 24, 10, 0.32)",
-        "purpose": "Lifts the hanging AM olive flag badge above the full-bleed hero."
-      },
-      {
-        "name": "framed-mat",
-        "value": "0 10px 28px rgba(24, 34, 16, 0.08)",
-        "purpose": "Soft ambient lift on portrait mat, ledger, and trail-map container."
-      },
-      {
-        "name": "map-pin",
-        "value": "0 4px 14px rgba(18, 28, 14, 0.36)",
-        "purpose": "Separates interactive mountain zone pins from bright snow slopes."
-      }
+      { "name": "plaque-frame", "value": "0 18px 40px rgba(24, 17, 10, 0.28)", "purpose": "Grounds the weathered wood-plaque hero on aged parchment." },
+      { "name": "vintage-mat", "value": "0 8px 22px rgba(36, 28, 18, 0.1)", "purpose": "Soft print lift on framed portrait and trail map cards." }
     ],
     "motion": [
-      {
-        "name": "ease-out",
-        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Crisp alpine deceleration on hero reveal, tile zoom, and hover lifts."
-      }
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Crisp deceleration on hero reveal, map pins, and hover lifts." }
     ],
     "breakpoints": [
-      {
-        "name": "tablet",
-        "value": "1080px"
-      },
-      {
-        "name": "mobile",
-        "value": "780px"
-      }
+      { "name": "tablet", "value": "1080px" },
+      { "name": "mobile", "value": "780px" }
     ]
   },
   "components": [
     {
-      "name": "Primary Rust CTA",
+      "name": "Primary Rust Stamp Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "Primary action anchored in the Kodachrome hero leading straight to Ski Bear's embedded off-piste reel.",
-      "html": "<a href=\"#show-us\" class=\"ds-btn-rust\">Watch Off-Piste Reel</a>",
-      "css": ".ds-btn-rust { display: inline-flex; align-items: center; padding: 13px 28px; background: var(--am-rust, #c94a22); color: #ffffff; font-family: 'Barlow Condensed', sans-serif; font-size: 1.15rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; text-decoration: none; border-radius: 3px; transition: background-color 0.2s ease, transform 0.22s cubic-bezier(0.16,1,0.3,1); } .ds-btn-rust:hover { background: var(--am-rust-hover, #ad3c18); transform: translateY(-2px); }"
+      "description": "Primary hero action anchored inside the wood plaque leading straight to Ski Bear's off-piste reel.",
+      "html": "<a href=\"#show-us\" class=\"ds-btn-lodge\">Watch Off-Piste Reel</a>",
+      "css": ".ds-btn-lodge { display: inline-flex; padding: 13px 25px; background: #b5492b; color: #ffffff; border: 1px solid #752915; border-radius: 3px; font-family: 'Barlow Condensed', sans-serif; font-size: 1.15rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; } .ds-btn-lodge:hover { background: #96381e; }"
     },
     {
-      "name": "Hanging Alpine Meadows Flag Badge",
+      "name": "Vertical Spruce WELCOME Rail",
       "kind": "custom",
-      "refersTo": "hanging-badge",
-      "description": "Moment Skis\u2013inspired olive-pine vertical badge overlapping the top-left hero edge.",
-      "html": "<div class=\"ds-hanging-badge\"><span class=\"ds-badge-ring\">AM</span><span class=\"ds-badge-name\">Alpine Meadows</span><span class=\"ds-badge-est\">Est. 1961</span></div>",
-      "css": ".ds-hanging-badge { width: 146px; padding: 14px 12px 15px; background: var(--am-olive, #566c12); color: #ffffff; display: flex; flex-direction: column; align-items: center; text-align: center; border-radius: 0 0 3px 3px; box-shadow: 0 12px 26px rgba(14,24,10,0.32); } .ds-badge-ring { width: 64px; height: 64px; border-radius: 50%; background: #ffffff; color: #566c12; display: grid; place-items: center; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 1.5rem; margin-bottom: 8px; } .ds-badge-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; } .ds-badge-est { font-family: 'JetBrains Mono', monospace; font-size: 0.75rem; letter-spacing: 0.12em; margin-top: 3px; }"
-    },
-    {
-      "name": "Interactive Map Zone Pin",
-      "kind": "chip",
-      "description": "Selectable terrain marker positioned over the vintage Alpine Meadows trail map.",
-      "html": "<button type=\"button\" class=\"ds-map-pin\" aria-selected=\"true\"><span class=\"ds-dot\"></span>Ward Peak</button>",
-      "css": ".ds-map-pin { display: inline-flex; align-items: center; gap: 6px; padding: 6px 12px; background: var(--am-rust, #c94a22); color: #ffffff; border: 2px solid #ffffff; border-radius: 999px; font-family: 'Barlow Condensed', sans-serif; font-size: 0.92rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; box-shadow: 0 4px 14px rgba(18,28,14,0.36); cursor: pointer; } .ds-dot { width: 8px; height: 8px; border-radius: 50%; background: #ffffff; }"
-    },
-    {
-      "name": "Top Mountain Navigation",
-      "kind": "nav",
-      "description": "Snow-gray horizontal chapter navigation with diamond separators and active olive states.",
-      "html": "<nav class=\"ds-nav\"><a class=\"ds-nav-link\" aria-current=\"true\" href=\"#about-you\">01 About</a><span class=\"ds-sep\"></span><a class=\"ds-nav-link\" href=\"#ski-life\">02 Ski Life</a></nav>",
-      "css": ".ds-nav { display: inline-flex; align-items: center; gap: 14px; background: var(--am-nav-bar, #eceee8); padding: 12px 18px; } .ds-nav-link { font-family: 'Work Sans', sans-serif; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.09em; text-transform: uppercase; text-decoration: none; color: #1a2214; padding: 5px 8px; border-radius: 3px; } .ds-nav-link[aria-current='true'], .ds-nav-link:hover { background: var(--am-olive, #566c12); color: #ffffff; } .ds-sep { width: 5px; height: 5px; background: #a5ae98; transform: rotate(45deg); }"
-    },
-    {
-      "name": "Editorial Q&A Card",
-      "kind": "card",
-      "refersTo": "editorial-card",
-      "description": "Flat crisp white editorial card used for Mark's Ski Life answers.",
-      "html": "<article class=\"ds-qa-card\"><h3>Where do you typically ski?</h3><p>Alpine Meadows is home mountain: Summit Six, Scott Chair, Roundhouse, Lakeview, and Sherwood Bowl.</p></article>",
-      "css": ".ds-qa-card { background: #ffffff; border: 1px solid var(--rule-light, #d7dccd); border-radius: 3px; padding: 22px 24px; } .ds-qa-card h3 { margin: 0 0 10px; font-family: 'Barlow Condensed', sans-serif; font-size: 1.32rem; font-weight: 700; text-transform: uppercase; color: #41530c; } .ds-qa-card p { margin: 0; font-family: 'Work Sans', sans-serif; font-size: 0.96rem; line-height: 1.62; color: #1a2214; }"
+      "refersTo": "welcome-rail",
+      "description": "Iconic vertical deep-spruce rail from Bear's vintage Alpine Meadows wood plaque.",
+      "html": "<div class=\"ds-welcome-rail\"><span>W</span><span>E</span><span>L</span><span>C</span><span>O</span><span>M</span><span>E</span></div>",
+      "css": ".ds-welcome-rail { width: 72px; padding: 16px 8px; background: #273b30; color: #e7c482; display: flex; flex-direction: column; align-items: center; gap: 6px; font-family: 'Cinzel Decorative', Georgia, serif; font-size: 1.8rem; font-weight: 700; border-left: 2px solid #24201e; }"
     }
   ],
   "narrative": {
-    "northStar": "The Vintage Sierra Field Dispatch",
-    "overview": "This design system fuses classic independent Tahoe ski-brand web craft (anchored by Moment Skis' hanging top-left flag badge, pale snow-gray navigation bar, centered dark notch tab, full-bleed Kodachrome mountain hero, and edge-to-edge 5-tile visual proof strip) with mid-century hand-painted Alpine Meadows poster artistry. Every surface celebrates real Alpine Meadows terrain, photography, and storytelling without corporate resort polish, job-portal form chrome, or speed-bragging telemetry.",
+    "northStar": "The Vintage Alpine Meadows Lodge Plaque",
+    "overview": "Built directly from Bear's authentic vintage Alpine Meadows 'WELCOME · Where Traditions Begin' wood plaque, pairing weathered timber framing, deep spruce pine (#273b30), aged parchment (#f3e8d2), and golden Sierra alpenglow with photography of the real Ski Bear in his Alpine Meadows helmet, rust jacket, plum-panel pants, and red skis.",
     "keyCharacteristics": [
-      "Hanging official Alpine Meadows olive-pine (#566c12) circular AM flag badge overlapping the hero edge.",
-      "Real Alpine Meadows geography only (Ward Peak 8,637 FT, Scott Peak 8,289 FT, Summit Six, Alpine Bowl, Roundhouse, Scott Chair, Lakeview, Sherwood Bowl, Base Lodge 6,835 FT).",
-      "Zero Palisades Tahoe branding, zero email/submit buttons, zero speed bragging.",
-      "Self-hosted condensed poster display type paired with humanist editorial prose and crisp tabular monospace elevation markers."
+      "Weathered wood-plaque hero frame with vertical deep-spruce WELCOME rail and Uncial 'Where Traditions Begin' motto.",
+      "Actual Ski Bear on Ward Peak wearing his white KASK helmet with green Alpine Meadows AM sticker.",
+      "Zero Palisades Tahoe branding, zero email/submit buttons, zero speed bragging."
     ],
     "rules": [
       {
-        "name": "The Real Mountain Palette Rule",
-        "body": "Saturated color enters through Bear's real Alpine Meadows photography, the hand-painted trail map, the hanging AM olive flag, and burnt-rust actions \u2014 never through wall-to-wall tinted form banners or corporate gradients.",
+        "name": "The Plaque Material Rule",
+        "body": "Every color, border, and type voice is sampled directly from Bear's vintage Alpine Meadows wood plaque.",
         "section": "colors"
-      },
-      {
-        "name": "The Zero-Eyebrow Rule",
-        "body": "Headings carry their own weight without micro-tracked eyebrow labels stacked above them. Location tags and metadata sit cleanly beneath titles.",
-        "section": "typography"
       }
     ],
     "dos": [
-      "Do use only real Alpine Meadows geography, lifts, and the official #566c12 circular brushstroke AM emblem.",
-      "Do refer to Oscar Medina as \"Ski Bear\" and keep the A \u00b7 M \u00b7 O family initials story brief, warm, and unbroken on one line.",
-      "Do keep all shipping fonts self-hosted in assets/fonts/ and all shipping rasters tagged with provenance."
+      "Do frame the hero inside the weathered timber wood plaque with the vertical deep-spruce WELCOME rail.",
+      "Do self-host all fonts in assets/fonts/ and tag every shipping raster with provenance."
     ],
     "donts": [
-      "Don't include any Palisades Tahoe branding, colors, or copy anywhere on the site.",
-      "Don't add email buttons, submit forms, edit-mode toolbars, or job-portal input chrome \u2014 the website itself is the application.",
-      "Don't highlight skiing speed stats or racing telemetry (Mark Fisher does not care for speed).",
-      "Don't stack uppercase eyebrow kickers above section or card headings, or let text drop below 12px (0.75rem)."
+      "Don't include any Palisades Tahoe branding, email/submit forms, or speed stats."
     ]
   }
 }
