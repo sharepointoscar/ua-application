@@ -76,7 +76,7 @@ window.UA_APPLICATION_DATA = {
       {
         prompt: "How Often I Ski Alpine Meadows",
         answer:
-          "All season long out of our Tahoe place — from early-season November turns right through late-spring corn. Mid-week storm mornings are the dream, backed up by plenty of bell-to-bell weekends on the Alpine side."
+          "Honestly, I wish I didn’t have a day job so I could ski Alpine Meadows almost every single day. Until then, I still manage to spend most of the winter on the hill regardless — and quiet mid-week powder or bluebird groomer days are my absolute favorite."
       }
     ],
     loveMostPrompt: "What I Love Most About Skiing",
