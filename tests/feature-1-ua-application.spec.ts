@@ -92,10 +92,10 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     const lightbox = page.locator("#photoLightbox");
     await expect(lightbox).toBeHidden();
 
-    await page.locator('[data-photo-id="chute"]').click();
+    await page.locator('[data-photo-id="lodge-walk"]').click();
     await expect(lightbox).toBeVisible();
-    await expect(page.locator("#lightboxImg")).toHaveAttribute("src", /skiing-chute\.jpg$/);
-    await expect(page.locator("#lightboxTitle")).toContainText("Steep Chutes");
+    await expect(page.locator("#lightboxImg")).toHaveAttribute("src", /alpine-lodge-morning\.jpg$/);
+    await expect(page.locator("#lightboxTitle")).toContainText("Hand in Hand Into Alpine Lodge");
 
     await page.keyboard.press("Escape");
     await expect(lightbox).toBeHidden();

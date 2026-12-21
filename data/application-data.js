@@ -84,28 +84,31 @@ window.UA_APPLICATION_DATA = {
       "I love nature, and experiencing it on skis — weaving downhill through the trees in search of hidden powder stashes or popping a fun side hit — never gets old. Honestly, watching other people soak in the mountain sits surprisingly high on my list too; their joy makes my own turns feel that much better. Above all, it comes down to the pure freedom out there and the endless Sierra views nature lays out in front of us.",
     gallery: [
       {
-        id: "chute",
-        image: "assets/images/skiing-chute.jpg",
-        alt: "Me carving a steep sunlit alpine chute in my rust-orange jacket, plum-panel pants, white KASK visor helmet, and red skis under a deep bluebird Sierra sky",
-        title: "Steep Chutes Under Bluebird Sierra Sky",
-        caption: "Pointing them down steep sunlit chalk on the Alpine side. Quiet focus up top, clean turns all the way down.",
-        location: "Alpine Meadows · Steep Off-Piste"
+        id: "lodge-walk",
+        image: "assets/images/alpine-lodge-morning.jpg",
+        objectPosition: "center 52%",
+        alt: "Adriana and Marisa walking hand in hand toward the classic wooden Alpine Lodge at Alpine Meadows before heading out onto the snow",
+        title: "Hand in Hand Into Alpine Lodge",
+        caption: "Some of my favorite moments on the mountain happen before we even click into our skis. Watching Adriana and Marisa walk hand in hand toward the Alpine Lodge is everything this place means to us — family, warmth, and a tradition I never take for granted.",
+        location: "Alpine Meadows · Base Lodge"
       },
       {
-        id: "steeze",
-        image: "assets/images/skiing-steeze.jpg",
-        alt: "Me catching mid-air on skis in cobalt blue pants above a snowy run framed by tall Sierra pines and a classic chairlift",
-        title: "Working on the Steeze",
-        caption: "Grabbing a little air under the chairs with tall Sierra pines behind me — proof that good skiing leaves plenty of room not to take yourself too seriously.",
-        location: "Sierra Winter · Under the Chairs"
+        id: "summit-corduroy",
+        image: "assets/images/summit-first-chair.jpg",
+        objectPosition: "center 56%",
+        alt: "Red-and-black Völkl M6 Mantra skis resting on fresh morning corduroy at the Summit chairlift gate beneath a red LIFT CLOSED sign and bright Tahoe sky",
+        title: "First in Line for Fresh Corduroy",
+        caption: "Skis down on untouched corduroy at the Summit gate, waiting for that red LIFT CLOSED sign to drop under a bluebird Tahoe sky. There is nothing quite like the quiet buzz right before the bullwheel turns and the whole mountain opens up.",
+        location: "Alpine Meadows · Summit Chair"
       },
       {
-        id: "lift",
-        image: "assets/images/oscar-portrait.jpg",
-        alt: "Me riding an Alpine Meadows chairlift with the sunlit snow run reflected in my mirrored KASK visor",
-        title: "Chairlift Dispatch Ready",
-        caption: "Eyes on wind transport, snow quality, and lift lines on the ride up, ready to fire off honest mountain notes for Unofficial Alpine.",
-        location: "Alpine Meadows · Morning Lift"
+        id: "volkl-am",
+        image: "assets/images/volkl-am-mark.jpg",
+        objectPosition: "center 65%",
+        alt: "Close-up of my red Völkl ski tip in the base ski racks featuring a weathered black circular Alpine Meadows AM sticker",
+        title: "Worn In, Proudly Marked",
+        caption: "Every scuff on that black AM decal is an honest day earned on the hill. No matter where the winter takes these skis, Alpine Meadows rides right on the tips with me — a little piece of home on every turn.",
+        location: "Alpine Meadows · Base Ski Racks"
       }
     ]
   },

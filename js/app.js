@@ -118,7 +118,7 @@
               data-photo-id="${escapeHtml(photo.id)}"
               aria-label="Inspect full-size photo: ${escapeHtml(photo.title)}"
             >
-              <img src="${escapeHtml(photo.image)}" alt="${escapeHtml(photo.alt)}" loading="lazy">
+              <img src="${escapeHtml(photo.image)}" alt="${escapeHtml(photo.alt)}"${photo.objectPosition ? ` style="object-position: ${escapeHtml(photo.objectPosition)}"` : ""} loading="lazy">
             </button>
             <figcaption class="photo-card-body">
               <h4 class="photo-card-title">${escapeHtml(photo.title)}</h4>
