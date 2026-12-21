@@ -81,7 +81,7 @@ window.UA_APPLICATION_DATA = {
     ],
     loveMostPrompt: "What I Love Most About Skiing",
     loveMost:
-      "Stepping onto quiet morning snow under a bluebird Sierra sky, reading wind-drifted chalk along the upper ridges, and dropping an off-piste line with good rhythm. Right alongside the skiing is the zero-ego crowd on the Alpine Meadows sun deck. Walking straight through the door to Thanksgiving dinner after an early-season morning at Alpine — right after watching the patrol dog steal everyone’s attention at the base — sums up why there is nowhere else I’d rather spend winter.",
+      "I love nature, and experiencing it on skis — weaving downhill through the trees in search of hidden powder stashes or popping a fun side hit — never gets old. Honestly, watching other people soak in the mountain sits surprisingly high on my list too; their joy makes my own turns feel that much better. Above all, it comes down to the pure freedom out there and the endless Sierra views nature lays out in front of us.",
     gallery: [
       {
         id: "chute",
