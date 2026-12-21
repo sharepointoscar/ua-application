@@ -71,7 +71,7 @@ window.UA_APPLICATION_DATA = {
       {
         prompt: "Where I Typically Ski",
         answer:
-          "Alpine Meadows is home base. You’ll usually find me lapping Summit Six, ducking into Scott Chair, cruising Roundhouse and Lakeview, dropping into Sherwood Bowl, or poking into steep off-piste chutes along the ridgeline."
+          "Alpine Meadows is my home mountain. Most mornings you’ll find me lapping Summit — and when conditions line up, dropping into Chicken Leg or catching High Yellow if I’m lucky. I’m an absolute sucker for fresh morning corduroy; carving that first untouched ribbon gives an adrenaline rush I can’t quite put into words. Lately I’ve been pouring real focus into my off-piste skiing too — mixing steep off-piste lines with clean groomers rounds out the fun in the best way."
       },
       {
         prompt: "How Often I Ski Alpine Meadows",
