@@ -49,6 +49,12 @@
     $("heroPrimaryCta").setAttribute("href", DATA.hero.ctaHref);
     $("heroBackdropImg").src = DATA.hero.backdropImage;
     $("heroBackdropImg").alt = DATA.hero.backdropAlt;
+
+    if (DATA.hero.photoCredit) {
+      if ($("heroCreditKicker")) $("heroCreditKicker").textContent = DATA.hero.photoCredit.kicker;
+      if ($("heroCreditName")) $("heroCreditName").textContent = DATA.hero.photoCredit.credit;
+      if ($("heroCreditNote")) $("heroCreditNote").textContent = DATA.hero.photoCredit.note;
+    }
   }
 
   function renderAboutSection() {
@@ -309,6 +315,30 @@
     $("finalPitchBody").innerHTML = f.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("");
   }
 
+  function initHeroCredit() {
+    const hotspot = $("heroPhotoHotspot");
+    const toggle = $("heroCreditToggle");
+    if (!hotspot || !toggle) return;
+
+    function setOpen(open) {
+      hotspot.classList.toggle("is-open", open);
+      toggle.setAttribute("aria-expanded", String(open));
+    }
+
+    toggle.addEventListener("click", (event) => {
+      event.stopPropagation();
+      setOpen(!hotspot.classList.contains("is-open"));
+    });
+
+    document.addEventListener("click", (event) => {
+      if (!hotspot.contains(event.target)) setOpen(false);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") setOpen(false);
+    });
+  }
+
   function initLightbox() {
     const modal = $("photoLightbox");
     const img = $("lightboxImg");
@@ -394,6 +424,7 @@
   renderCreativeSection();
   renderShowUsSection();
   renderFinalSection();
+  initHeroCredit();
   initLightbox();
   initNavigation();
 })();

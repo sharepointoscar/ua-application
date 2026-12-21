@@ -26,7 +26,12 @@ window.UA_APPLICATION_DATA = {
     ctaLabel: "Watch Off-Piste Reel",
     ctaHref: "#show-us",
     backdropImage: "assets/images/alpine-hero-plate.jpg",
-    backdropAlt: "Me skiing a sunlit Alpine Meadows slope in my white KASK visor helmet with the Alpine Meadows AM sticker, rust-orange jacket, plum-panel ski pants, and red-and-black skis beneath golden alpenglow over Ward Peak"
+    backdropAlt: "Me skiing a sunlit Alpine Meadows slope in my white KASK visor helmet with the Alpine Meadows AM sticker, rust-orange jacket, plum-panel ski pants, and red-and-black skis beneath golden alpenglow over Ward Peak",
+    photoCredit: {
+      kicker: "Action Shot Credit",
+      credit: "Photo by UnPossible",
+      note: "Fellow mountain lens & current Unofficial Alpine intern."
+    }
   },
 
   aboutMe: {

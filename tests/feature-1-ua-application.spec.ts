@@ -17,11 +17,19 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     expect(Math.round(heroBox.width)).toBe(clientWidth);
     await expect(page.locator(".plaque-wood-frame, .welcome-rail")).toHaveCount(0);
 
-    // Exact hero heading, motto, and official Alpine Meadows logo
+    // Exact hero heading, motto, official Alpine Meadows logo, and UnPossible hero-only credit hotspot
     await expect(page.locator("#heroMotto")).toContainText("Where Traditions Begin");
     await expect(page.locator('.hero-lockup img[src="assets/images/alpine-meadows-mark.png"]')).toBeVisible();
     await expect(page.locator("h1")).toContainText("Oscar Medina (“Ski Bear”)");
     await expect(page.locator("h1")).toContainText("Unofficial Alpine Internship Application");
+
+    const creditToggle = page.locator("#heroCreditToggle");
+    await expect(creditToggle).toBeVisible();
+    await creditToggle.click();
+    await expect(page.locator("#heroCreditCard")).toBeVisible();
+    await expect(page.locator("#heroCreditCard")).toContainText("Photo by UnPossible");
+    await page.keyboard.press("Escape");
+    await expect(page.locator("#ski-life")).not.toContainText("UnPossible");
 
     // Zero trail map section anywhere
     await expect(page.locator("#alpine-map, .alpine-map-feature, .map-inset-card")).toHaveCount(0);
