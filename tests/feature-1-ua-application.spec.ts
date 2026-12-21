@@ -114,7 +114,7 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(amoCard).toContainText("Adriana");
     await expect(amoCard).toContainText("Marisa");
     await expect(amoCard).toContainText("Oscar");
-    await expect(page.locator("#amoCipherNote")).toContainText("Decoded from the logo geometry");
+    await expect(page.locator("#amoCipherNote")).toContainText("Decoded straight from the logo");
     await expect(page.locator("#final-question .amo-card")).toHaveCount(0);
   });
 
