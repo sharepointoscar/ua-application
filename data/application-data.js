@@ -49,8 +49,8 @@ window.UA_APPLICATION_DATA = {
     logoStory: {
       title: "The A\u00A0·\u00A0M\u00A0·\u00A0O Cryptogram",
       summary:
-        "Take a second look at the classic circular Alpine Meadows logo and a hidden family cryptogram pops right out: the summit peak forms A for Adriana, the twin ridges form M for Marisa, and the O circle holding it all together is for Oscar.",
-      cipherNote: "Decoded straight from the logo: A (peak) · M (ridges) · O (circle).",
+        "Take a second look at the classic circular Alpine Meadows logo and a hidden family cryptogram pops right out: the summit peak forms A for Adriana, the twin ridges form M for Marisa, and the O circle holding it all together is for Oscar. Even better, “AMO” means “I love” — which could not be more fitting for how much we love Alpine Meadows.",
+      cipherNote: "A (peak) · M (ridges) · O (circle) — AMO means “I love.”",
       initials: [
         { letter: "A", name: "Adriana", clue: "Summit Peak" },
         { letter: "M", name: "Marisa", clue: "Twin Ridges" },
