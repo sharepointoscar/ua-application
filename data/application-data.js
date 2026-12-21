@@ -23,7 +23,6 @@ window.UA_APPLICATION_DATA = {
     locationLine: "lake tahoe, california usa",
     titlePrimary: "Oscar Medina (“Ski Bear”)",
     titleSecondary: "Unofficial Alpine Internship Application",
-    lead: "Love skiing? Have something to say about it? Want to be part of the unofficial voice of Alpine Meadows? Here is my living application, straight from the mountain.",
     ctaLabel: "Watch Off-Piste Reel",
     ctaHref: "#show-us",
     backdropImage: "assets/images/alpine-hero-plate.jpg",
@@ -41,14 +40,23 @@ window.UA_APPLICATION_DATA = {
     background: "Alumnus · Visual Storytelling, Photography, Published Author & Hands-On Principal Architect (34+ yrs)",
     bioLead:
       "Around the lifts and in my ski life, people know me as Ski Bear — and also as Weasel Warrior. I started out studying digital arts and visual storytelling in San Francisco before spending three-plus decades building complex systems, publishing four books, and chasing Sierra storm cycles every chance I get.",
-    bioBody:
-      "Unofficial Alpine has been my go-to morning read for real Alpine Meadows conditions since long before corporate rebrands arrived. I’m not applying to pad a resume; I’m applying because Alpine Meadows is where my head clears, my family skis, and where the best mountain stories still live.",
     portrait: "assets/images/oscar-portrait.jpg",
     portraitAlt: "Me riding an Alpine Meadows chairlift wearing my white KASK helmet with mirrored panoramic visor reflecting the sunny snow slope and Sierra pines",
     links: [
       { label: "X · @DevOpsOscar", url: "https://x.com/DevOpsOscar" },
       { label: "Unofficial Alpine", url: "https://unofficialalpine.com" }
-    ]
+    ],
+    logoStory: {
+      title: "The A\u00A0·\u00A0M\u00A0·\u00A0O Cryptogram",
+      summary:
+        "Look closely at the classic circular Alpine Meadows logo and it reads like a hidden family cryptogram: the summit peak forms A for Adriana, the mountain ridge forms M for Marisa, and the O circle framing the whole mark stands for Oscar.",
+      cipherNote: "Decoded from the logo geometry: A (peak) · M (ridges) · O (circle).",
+      initials: [
+        { letter: "A", name: "Adriana", clue: "Summit Peak" },
+        { letter: "M", name: "Marisa", clue: "Twin Ridges" },
+        { letter: "O", name: "Oscar", clue: "Outer Circle" }
+      ]
+    }
   },
 
   skiLife: {
@@ -58,7 +66,7 @@ window.UA_APPLICATION_DATA = {
       {
         prompt: "How Long I’ve Been Skiing",
         answer:
-          "Over two decades of chasing Sierra snow, from crisp bluebird corn days in April to waist-deep Pacific storm cycles when the road up Alpine Meadows Road feels like its own expedition."
+          "It is hard to keep track, but I remember when my daughter was 6–7 and was in the Alpine Rangers, we fell in love with the mountain. Seeing her grow into a “pretty skier” was just amazing and something I am proud of (yeah I don't ski as well :) ). If we wanted to put a timeline, I'd say since 2012, so about 14 years?"
       },
       {
         prompt: "Where I Typically Ski",
@@ -194,17 +202,6 @@ window.UA_APPLICATION_DATA = {
       "First, Alpine Meadows isn’t a weekend novelty for me; it is home. I ski it from early-season turns through spring corn, pay close attention to wind, snowpack, and lift operations, and genuinely care about preserving the independent, laid-back Alpine Meadows culture Unofficial Alpine has championed since 2008.",
       "Second, I show up, follow through, and ship. Between mountain photography, off-piste video edits, weather and terrain field notes, and plain-English storytelling with a healthy sense of humor, I can hand Mark clean, publish-ready photos, clips, and reports straight from the hill with zero corporate resort PR speak.",
       "Finally, anyone who builds a custom vintage Alpine Meadows website just to apply for an independent ski blog clearly brings the right blend of obsession, creativity, and appreciation for the glorious absurdities of ski life."
-    ],
-    logoStory: {
-      title: "The A\u00A0·\u00A0M\u00A0·\u00A0O Cryptogram",
-      summary:
-        "Look closely at the classic circular Alpine Meadows logo and it reads like a hidden family cryptogram: the summit peak forms A for Adriana, the mountain ridge forms M for Marisa, and the O circle framing the whole mark stands for Oscar.",
-      cipherNote: "Decoded from the logo geometry: A (peak) · M (ridges) · O (circle).",
-      initials: [
-        { letter: "A", name: "Adriana", clue: "Summit Peak" },
-        { letter: "M", name: "Marisa", clue: "Twin Ridges" },
-        { letter: "O", name: "Oscar", clue: "Outer Circle" }
-      ]
-    }
+    ]
   }
 };

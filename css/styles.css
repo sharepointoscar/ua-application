@@ -568,17 +568,23 @@ a {
 }
 
 /* ==========================================================================
-   Section 01 — About Me (Clean 2-Column Editorial Spread + Dossier)
+   Section 01 — About Me (Portrait + Bio + A·M·O Cryptogram + Dossier)
    ========================================================================== */
 #about-me.app-section {
   padding-top: clamp(2.4rem, 4vw, 3.2rem);
 }
 
-.about-editorial-pair {
+.about-editorial-trio {
   display: grid;
-  grid-template-columns: minmax(230px, 280px) minmax(0, 1fr);
-  gap: clamp(1.8rem, 3.6vw, 3rem);
+  grid-template-columns: minmax(220px, 265px) minmax(0, 1fr) minmax(300px, 370px);
+  gap: clamp(1.5rem, 3vw, 2.4rem);
   align-items: start;
+}
+
+.about-bio-col .lead-paragraph {
+  margin-bottom: 0;
+  font-size: 1.12rem;
+  line-height: 1.72;
 }
 
 .vintage-photo-mat {
@@ -1181,19 +1187,12 @@ a {
 /* ==========================================================================
    Section 05 — Why Pick Me & The A·M·O Cryptogram
    ========================================================================== */
-.final-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(300px, 0.9fr);
-  gap: clamp(2rem, 4vw, 3.5rem);
-  align-items: start;
-}
-
 .final-pitch p {
   margin: 0 0 1.25rem;
-  font-size: 1.08rem;
-  line-height: 1.72;
+  font-size: 1.1rem;
+  line-height: 1.74;
   color: var(--ink-on-dark);
-  max-width: 64ch;
+  max-width: 74ch;
 }
 
 .final-pitch p:last-child {
@@ -1201,20 +1200,21 @@ a {
 }
 
 .amo-card {
-  background: var(--lodge-spruce-darkest);
-  border: 2px solid var(--lodge-gold);
-  padding: 1.75rem 1.7rem;
+  background: var(--lodge-spruce-deep);
+  border: 2px solid var(--rule-ink);
+  box-shadow: var(--shadow-mat);
+  padding: 1.5rem 1.45rem;
 }
 
 .amo-card-crest {
   display: flex;
   justify-content: center;
-  margin-bottom: 1.1rem;
+  margin-bottom: 0.95rem;
 }
 
 .amo-card-crest img {
-  width: 96px;
-  height: 96px;
+  width: 88px;
+  height: 88px;
   border-radius: 50%;
   background: var(--lodge-parchment);
   padding: 4px;
@@ -1440,8 +1440,13 @@ a {
    Responsive Breakpoints (Tablet 1080px & Mobile 780px / 390px)
    ========================================================================== */
 @media (max-width: 1080px) {
-  .about-columns {
-    column-count: 1;
+  .about-editorial-trio {
+    grid-template-columns: minmax(220px, 270px) minmax(0, 1fr);
+  }
+
+  .about-editorial-trio .amo-card {
+    grid-column: 1 / -1;
+    max-width: 480px;
   }
 
   .dossier-grid {
@@ -1453,8 +1458,7 @@ a {
   .highlights-stack,
   .creative-layout,
   .reel-grid,
-  .intro-video-showcase,
-  .final-grid {
+  .intro-video-showcase {
     grid-template-columns: 1fr;
   }
 }
@@ -1539,9 +1543,13 @@ a {
     width: 100%;
   }
 
-  .about-editorial-pair,
+  .about-editorial-trio,
   .dossier-grid {
     grid-template-columns: 1fr;
+  }
+
+  .about-editorial-trio .amo-card {
+    max-width: none;
   }
 
   .reel-header-row,

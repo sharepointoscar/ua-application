@@ -49,7 +49,6 @@
     $("heroPrimaryCta").setAttribute("href", DATA.hero.ctaHref);
     $("heroBackdropImg").src = DATA.hero.backdropImage;
     $("heroBackdropImg").alt = DATA.hero.backdropAlt;
-    $("introLead").textContent = DATA.hero.lead;
   }
 
   function renderAboutSection() {
@@ -59,7 +58,6 @@
     $("aboutPortrait").alt = a.portraitAlt;
     $("aboutHandles").textContent = a.handles;
     $("aboutBioLead").textContent = a.bioLead;
-    $("aboutBioBody").textContent = a.bioBody;
     $("aboutNameField").textContent = `${a.name} — ${a.monikers}`;
     $("aboutHandlesField").textContent = a.handles;
     $("aboutHomeBase").textContent = a.homeBase;
@@ -78,6 +76,25 @@
         `
       )
       .join("");
+
+    if (a.logoStory) {
+      $("amoCardTitle").textContent = a.logoStory.title;
+      $("amoSummary").textContent = a.logoStory.summary;
+      $("amoInitialsList").innerHTML = a.logoStory.initials
+        .map(
+          (item) => `
+            <li class="amo-initial-item">
+              <span class="amo-letter">${escapeHtml(item.letter)}</span>
+              <span class="amo-name">${escapeHtml(item.name)}</span>
+              <span class="amo-role">${escapeHtml(item.clue)}</span>
+            </li>
+          `
+        )
+        .join("");
+      if ($("amoCipherNote")) {
+        $("amoCipherNote").textContent = a.logoStory.cipherNote;
+      }
+    }
   }
 
   function renderSkiLifeSection() {
@@ -290,23 +307,6 @@
     const f = DATA.finalQuestion;
     $("finalQuestionPrompt").textContent = f.question;
     $("finalPitchBody").innerHTML = f.paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join("");
-
-    $("amoCardTitle").textContent = f.logoStory.title;
-    $("amoSummary").textContent = f.logoStory.summary;
-    $("amoInitialsList").innerHTML = f.logoStory.initials
-      .map(
-        (item) => `
-          <li class="amo-initial-item">
-            <span class="amo-letter">${escapeHtml(item.letter)}</span>
-            <span class="amo-name">${escapeHtml(item.name)}</span>
-            <span class="amo-role">${escapeHtml(item.clue)}</span>
-          </li>
-        `
-      )
-      .join("");
-    if ($("amoCipherNote")) {
-      $("amoCipherNote").textContent = f.logoStory.cipherNote;
-    }
   }
 
   function initLightbox() {

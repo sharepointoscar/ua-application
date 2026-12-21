@@ -30,10 +30,14 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(page.locator('a[href^="mailto:"]')).toHaveCount(0);
     await expect(page.locator('button[type="submit"], input, textarea')).toHaveCount(0);
 
-    // Monikers & handles: Ski Bear + Weasel Warrior, @DevOpsOscar only (zero github / sharepointoscar / speed / Palisades)
+    // Monikers & handles: Ski Bear + Weasel Warrior, @DevOpsOscar only (zero github / sharepointoscar / speed / Palisades / removed intro text)
     const bodyText = await page.locator("body").innerText();
     expect(bodyText).toContain("Weasel Warrior");
     expect(bodyText).toContain("@DevOpsOscar");
+    expect(bodyText).toContain("Alpine Rangers");
+    expect(bodyText).toContain("since 2012, so about 14 years?");
+    expect(bodyText).not.toMatch(/corporate rebrands arrived/i);
+    expect(bodyText).not.toMatch(/Love skiing\? Have something to say about it\?/i);
     expect(bodyText).not.toMatch(/sharepointoscar/i);
     expect(bodyText).not.toMatch(/github/i);
     expect(bodyText).not.toMatch(/64\.7\s*mph/i);
@@ -101,15 +105,17 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(page.locator("#introVideoStage")).toContainText("My 1–3 Minute Intro Video");
   });
 
-  test("Section 5 highlights the A·M·O family cryptogram (Adriana, Marisa, Oscar)", async ({ page }) => {
+  test("Section 1 About Me highlights the A·M·O family cryptogram (Adriana, Marisa, Oscar)", async ({ page }) => {
     await page.goto("/");
 
-    const amoCard = page.locator(".amo-card");
+    const amoCard = page.locator("#about-me .amo-card");
+    await expect(amoCard).toBeVisible();
     await expect(amoCard).toContainText("Cryptogram");
     await expect(amoCard).toContainText("Adriana");
     await expect(amoCard).toContainText("Marisa");
     await expect(amoCard).toContainText("Oscar");
     await expect(page.locator("#amoCipherNote")).toContainText("Decoded from the logo geometry");
+    await expect(page.locator("#final-question .amo-card")).toHaveCount(0);
   });
 
   test("responsive mobile layout (390px) has zero horizontal overflow and working mobile drawer", async ({ page }) => {
