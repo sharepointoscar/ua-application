@@ -69,19 +69,6 @@
     $("aboutHomeBase").textContent = a.homeBase;
     $("aboutSchool").textContent = a.schoolCollege;
 
-    $("aboutLinks").innerHTML = a.links
-      .map(
-        (link) => `
-          <a class="editorial-link" href="${escapeHtml(link.url)}" target="_blank" rel="noopener noreferrer">
-            <span>${escapeHtml(link.label)}</span>
-            <svg width="13" height="13" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-              <path d="M4 10L10 4M10 4H5.5M10 4V8.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="square"/>
-            </svg>
-          </a>
-        `
-      )
-      .join("");
-
     if (a.logoStory) {
       $("amoCardTitle").textContent = a.logoStory.title;
       $("amoSummary").textContent = a.logoStory.summary;

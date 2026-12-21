@@ -46,10 +46,6 @@ window.UA_APPLICATION_DATA = {
       "Around Alpine Meadows, folks know me as Ski Bear — and a few regulars also call me the Weasel Warrior. I got my start studying digital arts in San Francisco, spent the last thirty-plus years building software systems and writing four books, and spend every winter hour I can chasing Sierra storms up Highway 89.",
     portrait: "assets/images/oscar-portrait.jpg",
     portraitAlt: "Me riding an Alpine Meadows chairlift wearing my white KASK helmet with mirrored panoramic visor reflecting the sunny snow slope and Sierra pines",
-    links: [
-      { label: "X · @DevOpsOscar", url: "https://x.com/DevOpsOscar" },
-      { label: "Unofficial Alpine", url: "https://unofficialalpine.com" }
-    ],
     logoStory: {
       title: "The A\u00A0·\u00A0M\u00A0·\u00A0O Cryptogram",
       summary:
