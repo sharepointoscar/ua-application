@@ -112,15 +112,12 @@ window.UA_APPLICATION_DATA = {
 
   creativeSide: {
     sectionTitle: "My Creative Side",
-    sectionSubtitle: "Every box Mark listed lines up with how I already photograph, film, and write about mountain life.",
+    sectionSubtitle: "Photography, ski video edits, and the lighter side of mountain life at Alpine Meadows.",
     interestsHeading: "Areas I Want to Contribute To",
     interests: [
-      { id: "writing", label: "Writing ski reports and blog posts" },
       { id: "photography", label: "Photography" },
-      { id: "video", label: "Video production and editing" },
-      { id: "social", label: "Social media" },
-      { id: "culture", label: "Ski culture, humor and storytelling" },
-      { id: "weather", label: "Weather, snow science and mountain conditions" },
+      { id: "video", label: "Videos" },
+      { id: "culture", label: "Ski Culture, Humor" },
       {
         id: "other",
         label: "Other — Snowpack field notes, visual storytelling & custom mountain web pieces"
@@ -128,15 +125,11 @@ window.UA_APPLICATION_DATA = {
     ],
     experienceHeading: "My Writing, Photography & Video Experience",
     experience:
-      "Visual storytelling started back in my art-school days at the Academy of Art University in San Francisco and never really left. Since then, I’ve written four published books, given 91+ live talks around the world, shot on-mountain photos and off-piste ski edits around Tahoe, and built custom web projects — including this page. Whether it’s an honest storm-day photo report, a tight off-piste clip from the ridge, or a laugh from the Summit Six line, I love telling stories skiers actually want to read and pass along.",
+      "Visual storytelling started back in my art-school days at The Academy of Art University in San Francisco and has shaped how I see the mountain ever since. These days my main focus is behind the lens — capturing honest on-hill photography, shooting POV and follow-cam ski runs, and cutting tight off-piste video edits that actually feel like being out there on the snow. I enjoy writing too, pairing photos and clips with plain-spoken mountain notes and a good laugh from the lift line — and building custom web pieces when a story calls for it, starting with this page.",
     highlights: [
       {
-        metric: "4 Published Books",
-        detail: "Published with Apress, Manning, and Wrox. I’m used to taking messy technical or weather details and turning them into clean, readable stories."
-      },
-      {
         metric: "Art School Foundation",
-        detail: "Trained in digital arts and visual composition in San Francisco, with a soft spot for vintage ski graphics, clean typography, and honest photography."
+        detail: "Trained in digital and traditional art and visual composition at The Academy of Art University in San Francisco — with a deep love for vintage art and animation, clean typography, and honest photography."
       },
       {
         metric: "Live Mountain Media",
