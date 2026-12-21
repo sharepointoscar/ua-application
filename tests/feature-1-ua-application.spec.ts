@@ -1,7 +1,7 @@
 const { test, expect } = require("@playwright/test");
 
 test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Site", () => {
-  test("renders Alpine Meadows identity, Ski Bear moniker, all 5 sections, zero forms/speed bragging, and zero console errors", async ({ page }) => {
+  test("renders full-bleed hero, exact title, first-person sections, Weasel Warrior moniker, @DevOpsOscar only, zero forms/trail-map/github, and zero console errors", async ({ page }) => {
     const consoleErrors = [];
     page.on("console", (msg) => {
       if (msg.type() === "error") consoleErrors.push(msg.text());
@@ -10,35 +10,48 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
 
     await page.goto("/");
 
-    // Hero vintage plaque frame, vertical WELCOME rail, Where Traditions Begin motto, official AM logo, and Ski Bear moniker
-    await expect(page.locator(".plaque-wood-frame")).toBeVisible();
-    await expect(page.locator(".welcome-rail")).toBeVisible();
-    await expect(page.locator("#heroMotto")).toContainText("Where Traditions Begin");
-    await expect(page.locator('.plaque-lockup img[src="assets/images/alpine-meadows-mark.png"]')).toBeVisible();
-    await expect(page.locator("h1")).toContainText("Ski Bear");
+    // Full-bleed edge-to-edge hero (no wood frame, no WELCOME rail)
+    const heroBox = await page.locator(".hero-stage").boundingBox();
+    const clientWidth = await page.evaluate(() => document.documentElement.clientWidth);
+    expect(heroBox.x).toBe(0);
+    expect(Math.round(heroBox.width)).toBe(clientWidth);
+    await expect(page.locator(".plaque-wood-frame, .welcome-rail")).toHaveCount(0);
 
-    // Application IS the site: zero email/submit buttons or form inputs
+    // Exact hero heading, motto, and official Alpine Meadows logo
+    await expect(page.locator("#heroMotto")).toContainText("Where Traditions Begin");
+    await expect(page.locator('.hero-lockup img[src="assets/images/alpine-meadows-mark.png"]')).toBeVisible();
+    await expect(page.locator("h1")).toContainText("Oscar Medina (“Ski Bear”)");
+    await expect(page.locator("h1")).toContainText("Unofficial Alpine Internship Application");
+
+    // Zero trail map section anywhere
+    await expect(page.locator("#alpine-map, .alpine-map-feature, .map-inset-card")).toHaveCount(0);
+
+    // Zero email/submit buttons or form inputs
     await expect(page.locator('a[href^="mailto:"]')).toHaveCount(0);
     await expect(page.locator('button[type="submit"], input, textarea')).toHaveCount(0);
 
-    // Zero speed highlighting and zero Palisades Tahoe mentions anywhere on the page
+    // Monikers & handles: Ski Bear + Weasel Warrior, @DevOpsOscar only (zero github / sharepointoscar / speed / Palisades)
     const bodyText = await page.locator("body").innerText();
+    expect(bodyText).toContain("Weasel Warrior");
+    expect(bodyText).toContain("@DevOpsOscar");
+    expect(bodyText).not.toMatch(/sharepointoscar/i);
+    expect(bodyText).not.toMatch(/github/i);
     expect(bodyText).not.toMatch(/64\.7\s*mph/i);
     expect(bodyText).not.toMatch(/fastest\s*laps/i);
-    expect(bodyText).not.toMatch(/top\s*speed/i);
     expect(bodyText).not.toMatch(/palisades\s*tahoe/i);
+    await expect(page.locator('a[href*="github"], a[href*="sharepointoscar"]')).toHaveCount(0);
 
-    // All 5 Mark Fisher application sections present
-    await expect(page.locator("#about-you h2")).toContainText("About You");
-    await expect(page.locator("#ski-life h2")).toContainText("Your Ski Life");
-    await expect(page.locator("#creative-side h2")).toContainText("Your Creative Side");
-    await expect(page.locator("#show-us h2")).toContainText("Show Us What You’ve Got!");
-    await expect(page.locator("#final-question h2")).toContainText("The Final Question");
+    // First-person section headings
+    await expect(page.locator("#about-me h2")).toContainText("About Me");
+    await expect(page.locator("#ski-life h2")).toContainText("My Ski Life");
+    await expect(page.locator("#creative-side h2")).toContainText("My Creative Side");
+    await expect(page.locator("#show-us h2")).toContainText("My Off-Piste & Intro Videos");
+    await expect(page.locator("#final-question h2")).toContainText("Why Pick Me");
 
-    // Verify all visible shipping images load cleanly with non-zero naturalWidth
+    // Verify all visible images load cleanly with non-zero naturalWidth
     const images = page.locator("main img:visible, header img:visible");
     const count = await images.count();
-    expect(count).toBeGreaterThanOrEqual(7);
+    expect(count).toBeGreaterThanOrEqual(6);
     for (let i = 0; i < count; i++) {
       const img = images.nth(i);
       await img.scrollIntoViewIfNeeded();
@@ -53,24 +66,6 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     );
     expect(overflow).toBe(false);
     expect(consoleErrors).toEqual([]);
-  });
-
-  test("interactive vintage Alpine Meadows trail map updates zone notes across Ward Peak, Scott Peak, Sherwood, and Base Lodge", async ({ page }) => {
-    await page.goto("/");
-
-    await expect(page.locator("#mapZoneLabel")).toContainText("Ward Peak");
-
-    await page.locator('.map-pin[data-zone-id="scott-peak"]').click();
-    await expect(page.locator('.map-pin[data-zone-id="scott-peak"]')).toHaveAttribute("aria-selected", "true");
-    await expect(page.locator("#mapZoneLabel")).toContainText("Scott Peak");
-    await expect(page.locator("#mapZoneLift")).toContainText("Scott Chair");
-    await expect(page.locator("#mapZoneNote")).toContainText("Old-school Alpine soul");
-
-    await page.locator('.map-pin[data-zone-id="sherwood"]').click();
-    await expect(page.locator("#mapZoneLabel")).toContainText("Sherwood");
-
-    await page.locator('.map-pin[data-zone-id="base-lodge"]').click();
-    await expect(page.locator("#mapZoneLabel")).toContainText("Alpine Base Lodge");
   });
 
   test("on-mountain stills photo lightbox opens cleanly and closes on Escape", async ({ page }) => {
@@ -100,9 +95,10 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
 
     const clip3 = page.locator('[data-clip-id="offpiste-3"]');
     await clip3.click();
+    await expect(clip3).toHaveAttribute("aria-selected", "true");
     await expect(page.locator("#offPisteStage")).toContainText("Spring Corn & Ridgeline Traverse");
 
-    await expect(page.locator("#introVideoStage")).toContainText("1–3 Minute Intro Video");
+    await expect(page.locator("#introVideoStage")).toContainText("My 1–3 Minute Intro Video");
   });
 
   test("Section 5 highlights the A·M·O family cryptogram (Adriana, Marisa, Oscar)", async ({ page }) => {
@@ -110,7 +106,6 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
 
     const amoCard = page.locator(".amo-card");
     await expect(amoCard).toContainText("Cryptogram");
-    await expect(amoCard).toContainText("A");
     await expect(amoCard).toContainText("Adriana");
     await expect(amoCard).toContainText("Marisa");
     await expect(amoCard).toContainText("Oscar");

@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Unofficial Alpine — Ski Blog Internship Application · Oscar Medina (“Ski Bear”)</title>
-  <meta name="description" content="Oscar Medina (“Ski Bear”) — living Unofficial Alpine Ski Blog Internship application modeled on classic Alpine Meadows vintage lodge heritage, real Alpine Meadows trail maps, photography, and embedded off-piste skiing video.">
+  <title>Oscar Medina (“Ski Bear”) — Unofficial Alpine Internship Application</title>
+  <meta name="description" content="My living Unofficial Alpine Ski Blog Internship application — built around classic Alpine Meadows mountain heritage, photography, off-piste skiing video, and storytelling.">
   <link rel="icon" type="image/png" href="assets/images/alpine-meadows-mark.png">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#about-you">Skip to application</a>
+  <a class="skip-link" href="#about-me">Skip to application</a>
 
   <!-- Top Aged-Parchment Lodge Navigation Bar -->
   <header class="site-header" id="top">
@@ -25,15 +25,15 @@
       </a>
 
       <nav class="main-nav" aria-label="Application sections">
-        <a href="#about-you" class="nav-link"><span class="nav-num">01</span> About</a>
+        <a href="#about-me" class="nav-link"><span class="nav-num">01</span> About Me</a>
         <span class="nav-sep" aria-hidden="true"></span>
-        <a href="#ski-life" class="nav-link"><span class="nav-num">02</span> Ski Life</a>
+        <a href="#ski-life" class="nav-link"><span class="nav-num">02</span> My Ski Life</a>
         <span class="nav-sep" aria-hidden="true"></span>
-        <a href="#creative-side" class="nav-link"><span class="nav-num">03</span> Creative</a>
+        <a href="#creative-side" class="nav-link"><span class="nav-num">03</span> My Creative Side</a>
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="#show-us" class="nav-link"><span class="nav-num">04</span> Video Reel</a>
         <span class="nav-sep" aria-hidden="true"></span>
-        <a href="#final-question" class="nav-link"><span class="nav-num">05</span> Why Ski Bear</a>
+        <a href="#final-question" class="nav-link"><span class="nav-num">05</span> Why Pick Me</a>
       </nav>
 
       <button
@@ -54,93 +54,75 @@
     <div class="header-double-rule" aria-hidden="true"></div>
 
     <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
-      <a href="#about-you" class="mobile-nav-link">01 · About You</a>
-      <a href="#ski-life" class="mobile-nav-link">02 · Your Ski Life</a>
-      <a href="#creative-side" class="mobile-nav-link">03 · Your Creative Side</a>
+      <a href="#about-me" class="mobile-nav-link">01 · About Me</a>
+      <a href="#ski-life" class="mobile-nav-link">02 · My Ski Life</a>
+      <a href="#creative-side" class="mobile-nav-link">03 · My Creative Side</a>
       <a href="#show-us" class="mobile-nav-link">04 · Off-Piste &amp; Intro Video</a>
-      <a href="#final-question" class="mobile-nav-link">05 · Why Pick Ski Bear</a>
+      <a href="#final-question" class="mobile-nav-link">05 · Why Pick Me</a>
     </div>
   </header>
 
   <main>
-    <!-- Vintage Wood-Plaque Framed Hero with Real Ski Bear & Vertical WELCOME Rail -->
-    <section class="plaque-hero-band" aria-labelledby="hero-title">
-      <div class="plaque-wood-frame">
-        <div class="plaque-canvas">
-          <!-- Main Alpenglow Mountain Plate -->
-          <div class="plaque-scene">
+    <!-- Full-Bleed Full-Width & Full-Height Vintage Alpenglow Hero -->
+    <section class="hero-stage" aria-labelledby="hero-title">
+      <img
+        id="heroBackdropImg"
+        src="assets/images/alpine-hero-plate.jpg"
+        alt="Me skiing a sunlit Alpine Meadows slope in my white KASK visor helmet with the Alpine Meadows AM sticker, rust-orange jacket, plum-panel ski pants, and red-and-black skis beneath golden alpenglow over Ward Peak"
+        class="hero-scene-img"
+      >
+      <div class="hero-vignette" aria-hidden="true"></div>
+
+      <div class="hero-inner">
+        <p class="hero-motto" id="heroMotto">Where Traditions Begin</p>
+
+        <div class="hero-lower-bar">
+          <div class="hero-lockup">
             <img
-              id="heroBackdropImg"
-              src="assets/images/alpine-hero-plate.jpg"
-              alt="Oscar Medina (Ski Bear) carving a sunlit Alpine Meadows slope in his white KASK helmet with Alpine Meadows AM sticker, rust-orange jacket, plum-panel ski pants, and red-and-black skis beneath golden alpenglow over Ward Peak"
-              class="plaque-scene-img"
+              src="assets/images/alpine-meadows-mark.png"
+              alt="Official Alpine Meadows circular AM emblem"
+              class="hero-am-mark"
+              width="72"
+              height="72"
             >
-            <div class="plaque-vignette" aria-hidden="true"></div>
-
-            <!-- Upper Sky Motto from Classic Alpine Meadows Plaque -->
-            <p class="plaque-motto" id="heroMotto">Where Traditions Begin</p>
-
-            <!-- Lower-Left Classic Alpine Meadows Lockup + Ski Bear Application Banner -->
-            <div class="plaque-lower-bar">
-              <div class="plaque-lockup">
-                <img
-                  src="assets/images/alpine-meadows-mark.png"
-                  alt="Official Alpine Meadows circular AM emblem"
-                  class="plaque-am-mark"
-                  width="76"
-                  height="76"
-                >
-                <div class="plaque-wordmark">
-                  <span class="plaque-wordmark-main">Alpine<br>Meadows</span>
-                  <span class="plaque-wordmark-loc" id="heroLocation">lake tahoe, california usa</span>
-                </div>
-              </div>
-
-              <div class="plaque-headline-group">
-                <h1 id="hero-title" class="plaque-title">
-                  Oscar Medina (“Ski Bear”) <span class="plaque-title-break">Unofficial Alpine Internship</span>
-                </h1>
-              </div>
-
-              <div class="plaque-cta-wrap">
-                <a href="#show-us" id="heroPrimaryCta" class="btn-lodge-rust">Watch Off-Piste Reel</a>
-              </div>
+            <div class="hero-wordmark">
+              <span class="hero-wordmark-main">Alpine<br>Meadows</span>
+              <span class="hero-wordmark-loc" id="heroLocation">lake tahoe, california usa</span>
             </div>
           </div>
 
-          <!-- Iconic Vertical Deep-Spruce WELCOME Rail -->
-          <aside class="welcome-rail" aria-label="Welcome to Alpine Meadows">
-            <span class="welcome-letter" aria-hidden="true">W</span>
-            <span class="welcome-letter" aria-hidden="true">E</span>
-            <span class="welcome-letter" aria-hidden="true">L</span>
-            <span class="welcome-letter" aria-hidden="true">C</span>
-            <span class="welcome-letter" aria-hidden="true">O</span>
-            <span class="welcome-letter" aria-hidden="true">M</span>
-            <span class="welcome-letter" aria-hidden="true">E</span>
-          </aside>
+          <div class="hero-headline-group">
+            <h1 id="hero-title" class="hero-title">
+              Oscar Medina (“Ski Bear”) <span class="hero-title-break">Unofficial Alpine Internship Application</span>
+            </h1>
+          </div>
+
+          <div class="hero-cta-wrap">
+            <a href="#show-us" id="heroPrimaryCta" class="btn-lodge-rust">Watch Off-Piste Reel</a>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 01: ABOUT YOU (Directly beneath the Plaque Frame, matching Mockup B) -->
-    <section class="app-section section-parchment-light" id="about-you" aria-labelledby="heading-about">
+    <!-- SECTION 01: ABOUT ME -->
+    <section class="app-section section-parchment-light" id="about-me" aria-labelledby="heading-about">
       <div class="container">
         <header class="section-header">
-          <h2 id="heading-about" class="section-title"><span class="section-index">01</span> About You</h2>
-          <p class="section-subtitle" id="aboutSubtitle">The human behind the goggles, known around the lifts as Ski Bear.</p>
+          <h2 id="heading-about" class="section-title"><span class="section-index">01</span> About Me</h2>
+          <p class="section-subtitle" id="aboutSubtitle">The skier behind the KASK visor — known around Alpine Meadows as Ski Bear and Weasel Warrior.</p>
         </header>
 
-        <div class="about-editorial-trio">
+        <div class="about-editorial-pair">
           <figure class="vintage-photo-mat">
             <img
               id="aboutPortrait"
               src="assets/images/oscar-portrait.jpg"
-              alt="Oscar Medina (Ski Bear) riding an Alpine Meadows chairlift wearing a white KASK helmet with mirrored visor reflecting the sunny snow slope and Sierra pines"
+              alt="Me riding an Alpine Meadows chairlift wearing my white KASK helmet with mirrored panoramic visor reflecting the sunny snow slope and Sierra pines"
               loading="lazy"
             >
             <figcaption class="portrait-caption">
               <strong>Oscar Medina (“Ski Bear”)</strong>
-              <span id="aboutHandles">@DevOpsOscar · @sharepointoscar</span>
+              <span id="aboutHandles">@DevOpsOscar</span>
             </figcaption>
           </figure>
 
@@ -149,29 +131,17 @@
             <p class="body-paragraph" id="aboutBioBody"></p>
             <p class="body-paragraph intro-plain-note" id="introLead"></p>
           </div>
-
-          <a href="#alpine-map" class="map-inset-card" aria-label="Jump to interactive Alpine Meadows trail map">
-            <div class="map-inset-frame">
-              <img
-                src="assets/images/alpine-meadows-trail-map.jpg"
-                alt="Vintage hand-painted Alpine Meadows trail map preview"
-                loading="lazy"
-              >
-            </div>
-            <span class="map-inset-caption">Alpine Meadows Trail Map</span>
-            <span class="map-inset-sub">8,637 FT Summit · Click to explore zones</span>
-          </a>
         </div>
 
         <div class="dossier-band">
           <dl class="dossier-grid">
             <div class="dossier-cell">
               <dt>Name &amp; Ski Moniker</dt>
-              <dd id="aboutNameField">Oscar Medina — “Ski Bear”</dd>
+              <dd id="aboutNameField">Oscar Medina — “Ski Bear” · “Weasel Warrior”</dd>
             </div>
             <div class="dossier-cell">
-              <dt>Social Media Handles</dt>
-              <dd id="aboutHandlesField">@DevOpsOscar · @sharepointoscar</dd>
+              <dt>Social Handle</dt>
+              <dd id="aboutHandlesField">@DevOpsOscar</dd>
             </div>
             <div class="dossier-cell">
               <dt>Home Base</dt>
@@ -192,58 +162,25 @@
       </div>
     </section>
 
-    <!-- SECTION 02: YOUR SKI LIFE -->
+    <!-- SECTION 02: MY SKI LIFE -->
     <section class="app-section section-parchment-warm" id="ski-life" aria-labelledby="heading-ski-life">
       <div class="container">
         <header class="section-header">
-          <h2 id="heading-ski-life" class="section-title"><span class="section-index">02</span> Your Ski Life</h2>
-          <p class="section-subtitle" id="skiLifeSubtitle">Home mountain, favorite lifts, and why Alpine Meadows still has no equal in Tahoe.</p>
+          <h2 id="heading-ski-life" class="section-title"><span class="section-index">02</span> My Ski Life</h2>
+          <p class="section-subtitle" id="skiLifeSubtitle">My home mountain, favorite lifts, and why Alpine Meadows still has no equal in Tahoe.</p>
         </header>
 
         <div class="qa-grid" id="skiLifeQaGrid"></div>
 
         <article class="love-most-callout">
-          <h3 class="callout-question" id="loveMostPrompt">What do you love most about skiing?</h3>
+          <h3 class="callout-question" id="loveMostPrompt">What I Love Most About Skiing</h3>
           <p class="callout-answer" id="loveMostAnswer"></p>
         </article>
-
-        <!-- Interactive Vintage Alpine Meadows Trail Map -->
-        <div class="alpine-map-feature" id="alpine-map">
-          <div class="map-feature-head">
-            <div>
-              <h3 class="map-title" id="trailMapTitle">Ski Bear’s Alpine Meadows Map</h3>
-              <p class="map-subtitle" id="trailMapSubtitle">Click any zone on Alpine Meadows to read my real on-hill notes from Ward Peak down to the Base Lodge.</p>
-            </div>
-            <span class="map-datum">Alpine Meadows · 6,835 FT – 8,637 FT</span>
-          </div>
-
-          <div class="map-stage">
-            <img
-              id="trailMapImg"
-              src="assets/images/alpine-meadows-trail-map.jpg"
-              alt="Vintage hand-painted trail map of Alpine Meadows showing Ward Peak, Summit Six, Alpine Bowl, Roundhouse, Scott Peak, Scott Chair, Lakeview, Sherwood Bowl, and the Base Lodge"
-              class="map-artwork"
-              loading="lazy"
-            >
-            <div class="map-pins" id="trailMapPins" role="tablist" aria-label="Alpine Meadows terrain zones"></div>
-          </div>
-
-          <div class="map-mobile-tabs" id="trailMapMobileTabs" aria-label="Select Alpine Meadows zone"></div>
-
-          <div class="map-note-panel" id="trailMapNotePanel" role="tabpanel" aria-live="polite">
-            <div class="map-note-meta">
-              <strong id="mapZoneLabel">Ward Peak · 8,637 FT</strong>
-              <span id="mapZoneLift">Summit Six &amp; High Traverse</span>
-              <span class="map-zone-terrain" id="mapZoneTerrain">Steep Bowls, Cornices &amp; Off-Piste Chutes</span>
-            </div>
-            <p class="map-note-body" id="mapZoneNote"></p>
-          </div>
-        </div>
 
         <!-- On-Mountain Stills Gallery -->
         <div class="gallery-block">
           <div class="gallery-head">
-            <h3 class="subsection-title">On-Mountain Stills from Alpine Meadows</h3>
+            <h3 class="subsection-title">My On-Mountain Stills from Alpine Meadows</h3>
             <p class="gallery-hint">Click any photograph to inspect full-size.</p>
           </div>
           <div class="photo-grid" id="skiGalleryGrid"></div>
@@ -251,22 +188,22 @@
       </div>
     </section>
 
-    <!-- SECTION 03: YOUR CREATIVE SIDE -->
+    <!-- SECTION 03: MY CREATIVE SIDE -->
     <section class="app-section section-parchment-light" id="creative-side" aria-labelledby="heading-creative">
       <div class="container">
         <header class="section-header">
-          <h2 id="heading-creative" class="section-title"><span class="section-index">03</span> Your Creative Side</h2>
+          <h2 id="heading-creative" class="section-title"><span class="section-index">03</span> My Creative Side</h2>
           <p class="section-subtitle" id="creativeSubtitle">Every box Mark listed fits how I already explore, photograph, film, and write about mountain life.</p>
         </header>
 
         <div class="creative-layout">
           <div class="interests-ledger">
-            <h3 class="ledger-title" id="interestsHeading">Which areas interest you?</h3>
+            <h3 class="ledger-title" id="interestsHeading">Areas I Want to Contribute To</h3>
             <ul class="interests-list" id="interestsList"></ul>
           </div>
 
           <div class="creative-story">
-            <h3 class="story-question" id="experienceHeading">Have you written, photographed, filmed, or created content before? Tell us about it.</h3>
+            <h3 class="story-question" id="experienceHeading">My Writing, Photography &amp; Video Experience</h3>
             <p class="body-paragraph" id="experienceAnswer"></p>
             <div class="highlights-stack" id="creativeHighlights"></div>
           </div>
@@ -274,19 +211,19 @@
       </div>
     </section>
 
-    <!-- SECTION 04: SHOW US WHAT YOU'VE GOT! (EMBEDDED VIDEOS) -->
+    <!-- SECTION 04: OFF-PISTE & INTRO VIDEO (EMBEDDED VIDEOS) -->
     <section class="app-section section-lodge-cinema" id="show-us" aria-labelledby="heading-show-us">
       <div class="container">
         <header class="section-header section-header--dark">
-          <h2 id="heading-show-us" class="section-title"><span class="section-index">04</span> Show Us What You’ve Got!</h2>
-          <p class="section-subtitle" id="showUsSubtitle">My off-piste skiing video reel and 1–3 minute Unofficial Alpine intro, embedded right here inside the application.</p>
+          <h2 id="heading-show-us" class="section-title"><span class="section-index">04</span> My Off-Piste &amp; Intro Videos</h2>
+          <p class="section-subtitle" id="showUsSubtitle">My off-piste skiing video reel and 1–3 minute Unofficial Alpine intro, embedded right here on this page.</p>
         </header>
 
         <!-- Primary Off-Piste Skiing Video Reel -->
         <div class="reel-showcase">
           <div class="reel-header-row">
             <div>
-              <h3 class="reel-title">Off-Piste Skiing Video Reel</h3>
+              <h3 class="reel-title">My Off-Piste Skiing Video Reel</h3>
               <p class="reel-note" id="showUsRequirementNote"></p>
             </div>
             <span class="reel-badge">Required by Mark · Off-Piste Footage</span>
@@ -294,14 +231,14 @@
 
           <div class="reel-grid">
             <div class="video-stage" id="offPisteStage" aria-live="polite"></div>
-            <div class="clip-selector" id="offPisteClipList" role="tablist" aria-label="Off-piste skiing clips"></div>
+            <div class="clip-selector" id="offPisteClipList" role="tablist" aria-label="My off-piste skiing clips"></div>
           </div>
         </div>
 
         <!-- 1-3 Minute Intro Video -->
         <div class="intro-video-showcase">
           <div class="intro-video-copy">
-            <h3 class="reel-title" id="introVideoTitle">1–3 Minute Intro Video — Meet Ski Bear</h3>
+            <h3 class="reel-title" id="introVideoTitle">My 1–3 Minute Intro Video</h3>
             <p class="intro-video-prompt" id="introVideoPrompt"></p>
             <p class="intro-video-status" id="introVideoStatus"></p>
           </div>
@@ -310,12 +247,12 @@
       </div>
     </section>
 
-    <!-- SECTION 05: THE FINAL QUESTION + THE A·M·O CRYPTOGRAM -->
+    <!-- SECTION 05: WHY PICK ME + THE A·M·O CRYPTOGRAM -->
     <section class="app-section section-spruce-finale" id="final-question" aria-labelledby="heading-final">
       <div class="container">
         <header class="section-header section-header--dark">
-          <h2 id="heading-final" class="section-title"><span class="section-index">05</span> The Final Question</h2>
-          <p class="section-subtitle" id="finalQuestionPrompt">Why should Unofficial Alpine pick you as an intern?</p>
+          <h2 id="heading-final" class="section-title"><span class="section-index">05</span> Why Pick Me</h2>
+          <p class="section-subtitle" id="finalQuestionPrompt">Why I want to contribute to Unofficial Alpine as an intern.</p>
         </header>
 
         <div class="final-grid">
@@ -354,13 +291,13 @@
         >
         <div>
           <strong>Unofficial Alpine · Where Traditions Begin</strong>
-          <span>Oscar Medina (“Ski Bear”) · Alpine Meadows, Lake Tahoe, California USA</span>
+          <span>Oscar Medina (“Ski Bear” · “Weasel Warrior”) · Alpine Meadows, Lake Tahoe, California USA</span>
         </div>
       </div>
 
       <div class="footer-links">
         <a href="https://unofficialalpine.com" target="_blank" rel="noopener noreferrer">unofficialalpine.com</a>
-        <a href="https://sharepointoscar.github.io/about-me/#beyond" target="_blank" rel="noopener noreferrer">About Ski Bear</a>
+        <a href="https://x.com/DevOpsOscar" target="_blank" rel="noopener noreferrer">@DevOpsOscar</a>
         <a href="#top">Back to Summit</a>
       </div>
     </div>

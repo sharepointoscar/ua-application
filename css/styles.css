@@ -1,8 +1,6 @@
 /* ==========================================================================
-   Unofficial Alpine — Vintage Alpine Meadows Lodge Plaque Design System
-   Sampled directly from Bear's vintage "WELCOME · Where Traditions Begin"
-   Alpine Meadows wood plaque (#2D4639 spruce, #EFE4D7 aged parchment,
-   #E1B372 golden alpenglow, #24201E charcoal timber, #B5492B rust)
+   Unofficial Alpine — Vintage Alpine Meadows Editorial Design System
+   Full-bleed Ward Peak alpenglow hero + aged parchment spreads + deep spruce
    ========================================================================== */
 
 @font-face {
@@ -58,9 +56,6 @@
   --lodge-spruce: #273b30;
   --lodge-spruce-deep: #1b2a22;
   --lodge-spruce-darkest: #131e18;
-  --lodge-olive: #4b5f12;
-  --lodge-wood-frame: #3f2f22;
-  --lodge-wood-dark: #251b13;
   --lodge-parchment: #f3e8d2;
   --lodge-parchment-warm: #eadbc0;
   --lodge-paper-card: #faf3e4;
@@ -91,9 +86,7 @@
   /* Radii & Shadows */
   --radius-sm: 3px;
   --radius-md: 5px;
-  --shadow-plaque: 0 18px 40px rgba(24, 17, 10, 0.28);
   --shadow-mat: 0 8px 22px rgba(36, 28, 18, 0.1);
-  --shadow-pin: 0 4px 12px rgba(18, 24, 16, 0.4);
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -314,82 +307,61 @@ a {
 }
 
 /* ==========================================================================
-   Vintage Wood-Plaque Framed Hero (Mockup B Architecture)
+   Full-Bleed Edge-to-Edge & Full-Height Vintage Alpenglow Hero
    ========================================================================== */
-.plaque-hero-band {
-  background: var(--lodge-parchment);
-  padding: clamp(0.85rem, 1.8vw, 1.35rem) clamp(0.85rem, 2.2vw, 2rem) clamp(1.35rem, 2.5vw, 2rem);
-}
-
-.plaque-wood-frame {
-  width: min(1360px, 100%);
-  margin-inline: auto;
-  padding: clamp(10px, 1.15vw, 16px);
-  background:
-    repeating-linear-gradient(
-      92deg,
-      rgba(255, 224, 180, 0.04) 0px,
-      rgba(255, 224, 180, 0.04) 2px,
-      rgba(15, 10, 6, 0.09) 2px,
-      rgba(15, 10, 6, 0.09) 6px
-    ),
-    linear-gradient(150deg, #523e2e 0%, #3a2b1f 48%, #2a1e15 100%);
-  border: 2px solid var(--lodge-wood-dark);
-  box-shadow: var(--shadow-plaque);
-}
-
-.plaque-canvas {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 92px;
-  border: 2px solid var(--rule-ink);
-  background: var(--lodge-parchment);
-  overflow: hidden;
-}
-
-.plaque-scene {
+.hero-stage {
   position: relative;
-  min-height: clamp(470px, 60vh, 590px);
+  width: 100%;
+  min-height: clamp(560px, calc(100svh - 64px), 780px);
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  align-items: stretch;
   overflow: hidden;
   background-color: #2e241b;
+  border-bottom: 2px solid var(--rule-ink);
 }
 
-.plaque-scene-img {
+.hero-scene-img {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 40%;
+  object-position: center 38%;
   z-index: 1;
 }
 
-.plaque-vignette {
+.hero-vignette {
   position: absolute;
   inset: 0;
   z-index: 2;
   background:
     linear-gradient(
       to bottom,
-      rgba(28, 20, 14, 0.22) 0%,
+      rgba(28, 20, 14, 0.24) 0%,
       rgba(28, 20, 14, 0) 24%,
       rgba(28, 20, 14, 0) 76%,
-      rgba(243, 232, 210, 0.72) 92%,
-      rgba(243, 232, 210, 0.92) 100%
+      rgba(243, 232, 210, 0.78) 92%,
+      rgba(243, 232, 210, 0.94) 100%
     );
   pointer-events: none;
 }
 
-.plaque-motto {
+.hero-inner {
   position: relative;
   z-index: 10;
+  width: min(1360px, calc(100% - 3rem));
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(1.35rem, 2.8vw, 2.2rem) 0 clamp(1.4rem, 2.5vw, 2rem);
+}
+
+.hero-motto {
   margin: 0;
-  padding: clamp(1rem, 2.2vw, 1.75rem) clamp(1.25rem, 2.8vw, 2.4rem) 0;
   text-align: right;
   font-family: var(--font-lodge);
-  font-size: clamp(1.55rem, 3.1vw, 2.65rem);
+  font-size: clamp(1.65rem, 3.3vw, 2.85rem);
   line-height: 1.08;
   letter-spacing: 0.02em;
   color: var(--lodge-gold-bright);
@@ -410,48 +382,43 @@ a {
   }
 }
 
-.plaque-lower-bar {
-  position: relative;
-  z-index: 10;
+.hero-lower-bar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 1rem 1.45rem;
-  padding: 0.85rem clamp(1.25rem, 2.4vw, 2rem) 1.15rem;
+  gap: 1rem 1.6rem;
 }
 
-.plaque-lockup {
+.hero-lockup {
   display: flex;
   align-items: center;
-  gap: 0.7rem;
+  gap: 0.72rem;
   flex: none;
 }
 
-.plaque-am-mark {
-  width: 70px;
-  height: 70px;
+.hero-am-mark {
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
-  background: transparent;
-  padding: 0;
   object-fit: contain;
   filter: hue-rotate(36deg) saturate(0.75) brightness(0.64);
 }
 
-.plaque-wordmark {
+.hero-wordmark {
   display: flex;
   flex-direction: column;
 }
 
-.plaque-wordmark-main {
+.hero-wordmark-main {
   font-family: var(--font-body);
-  font-size: 1.62rem;
+  font-size: 1.65rem;
   font-weight: 800;
   line-height: 0.94;
   letter-spacing: -0.025em;
   color: var(--ink-primary);
 }
 
-.plaque-wordmark-loc {
+.hero-wordmark-loc {
   margin-top: 0.2rem;
   font-family: var(--font-body);
   font-size: 0.75rem;
@@ -460,16 +427,16 @@ a {
   color: var(--ink-primary);
 }
 
-.plaque-headline-group {
-  flex: 0 1 430px;
-  padding-left: 1.15rem;
+.hero-headline-group {
+  flex: 0 1 560px;
+  padding-left: 1.2rem;
   border-left: 2px solid var(--rule-ink);
 }
 
-.plaque-title {
+.hero-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.48rem, 2.1vw, 1.92rem);
+  font-size: clamp(1.48rem, 2.1vw, 1.95rem);
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: 0.03em;
@@ -477,12 +444,12 @@ a {
   color: var(--ink-primary);
 }
 
-.plaque-title-break {
+.hero-title-break {
   display: block;
   color: var(--lodge-spruce);
 }
 
-.plaque-cta-wrap {
+.hero-cta-wrap {
   flex: none;
 }
 
@@ -490,7 +457,7 @@ a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 0.8rem 1.55rem;
+  padding: 0.82rem 1.6rem;
   background: var(--lodge-rust);
   color: #ffffff;
   font-family: var(--font-display);
@@ -508,37 +475,6 @@ a {
 .btn-lodge-rust:hover {
   background: var(--lodge-rust-hover);
   transform: translateY(-2px);
-}
-
-/* Iconic Vertical Deep-Spruce WELCOME Rail */
-.welcome-rail {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: space-between;
-  padding: clamp(1.3rem, 2.5vw, 2.1rem) 0.5rem;
-  background-color: #273b30;
-  background-image:
-    repeating-linear-gradient(
-      0deg,
-      rgba(255, 255, 255, 0.02) 0px,
-      rgba(255, 255, 255, 0.02) 2px,
-      rgba(0, 0, 0, 0.08) 2px,
-      rgba(0, 0, 0, 0.08) 5px
-    ),
-    linear-gradient(180deg, #273b30 0%, #1d2d24 100%);
-  border-left: 2px solid var(--rule-ink);
-  color: var(--lodge-gold);
-  user-select: none;
-}
-
-.welcome-letter {
-  font-family: var(--font-welcome);
-  font-size: clamp(2.1rem, 3.2vw, 2.95rem);
-  font-weight: 700;
-  line-height: 1;
-  color: var(--lodge-gold);
-  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
 }
 
 /* ==========================================================================
@@ -633,41 +569,17 @@ a {
 }
 
 /* ==========================================================================
-   Section 01 — About You (Mockup B Vintage Editorial Trio + Dossier)
+   Section 01 — About Me (Clean 2-Column Editorial Spread + Dossier)
    ========================================================================== */
-/* Compact Section 01 directly below the Wood Plaque Frame (matching Mockup B) */
-#about-you.app-section {
-  padding-top: clamp(1.75rem, 3vw, 2.4rem);
+#about-me.app-section {
+  padding-top: clamp(2.4rem, 4vw, 3.2rem);
 }
 
-#about-you .section-header {
-  margin-bottom: 1.4rem;
-  padding-bottom: 0;
-  border-bottom: none;
-}
-
-#about-you .section-title {
-  font-size: clamp(1.65rem, 2.5vw, 2.05rem);
-}
-
-#about-you .section-subtitle {
-  display: none;
-}
-
-.about-editorial-trio {
+.about-editorial-pair {
   display: grid;
-  grid-template-columns: minmax(210px, 250px) minmax(0, 1.65fr) minmax(220px, 265px);
-  gap: clamp(1.4rem, 2.6vw, 2.2rem);
+  grid-template-columns: minmax(230px, 280px) minmax(0, 1fr);
+  gap: clamp(1.8rem, 3.6vw, 3rem);
   align-items: start;
-}
-
-.about-columns {
-  column-count: 2;
-  column-gap: 1.85rem;
-}
-
-.about-columns p {
-  break-inside: avoid;
 }
 
 .vintage-photo-mat {
@@ -680,7 +592,7 @@ a {
 
 .vintage-photo-mat img {
   width: 100%;
-  aspect-ratio: 4 / 3.8;
+  aspect-ratio: 4 / 3.9;
   object-fit: cover;
   object-position: center 22%;
   border: 1px solid var(--rule-parchment);
@@ -711,7 +623,11 @@ a {
 
 .about-columns {
   column-count: 2;
-  column-gap: 1.85rem;
+  column-gap: 2.1rem;
+}
+
+.about-columns p {
+  break-inside: avoid;
 }
 
 .intro-plain-note {
@@ -720,56 +636,6 @@ a {
   border-top: 1px solid var(--rule-parchment);
   font-style: italic;
   color: var(--ink-primary);
-}
-
-.map-inset-card {
-  display: flex;
-  flex-direction: column;
-  text-decoration: none;
-  background: var(--lodge-paper-card);
-  padding: 10px 10px 14px;
-  border: 2px solid var(--rule-ink);
-  box-shadow: var(--shadow-mat);
-  transition: transform 0.22s var(--ease-out);
-}
-
-.map-inset-card:hover {
-  transform: translateY(-2px);
-}
-
-.map-inset-frame {
-  overflow: hidden;
-  border: 1px solid var(--rule-parchment);
-  aspect-ratio: 16 / 10;
-}
-
-.map-inset-frame img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: sepia(0.18) contrast(1.02);
-  transition: transform 0.4s var(--ease-out);
-}
-
-.map-inset-card:hover .map-inset-frame img {
-  transform: scale(1.04);
-}
-
-.map-inset-caption {
-  margin-top: 0.75rem;
-  font-family: var(--font-display);
-  font-size: 1.22rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--lodge-spruce);
-}
-
-.map-inset-sub {
-  margin-top: 0.15rem;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--ink-secondary);
 }
 
 .dossier-band {
@@ -840,7 +706,7 @@ a {
 }
 
 /* ==========================================================================
-   Section 02 — Your Ski Life & Interactive Alpine Meadows Trail Map
+   Section 02 — My Ski Life & On-Mountain Stills
    ========================================================================== */
 .qa-grid {
   display: grid;
@@ -896,204 +762,6 @@ a {
   line-height: 1.72;
   color: var(--ink-secondary);
   max-width: 78ch;
-}
-
-/* Interactive Vintage Alpine Meadows Trail Map */
-.alpine-map-feature {
-  background: var(--lodge-paper-card);
-  border: 2px solid var(--rule-ink);
-  overflow: hidden;
-  box-shadow: var(--shadow-mat);
-  margin-bottom: 2.8rem;
-  scroll-margin-top: 84px;
-}
-
-.map-feature-head {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1.25rem;
-  padding: 1.45rem 1.75rem 1.2rem;
-  border-bottom: 1px solid var(--rule-parchment);
-  background: var(--lodge-parchment);
-}
-
-.map-title {
-  margin: 0;
-  font-family: var(--font-display);
-  font-size: 1.78rem;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: var(--ink-primary);
-}
-
-.map-subtitle {
-  margin: 0.3rem 0 0;
-  font-size: 0.94rem;
-  color: var(--ink-secondary);
-}
-
-.map-datum {
-  flex: none;
-  font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--lodge-spruce);
-  background: var(--lodge-paper-card);
-  border: 1px solid var(--lodge-spruce);
-  padding: 0.42rem 0.75rem;
-  font-variant-numeric: tabular-nums;
-}
-
-.map-stage {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 16 / 9;
-  background: #2f5c78;
-  overflow: hidden;
-}
-
-.map-artwork {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  filter: sepia(0.14) saturate(0.95);
-}
-
-.map-pins {
-  position: absolute;
-  inset: 0;
-}
-
-.map-pin {
-  position: absolute;
-  transform: translate(-50%, -50%);
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.36rem 0.74rem;
-  background: rgba(27, 42, 34, 0.92);
-  color: var(--lodge-gold-bright);
-  border: 2px solid var(--lodge-parchment);
-  border-radius: 999px;
-  font-family: var(--font-display);
-  font-size: 0.92rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  cursor: pointer;
-  box-shadow: var(--shadow-pin);
-  transition: transform 0.2s var(--ease-out), background-color 0.2s ease;
-}
-
-.map-pin-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background: var(--lodge-gold);
-  flex: none;
-}
-
-.map-pin-num {
-  display: none;
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  font-weight: 700;
-  line-height: 1;
-}
-
-.map-pin:hover {
-  transform: translate(-50%, -56%) scale(1.04);
-  background: var(--lodge-spruce);
-}
-
-.map-pin[aria-selected="true"] {
-  background: var(--lodge-rust);
-  color: #ffffff;
-  border-color: #ffffff;
-  transform: translate(-50%, -56%) scale(1.06);
-  z-index: 5;
-}
-
-.map-pin[aria-selected="true"] .map-pin-dot {
-  background: #ffffff;
-}
-
-.map-mobile-tabs {
-  display: none;
-  flex-wrap: wrap;
-  gap: 0.45rem;
-  padding: 0.9rem 1rem;
-  background: var(--lodge-parchment);
-  border-top: 1px solid var(--rule-parchment);
-}
-
-.map-mobile-tab {
-  padding: 0.4rem 0.72rem;
-  background: var(--lodge-paper-card);
-  color: var(--ink-primary);
-  border: 1px solid var(--rule-parchment);
-  border-radius: var(--radius-sm);
-  font-family: var(--font-display);
-  font-size: 0.92rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  cursor: pointer;
-}
-
-.map-mobile-tab[aria-selected="true"] {
-  background: var(--lodge-rust);
-  color: #ffffff;
-  border-color: var(--lodge-rust);
-}
-
-.map-note-panel {
-  padding: 1.5rem 1.8rem 1.75rem;
-  background: var(--lodge-spruce-deep);
-  color: var(--ink-on-dark);
-}
-
-.map-note-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.55rem 1.15rem;
-  margin-bottom: 0.65rem;
-}
-
-.map-note-meta strong {
-  font-family: var(--font-display);
-  font-size: 1.55rem;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-  color: var(--lodge-gold-bright);
-  font-variant-numeric: tabular-nums;
-}
-
-.map-note-meta span {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  color: var(--ink-on-dark-muted);
-}
-
-.map-zone-terrain {
-  padding: 0.18rem 0.55rem;
-  border: 1px solid rgba(231, 196, 130, 0.35);
-}
-
-.map-note-body {
-  margin: 0;
-  font-size: 1rem;
-  line-height: 1.65;
-  color: var(--ink-on-dark);
-  max-width: 74ch;
 }
 
 /* On-Mountain Stills Gallery */
@@ -1192,7 +860,7 @@ a {
 }
 
 /* ==========================================================================
-   Section 03 — Your Creative Side
+   Section 03 — My Creative Side
    ========================================================================== */
 .creative-layout {
   display: grid;
@@ -1283,7 +951,7 @@ a {
 }
 
 /* ==========================================================================
-   Section 04 — Show Us What You've Got! (Embedded Video Screening Bay)
+   Section 04 — My Off-Piste & Intro Videos
    ========================================================================== */
 .reel-showcase {
   margin-bottom: 2.8rem;
@@ -1512,7 +1180,7 @@ a {
 }
 
 /* ==========================================================================
-   Section 05 — The Final Question & The A·M·O Cryptogram
+   Section 05 — Why Pick Me & The A·M·O Cryptogram
    ========================================================================== */
 .final-grid {
   display: grid;
@@ -1773,13 +1441,8 @@ a {
    Responsive Breakpoints (Tablet 1080px & Mobile 780px / 390px)
    ========================================================================== */
 @media (max-width: 1080px) {
-  .about-editorial-trio {
-    grid-template-columns: minmax(220px, 280px) minmax(0, 1fr);
-  }
-
-  .map-inset-card {
-    grid-column: 1 / -1;
-    max-width: 420px;
+  .about-columns {
+    column-count: 1;
   }
 
   .dossier-grid {
@@ -1819,41 +1482,15 @@ a {
     display: inline-flex;
   }
 
-  .plaque-hero-band {
-    padding: 0.65rem 0.65rem 1.15rem;
+  .hero-stage {
+    min-height: 490px;
   }
 
-  .plaque-wood-frame {
-    padding: 8px;
+  .hero-scene-img {
+    object-position: 66% 36%;
   }
 
-  .plaque-canvas {
-    grid-template-columns: 1fr;
-  }
-
-  /* On narrow phones, WELCOME rail becomes a horizontal vintage lodge cap */
-  .welcome-rail {
-    order: -1;
-    flex-direction: row;
-    justify-content: space-evenly;
-    padding: 0.55rem 0.75rem;
-    border-left: none;
-    border-bottom: 2px solid var(--rule-ink);
-  }
-
-  .welcome-letter {
-    font-size: 1.25rem;
-  }
-
-  .plaque-scene {
-    min-height: 440px;
-  }
-
-  .plaque-scene-img {
-    object-position: 64% 38%;
-  }
-
-  .plaque-vignette {
+  .hero-vignette {
     background:
       linear-gradient(
         to bottom,
@@ -1864,29 +1501,32 @@ a {
       );
   }
 
-  .plaque-motto {
-    text-align: center;
-    padding: 0.9rem 0.85rem 0;
-    font-size: 1.45rem;
+  .hero-inner {
+    width: calc(100% - 2rem);
+    padding: 1.1rem 0 1.25rem;
   }
 
-  .plaque-lower-bar {
+  .hero-motto {
+    text-align: center;
+    font-size: 1.55rem;
+  }
+
+  .hero-lower-bar {
     flex-direction: column;
     align-items: flex-start;
     gap: 0.85rem;
-    padding: 1rem 1rem 1.15rem;
   }
 
-  .plaque-am-mark {
+  .hero-am-mark {
     width: 54px;
     height: 54px;
   }
 
-  .plaque-wordmark-main {
-    font-size: 1.32rem;
+  .hero-wordmark-main {
+    font-size: 1.35rem;
   }
 
-  .plaque-headline-group {
+  .hero-headline-group {
     flex: none;
     width: 100%;
     padding-left: 0;
@@ -1895,49 +1535,20 @@ a {
     border-top: 1px solid var(--rule-ink);
   }
 
-  .plaque-cta-wrap,
+  .hero-cta-wrap,
   .btn-lodge-rust {
     width: 100%;
   }
 
-  .about-editorial-trio,
+  .about-editorial-pair,
   .dossier-grid {
     grid-template-columns: 1fr;
   }
 
-  .about-columns {
-    column-count: 1;
-  }
-
-  .map-feature-head,
   .reel-header-row,
   .gallery-head {
     flex-direction: column;
     align-items: flex-start;
-  }
-
-  .map-stage {
-    aspect-ratio: 4 / 3;
-  }
-
-  .map-pin {
-    width: 30px;
-    height: 30px;
-    padding: 0;
-    justify-content: center;
-  }
-
-  .map-pin-dot,
-  .map-pin-text {
-    display: none;
-  }
-
-  .map-pin-num {
-    display: inline;
-  }
-
-  .map-mobile-tabs {
-    display: flex;
   }
 
   .video-poster-frame {
@@ -1964,7 +1575,7 @@ a {
   html {
     scroll-behavior: auto;
   }
-  .plaque-motto {
+  .hero-motto {
     animation: none;
   }
   *,

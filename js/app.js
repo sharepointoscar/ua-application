@@ -44,7 +44,7 @@
   function renderHeroAndIntro() {
     if ($("heroMotto")) $("heroMotto").textContent = DATA.hero.motto;
     if ($("heroLocation")) $("heroLocation").textContent = DATA.hero.locationLine;
-    $("hero-title").innerHTML = `${escapeHtml(DATA.hero.titlePrimary)} <span class="plaque-title-break">${escapeHtml(DATA.hero.titleSecondary)}</span>`;
+    $("hero-title").innerHTML = `${escapeHtml(DATA.hero.titlePrimary)} <span class="hero-title-break">${escapeHtml(DATA.hero.titleSecondary)}</span>`;
     $("heroPrimaryCta").textContent = DATA.hero.ctaLabel;
     $("heroPrimaryCta").setAttribute("href", DATA.hero.ctaHref);
     $("heroBackdropImg").src = DATA.hero.backdropImage;
@@ -53,14 +53,14 @@
   }
 
   function renderAboutSection() {
-    const a = DATA.aboutYou;
+    const a = DATA.aboutMe;
     $("aboutSubtitle").textContent = a.sectionSubtitle;
     $("aboutPortrait").src = a.portrait;
     $("aboutPortrait").alt = a.portraitAlt;
     $("aboutHandles").textContent = a.handles;
     $("aboutBioLead").textContent = a.bioLead;
     $("aboutBioBody").textContent = a.bioBody;
-    $("aboutNameField").textContent = `${a.name} — “${a.skiName}”`;
+    $("aboutNameField").textContent = `${a.name} — ${a.monikers}`;
     $("aboutHandlesField").textContent = a.handles;
     $("aboutHomeBase").textContent = a.homeBase;
     $("aboutSchool").textContent = a.schoolCollege;
@@ -97,84 +97,6 @@
 
     $("loveMostPrompt").textContent = s.loveMostPrompt;
     $("loveMostAnswer").textContent = s.loveMost;
-
-    // Interactive Alpine Meadows Trail Map
-    const map = s.trailMap;
-    $("trailMapTitle").textContent = map.title;
-    $("trailMapSubtitle").textContent = map.subtitle;
-    $("trailMapImg").src = map.image;
-    $("trailMapImg").alt = map.alt;
-
-    const pinsContainer = $("trailMapPins");
-    const mobileTabsContainer = $("trailMapMobileTabs");
-    let activeZoneId = map.zones[0].id;
-
-    function selectZone(zoneId) {
-      const zone = map.zones.find((z) => z.id === zoneId) || map.zones[0];
-      activeZoneId = zone.id;
-
-      pinsContainer.querySelectorAll(".map-pin").forEach((btn) => {
-        btn.setAttribute("aria-selected", btn.dataset.zoneId === activeZoneId ? "true" : "false");
-      });
-
-      if (mobileTabsContainer) {
-        mobileTabsContainer.querySelectorAll(".map-mobile-tab").forEach((btn) => {
-          btn.setAttribute("aria-selected", btn.dataset.zoneId === activeZoneId ? "true" : "false");
-        });
-      }
-
-      $("mapZoneLabel").textContent = zone.label;
-      $("mapZoneLift").textContent = zone.lift;
-      $("mapZoneTerrain").textContent = zone.terrain;
-      $("mapZoneNote").textContent = zone.note;
-    }
-
-    pinsContainer.innerHTML = map.zones
-      .map(
-        (zone, idx) => `
-          <button
-            type="button"
-            class="map-pin"
-            role="tab"
-            data-zone-id="${escapeHtml(zone.id)}"
-            aria-label="${escapeHtml(zone.label)}"
-            aria-selected="${idx === 0 ? "true" : "false"}"
-            style="left: ${zone.x}%; top: ${zone.y}%;"
-          >
-            <span class="map-pin-dot" aria-hidden="true"></span>
-            <span class="map-pin-num" aria-hidden="true">${idx + 1}</span>
-            <span class="map-pin-text">${escapeHtml(zone.label.split("·")[0].trim())}</span>
-          </button>
-        `
-      )
-      .join("");
-
-    if (mobileTabsContainer) {
-      mobileTabsContainer.innerHTML = map.zones
-        .map(
-          (zone, idx) => `
-            <button
-              type="button"
-              class="map-mobile-tab"
-              data-zone-id="${escapeHtml(zone.id)}"
-              aria-selected="${idx === 0 ? "true" : "false"}"
-            >${idx + 1}. ${escapeHtml(zone.label.split("·")[0].trim())}</button>
-          `
-        )
-        .join("");
-
-      mobileTabsContainer.addEventListener("click", (event) => {
-        const btn = event.target.closest(".map-mobile-tab");
-        if (btn) selectZone(btn.dataset.zoneId);
-      });
-    }
-
-    pinsContainer.addEventListener("click", (event) => {
-      const btn = event.target.closest(".map-pin");
-      if (btn) selectZone(btn.dataset.zoneId);
-    });
-
-    selectZone(activeZoneId);
 
     // On-Mountain Stills Gallery
     $("skiGalleryGrid").innerHTML = s.gallery
@@ -350,7 +272,7 @@
     $("introVideoTitle").textContent = intro.title;
     $("introVideoPrompt").textContent = intro.prompt;
     $("introVideoStatus").textContent = intro.videoUrl
-      ? "Embedded intro video loaded directly inside this application."
+      ? "My embedded intro video is loaded directly inside this page."
       : intro.standbyNote;
 
     renderVideoStage($("introVideoStage"), {
@@ -359,7 +281,7 @@
       posterImage: intro.posterImage,
       videoUrl: intro.videoUrl,
       statusLabel: intro.videoUrl ? "Ready to Play" : "1–3 Min Intro Slot",
-      metaLeft: "Unofficial Alpine Intro · Ski Bear",
+      metaLeft: "My Unofficial Alpine Intro",
       metaRight: "1:00 – 3:00"
     });
   }
@@ -444,7 +366,6 @@
       }
     });
 
-    // Active section highlight in top bar
     const navLinks = Array.from(document.querySelectorAll(".main-nav .nav-link"));
     const sections = navLinks
       .map((link) => document.querySelector(link.getAttribute("href")))
