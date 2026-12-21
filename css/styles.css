@@ -401,7 +401,6 @@ a {
   height: 72px;
   border-radius: 50%;
   object-fit: contain;
-  filter: hue-rotate(36deg) saturate(0.75) brightness(0.64);
 }
 
 .hero-wordmark {
