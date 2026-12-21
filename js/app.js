@@ -68,7 +68,6 @@
     $("aboutHandlesField").textContent = a.handles;
     $("aboutHomeBase").textContent = a.homeBase;
     $("aboutSchool").textContent = a.schoolCollege;
-    $("aboutBackground").textContent = a.background;
 
     $("aboutLinks").innerHTML = a.links
       .map(

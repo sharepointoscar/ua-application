@@ -42,7 +42,6 @@ window.UA_APPLICATION_DATA = {
     handles: "@DevOpsOscar",
     homeBase: "Lake Tahoe & California",
     schoolCollege: "Academy of Art University, San Francisco (Digital Arts & Visual Foundation)",
-    background: "Alumnus · Visual Storytelling, Photography, Published Author & Hands-On Principal Architect (34+ yrs)",
     bioLead:
       "Around Alpine Meadows, folks know me as Ski Bear — and a few regulars also call me the Weasel Warrior. I got my start studying digital arts in San Francisco, spent the last thirty-plus years building software systems and writing four books, and spend every winter hour I can chasing Sierra storms up Highway 89.",
     portrait: "assets/images/oscar-portrait.jpg",
