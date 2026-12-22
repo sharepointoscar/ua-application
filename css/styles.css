@@ -468,6 +468,7 @@ a {
   border: 1px solid #752915;
   border-radius: var(--radius-sm);
   box-shadow: 0 6px 16px rgba(36, 20, 12, 0.25);
+  cursor: pointer;
   transition: background-color 0.2s ease, transform 0.2s var(--ease-out);
 }
 
@@ -1165,6 +1166,27 @@ a {
   object-fit: cover;
   object-position: center 28%;
   filter: brightness(0.76);
+}
+
+.video-placeholder-play {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(24, 38, 30, 0.84);
+  border: 2px solid var(--lodge-gold-bright);
+  color: var(--lodge-gold-bright);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  z-index: 2;
+}
+
+.lightbox-frame--video {
+  width: min(920px, 100%);
 }
 
 .video-poster-overlay {

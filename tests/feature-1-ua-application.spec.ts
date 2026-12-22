@@ -31,8 +31,8 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await page.keyboard.press("Escape");
     await expect(page.locator("#ski-life")).not.toContainText("UnPossible");
 
-    // Zero trail map section anywhere
-    await expect(page.locator("#alpine-map, .alpine-map-feature, .map-inset-card")).toHaveCount(0);
+    // Zero trail map or standalone Section 04 video section
+    await expect(page.locator("#alpine-map, .alpine-map-feature, .map-inset-card, #show-us")).toHaveCount(0);
 
     // Zero email/submit buttons or form inputs
     await expect(page.locator('a[href^="mailto:"]')).toHaveCount(0);
@@ -53,11 +53,11 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     expect(bodyText).not.toMatch(/palisades\s*tahoe/i);
     await expect(page.locator('a[href*="github"], a[href*="sharepointoscar"]')).toHaveCount(0);
 
-    // First-person section headings
+    // First-person section headings (01–04)
     await expect(page.locator("#about-me h2")).toContainText("About Me");
     await expect(page.locator("#ski-life h2")).toContainText("My Ski Life");
     await expect(page.locator("#creative-side h2")).toContainText("My Creative Side");
-    await expect(page.locator("#show-us h2")).toContainText("My Off-Piste & Intro Videos");
+    await expect(page.locator("#final-question h2")).toContainText("04");
     await expect(page.locator("#final-question h2")).toContainText("Why Pick Me");
 
     // Section 03 My Creative Side: focused 4 areas, photo/video focus, no "4 Published Books" card
@@ -101,22 +101,19 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(lightbox).toBeHidden();
   });
 
-  test("Section 4 embedded off-piste reel switches clips cleanly and displays 1–3 minute intro video slot", async ({ page }) => {
+  test("Hero Watch Off-Piste Reel button opens popup video player modal and closes cleanly on Escape", async ({ page }) => {
     await page.goto("/");
 
-    await expect(page.locator("#offPisteStage")).toContainText("Steep Chutes & Alpine Terrain");
+    const reelModal = page.locator("#reelModal");
+    await expect(reelModal).toBeHidden();
 
-    const clip2 = page.locator('[data-clip-id="offpiste-2"]');
-    await clip2.click();
-    await expect(clip2).toHaveAttribute("aria-selected", "true");
-    await expect(page.locator("#offPisteStage")).toContainText("Storm Cycle & Trees");
+    await page.locator("#heroPrimaryCta").click();
+    await expect(reelModal).toBeVisible();
+    await expect(page.locator("#reelModalStage")).toContainText("Off-Piste Skiing Reel — Alpine Meadows");
+    await expect(page.locator("#reelModalStage")).toContainText("Video Player Ready");
 
-    const clip3 = page.locator('[data-clip-id="offpiste-3"]');
-    await clip3.click();
-    await expect(clip3).toHaveAttribute("aria-selected", "true");
-    await expect(page.locator("#offPisteStage")).toContainText("Spring Corn & Ridgeline Traverse");
-
-    await expect(page.locator("#introVideoStage")).toContainText("My 1–3 Minute Intro Video");
+    await page.keyboard.press("Escape");
+    await expect(reelModal).toBeHidden();
   });
 
   test("Section 1 About Me highlights the A·M·O family cryptogram (Adriana, Marisa, Oscar)", async ({ page }) => {
@@ -146,7 +143,7 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(toggle).toBeVisible();
     await toggle.click();
     await expect(page.locator("#mobileNavDrawer")).toBeVisible();
-    await page.locator('#mobileNavDrawer a[href="#show-us"]').click();
+    await page.locator('#mobileNavDrawer a[href="#final-question"]').click();
     await expect(page.locator("#mobileNavDrawer")).toBeHidden();
   });
 });

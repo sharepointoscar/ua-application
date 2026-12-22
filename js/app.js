@@ -46,7 +46,6 @@
     if ($("heroLocation")) $("heroLocation").textContent = DATA.hero.locationLine;
     $("hero-title").innerHTML = `${escapeHtml(DATA.hero.titlePrimary)} <span class="hero-title-break">${escapeHtml(DATA.hero.titleSecondary)}</span>`;
     $("heroPrimaryCta").textContent = DATA.hero.ctaLabel;
-    $("heroPrimaryCta").setAttribute("href", DATA.hero.ctaHref);
     $("heroBackdropImg").src = DATA.hero.backdropImage;
     $("heroBackdropImg").alt = DATA.hero.backdropAlt;
 
@@ -170,7 +169,7 @@
     if (parsed && parsed.type === "video") {
       container.innerHTML = `
         <div class="video-embed-wrap">
-          <video controls playsinline preload="metadata" poster="${escapeHtml(opts.posterImage)}">
+          <video controls autoplay playsinline preload="metadata" poster="${escapeHtml(opts.posterImage)}">
             <source src="${escapeHtml(parsed.src)}">
           </video>
         </div>
@@ -203,6 +202,11 @@
     container.innerHTML = `
       <div class="video-poster-frame">
         <img src="${escapeHtml(opts.posterImage)}" alt="${escapeHtml(opts.title)}" loading="lazy">
+        <div class="video-placeholder-play" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+            <polygon points="7,4 20,12 7,20"/>
+          </svg>
+        </div>
         <div class="video-poster-overlay">
           <span class="video-status-pill">
             <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" aria-hidden="true">
@@ -210,7 +214,7 @@
             </svg>
             ${escapeHtml(opts.statusLabel)}
           </span>
-          <h4 class="video-poster-title">${escapeHtml(opts.title)}</h4>
+          <h4 class="video-poster-title" id="reelModalTitle">${escapeHtml(opts.title)}</h4>
           <p class="video-poster-desc">${escapeHtml(opts.description)}</p>
         </div>
       </div>
@@ -221,77 +225,41 @@
     `;
   }
 
-  function renderShowUsSection() {
-    const v = DATA.showUs;
-    $("showUsSubtitle").textContent = v.sectionSubtitle;
-    $("showUsRequirementNote").textContent = v.requirementNote;
+  function initReelModal() {
+    const trigger = $("heroPrimaryCta");
+    const modal = $("reelModal");
+    const stage = $("reelModalStage");
+    const closeBtn = $("reelModalClose");
+    const reel = DATA.hero && DATA.hero.reelVideo;
+    if (!trigger || !modal || !stage || !closeBtn || !reel) return;
 
-    const clipListEl = $("offPisteClipList");
-    const stageEl = $("offPisteStage");
-    let activeClipId = v.offPisteClips[0].id;
-
-    function selectClip(clipId) {
-      const clip = v.offPisteClips.find((c) => c.id === clipId) || v.offPisteClips[0];
-      activeClipId = clip.id;
-
-      clipListEl.querySelectorAll(".clip-btn").forEach((btn) => {
-        btn.setAttribute("aria-selected", btn.dataset.clipId === activeClipId ? "true" : "false");
+    function openReelModal() {
+      renderVideoStage(stage, {
+        title: reel.title,
+        description: reel.description,
+        posterImage: reel.posterImage,
+        videoUrl: reel.videoUrl,
+        statusLabel: reel.videoUrl ? "Now Playing" : reel.statusLabel,
+        metaLeft: reel.metaLeft,
+        metaRight: reel.videoUrl ? "Alpine Meadows" : reel.metaRight
       });
-
-      renderVideoStage(stageEl, {
-        title: clip.title,
-        description: clip.description,
-        posterImage: clip.posterImage,
-        videoUrl: clip.videoUrl,
-        statusLabel: clip.videoUrl ? "Ready to Play" : "Embedded Reel Slot · Ready for Clip",
-        metaLeft: clip.terrain,
-        metaRight: `Duration ${clip.duration}`
-      });
+      modal.hidden = false;
+      closeBtn.focus();
     }
 
-    clipListEl.innerHTML = v.offPisteClips
-      .map(
-        (clip, idx) => `
-          <button
-            type="button"
-            class="clip-btn"
-            role="tab"
-            data-clip-id="${escapeHtml(clip.id)}"
-            aria-selected="${idx === 0 ? "true" : "false"}"
-          >
-            <span class="clip-btn-head">
-              <span class="clip-btn-title">${escapeHtml(clip.title)}</span>
-              <span class="clip-btn-duration">${escapeHtml(clip.duration)}</span>
-            </span>
-            <span class="clip-btn-terrain">${escapeHtml(clip.terrain)}</span>
-          </button>
-        `
-      )
-      .join("");
+    function closeReelModal() {
+      modal.hidden = true;
+      stage.innerHTML = "";
+      trigger.focus();
+    }
 
-    clipListEl.addEventListener("click", (event) => {
-      const btn = event.target.closest(".clip-btn");
-      if (btn) selectClip(btn.dataset.clipId);
+    trigger.addEventListener("click", openReelModal);
+    closeBtn.addEventListener("click", closeReelModal);
+    modal.addEventListener("click", (event) => {
+      if (event.target.hasAttribute("data-close-reel")) closeReelModal();
     });
-
-    selectClip(activeClipId);
-
-    // 1-3 Minute Intro Video
-    const intro = v.introVideo;
-    $("introVideoTitle").textContent = intro.title;
-    $("introVideoPrompt").textContent = intro.prompt;
-    $("introVideoStatus").textContent = intro.videoUrl
-      ? "My embedded intro video is loaded directly inside this page."
-      : intro.standbyNote;
-
-    renderVideoStage($("introVideoStage"), {
-      title: intro.title,
-      description: intro.prompt,
-      posterImage: intro.posterImage,
-      videoUrl: intro.videoUrl,
-      statusLabel: intro.videoUrl ? "Ready to Play" : "1–3 Min Intro Slot",
-      metaLeft: "My Unofficial Alpine Intro",
-      metaRight: "1:00 – 3:00"
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !modal.hidden) closeReelModal();
     });
   }
 
@@ -408,9 +376,9 @@
   renderAboutSection();
   renderSkiLifeSection();
   renderCreativeSection();
-  renderShowUsSection();
   renderFinalSection();
   initHeroCredit();
+  initReelModal();
   initLightbox();
   initNavigation();
 })();

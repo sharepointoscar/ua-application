@@ -31,9 +31,7 @@
         <span class="nav-sep" aria-hidden="true"></span>
         <a href="#creative-side" class="nav-link"><span class="nav-num">03</span> My Creative Side</a>
         <span class="nav-sep" aria-hidden="true"></span>
-        <a href="#show-us" class="nav-link"><span class="nav-num">04</span> Video Reel</a>
-        <span class="nav-sep" aria-hidden="true"></span>
-        <a href="#final-question" class="nav-link"><span class="nav-num">05</span> Why Pick Me</a>
+        <a href="#final-question" class="nav-link"><span class="nav-num">04</span> Why Pick Me</a>
       </nav>
 
       <button
@@ -57,8 +55,7 @@
       <a href="#about-me" class="mobile-nav-link">01 · About Me</a>
       <a href="#ski-life" class="mobile-nav-link">02 · My Ski Life</a>
       <a href="#creative-side" class="mobile-nav-link">03 · My Creative Side</a>
-      <a href="#show-us" class="mobile-nav-link">04 · Off-Piste &amp; Intro Video</a>
-      <a href="#final-question" class="mobile-nav-link">05 · Why Pick Me</a>
+      <a href="#final-question" class="mobile-nav-link">04 · Why Pick Me</a>
     </div>
   </header>
 
@@ -120,7 +117,13 @@
           </div>
 
           <div class="hero-cta-wrap">
-            <a href="#show-us" id="heroPrimaryCta" class="btn-lodge-rust">Watch Off-Piste Reel</a>
+            <button
+              type="button"
+              id="heroPrimaryCta"
+              class="btn-lodge-rust"
+              aria-haspopup="dialog"
+              aria-controls="reelModal"
+            >Watch Off-Piste Reel</button>
           </div>
         </div>
       </div>
@@ -241,47 +244,11 @@
       </div>
     </section>
 
-    <!-- SECTION 04: OFF-PISTE & INTRO VIDEO (EMBEDDED VIDEOS) -->
-    <section class="app-section section-lodge-cinema" id="show-us" aria-labelledby="heading-show-us">
-      <div class="container">
-        <header class="section-header section-header--dark">
-          <h2 id="heading-show-us" class="section-title"><span class="section-index">04</span> My Off-Piste &amp; Intro Videos</h2>
-          <p class="section-subtitle" id="showUsSubtitle">My off-piste skiing video reel and 1–3 minute Unofficial Alpine intro, embedded right here on this page.</p>
-        </header>
-
-        <!-- Primary Off-Piste Skiing Video Reel -->
-        <div class="reel-showcase">
-          <div class="reel-header-row">
-            <div>
-              <h3 class="reel-title">My Off-Piste Skiing Video Reel</h3>
-              <p class="reel-note" id="showUsRequirementNote"></p>
-            </div>
-            <span class="reel-badge">Required by Mark · Off-Piste Footage</span>
-          </div>
-
-          <div class="reel-grid">
-            <div class="video-stage" id="offPisteStage" aria-live="polite"></div>
-            <div class="clip-selector" id="offPisteClipList" role="tablist" aria-label="My off-piste skiing clips"></div>
-          </div>
-        </div>
-
-        <!-- 1-3 Minute Intro Video -->
-        <div class="intro-video-showcase">
-          <div class="intro-video-copy">
-            <h3 class="reel-title" id="introVideoTitle">My 1–3 Minute Intro Video</h3>
-            <p class="intro-video-prompt" id="introVideoPrompt"></p>
-            <p class="intro-video-status" id="introVideoStatus"></p>
-          </div>
-          <div class="video-stage video-stage--intro" id="introVideoStage"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SECTION 05: WHY PICK ME -->
+    <!-- SECTION 04: WHY PICK ME -->
     <section class="app-section section-spruce-finale" id="final-question" aria-labelledby="heading-final">
       <div class="container">
         <header class="section-header section-header--dark">
-          <h2 id="heading-final" class="section-title"><span class="section-index">05</span> Why Pick Me</h2>
+          <h2 id="heading-final" class="section-title"><span class="section-index">04</span> Why Pick Me</h2>
           <p class="section-subtitle" id="finalQuestionPrompt">Why I want to contribute to Unofficial Alpine as an intern.</p>
         </header>
 
@@ -313,6 +280,19 @@
       </div>
     </div>
   </footer>
+
+  <!-- Off-Piste Reel Popup Video Player -->
+  <div class="lightbox" id="reelModal" hidden role="dialog" aria-modal="true" aria-labelledby="reelModalTitle">
+    <div class="lightbox-backdrop" data-close-reel></div>
+    <div class="lightbox-frame lightbox-frame--video">
+      <button type="button" class="lightbox-close" id="reelModalClose" aria-label="Close off-piste video player">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M4 4L16 16M16 4L4 16" stroke="currentColor" stroke-width="2" stroke-linecap="square"/>
+        </svg>
+      </button>
+      <div class="reel-modal-stage" id="reelModalStage"></div>
+    </div>
+  </div>
 
   <!-- Full-Size Photo Lightbox -->
   <div class="lightbox" id="photoLightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">

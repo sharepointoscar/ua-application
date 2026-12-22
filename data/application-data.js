@@ -24,13 +24,23 @@ window.UA_APPLICATION_DATA = {
     titlePrimary: "Oscar Medina (“Ski Bear”)",
     titleSecondary: "Unofficial Alpine Internship Application",
     ctaLabel: "Watch Off-Piste Reel",
-    ctaHref: "#show-us",
     backdropImage: "assets/images/alpine-hero-plate.jpg",
     backdropAlt: "Me skiing a sunlit Alpine Meadows slope in my white KASK visor helmet with the Alpine Meadows AM sticker, rust-orange jacket, plum-panel ski pants, and red-and-black skis beneath golden alpenglow over Ward Peak",
     photoCredit: {
       kicker: "Action Shot Credit",
       credit: "Photo by UnPossible",
       note: "Fellow mountain lens & current Unofficial Alpine intern."
+    },
+    reelVideo: {
+      title: "Off-Piste Skiing Reel — Alpine Meadows",
+      description:
+        "Steep Sierra snow, off-piste turns, and a look at how I film on the mountain. Ready to drop in the final cut — once linked in data/application-data.js, it plays right inside this player.",
+      statusLabel: "Video Player Ready · Reel Coming Soon",
+      metaLeft: "Alpine Meadows · Off-Piste Reel",
+      metaRight: "Placeholder · Drop MP4 or Video URL",
+      // Drop MP4/WebM in assets/videos/ (e.g. "assets/videos/offpiste-reel.mp4") or paste a YouTube/Vimeo/Drive URL
+      videoUrl: "",
+      posterImage: "assets/images/skiing-chute.jpg"
     }
   },
 
@@ -139,56 +149,6 @@ window.UA_APPLICATION_DATA = {
         detail: "I shoot real on-hill stills, POV and follow-cam off-piste ski clips, and quick Tahoe condition updates on X (@DevOpsOscar)."
       }
     ]
-  },
-
-  showUs: {
-    sectionTitle: "My Off-Piste & Intro Videos",
-    sectionSubtitle: "My off-piste skiing reel and 1–3 minute Unofficial Alpine intro, embedded right here so you don’t have to hunt for links.",
-    requirementNote:
-      "Mark asked UA interns for real off-piste skiing footage alongside a short intro video. Every clip plays right inside this page.",
-    offPisteClips: [
-      {
-        id: "offpiste-1",
-        title: "Off-Piste Edit 01 — Steep Chutes & Alpine Terrain",
-        terrain: "Alpine Meadows · Off-Piste / Steep Chutes",
-        duration: "0:45 – 1:15",
-        // Drop MP4/WebM in assets/videos/ (e.g. "assets/videos/offpiste-chutes.mp4") or set a YouTube/Vimeo URL
-        videoUrl: "",
-        posterImage: "assets/images/skiing-chute.jpg",
-        description:
-          "Steep pitch control, real Sierra snow, and clean fall-line turns from my Alpine Meadows footage."
-      },
-      {
-        id: "offpiste-2",
-        title: "Off-Piste Edit 02 — Storm Cycle & Trees",
-        terrain: "Alpine Meadows · Powder & Glades",
-        duration: "0:30 – 1:00",
-        videoUrl: "",
-        posterImage: "assets/images/skiing-steeze.jpg",
-        description:
-          "Storm-day laps, quiet tree pockets off Scott Chair, natural hits, and early-morning powder."
-      },
-      {
-        id: "offpiste-3",
-        title: "Off-Piste Edit 03 — Spring Corn & Ridgeline Traverse",
-        terrain: "Alpine Meadows · High Traverse & Sherwood",
-        duration: "0:30 – 1:00",
-        videoUrl: "",
-        posterImage: "assets/images/oscar-portrait.jpg",
-        description:
-          "High traverses, wide-open bowl turns, and velvet spring corn on the sunny side of Alpine."
-      }
-    ],
-    introVideo: {
-      title: "My 1–3 Minute Intro Video",
-      prompt:
-        "A quick 1–3 minute hello — who I am, why I love skiing, and what I’d love to bring to Unofficial Alpine.",
-      posterImage: "assets/images/oscar-portrait.jpg",
-      // Drop local MP4 in assets/videos/ua-intro.mp4 or paste YouTube/Vimeo embed link
-      videoUrl: "",
-      standbyNote:
-        "Wired and ready right inside this page — once I drop my final MP4 cut into assets/videos/ (or link it in data/application-data.js), it plays inline here."
-    }
   },
 
   finalQuestion: {
