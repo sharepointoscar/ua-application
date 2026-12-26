@@ -109,8 +109,16 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
 
     await page.locator("#heroPrimaryCta").click();
     await expect(reelModal).toBeVisible();
-    await expect(page.locator("#reelModalStage")).toContainText("Off-Piste Skiing Reel — Alpine Meadows");
-    await expect(page.locator("#reelModalStage")).toContainText("Video Player Ready");
+    await expect(page.locator("#reelModalTitle")).toContainText("Off-Piste Skiing Reel — Alpine Meadows");
+    const video = page.locator("#reelModalStage video");
+    await expect(video).toBeVisible();
+    await expect(page.locator("#reelModalStage video source")).toHaveAttribute(
+      "src",
+      "assets/videos/offpiste-reel.mp4"
+    );
+    await expect
+      .poll(async () => video.evaluate((el) => el.readyState))
+      .toBeGreaterThanOrEqual(1);
 
     await page.keyboard.press("Escape");
     await expect(reelModal).toBeHidden();

@@ -34,13 +34,13 @@ window.UA_APPLICATION_DATA = {
     reelVideo: {
       title: "Off-Piste Skiing Reel — Alpine Meadows",
       description:
-        "Steep Sierra snow, off-piste turns, and a look at how I film on the mountain. Ready to drop in the final cut — once linked in data/application-data.js, it plays right inside this player.",
-      statusLabel: "Video Player Ready · Reel Coming Soon",
-      metaLeft: "Alpine Meadows · Off-Piste Reel",
-      metaRight: "Placeholder · Drop MP4 or Video URL",
+        "Steep Sierra snow, off-piste turns, and a look at how I ski and film on the mountain at Alpine Meadows.",
+      statusLabel: "Now Playing",
+      metaLeft: "Off-Piste Skiing Reel — Alpine Meadows",
+      metaRight: "Alpine Meadows · 60fps",
       // Drop MP4/WebM in assets/videos/ (e.g. "assets/videos/offpiste-reel.mp4") or paste a YouTube/Vimeo/Drive URL
-      videoUrl: "",
-      posterImage: "assets/images/skiing-chute.jpg"
+      videoUrl: "assets/videos/offpiste-reel.mp4",
+      posterImage: "assets/images/offpiste-reel-poster.jpg"
     }
   },
 

@@ -167,17 +167,29 @@
   function renderVideoStage(container, opts) {
     const parsed = parseVideoEmbed(opts.videoUrl);
     if (parsed && parsed.type === "video") {
+      const typeAttr = /\.mp4(\?.*)?$/i.test(parsed.src)
+        ? ' type="video/mp4"'
+        : /\.webm(\?.*)?$/i.test(parsed.src)
+          ? ' type="video/webm"'
+          : "";
       container.innerHTML = `
-        <div class="video-embed-wrap">
-          <video controls autoplay playsinline preload="metadata" poster="${escapeHtml(opts.posterImage)}">
-            <source src="${escapeHtml(parsed.src)}">
+        <div class="video-embed-wrap video-embed-wrap--native">
+          <video controls autoplay muted playsinline preload="metadata" poster="${escapeHtml(opts.posterImage)}">
+            <source src="${escapeHtml(parsed.src)}"${typeAttr}>
           </video>
         </div>
         <div class="video-meta-bar">
-          <span>${escapeHtml(opts.metaLeft)}</span>
+          <span id="reelModalTitle">${escapeHtml(opts.title)}</span>
           <span>${escapeHtml(opts.metaRight)}</span>
         </div>
       `;
+      const videoEl = container.querySelector("video");
+      if (videoEl) {
+        const playPromise = videoEl.play();
+        if (playPromise && typeof playPromise.catch === "function") {
+          playPromise.catch(() => {});
+        }
+      }
       return;
     }
 
@@ -192,7 +204,7 @@
           ></iframe>
         </div>
         <div class="video-meta-bar">
-          <span>${escapeHtml(opts.metaLeft)}</span>
+          <span id="reelModalTitle">${escapeHtml(opts.title)}</span>
           <span>${escapeHtml(opts.metaRight)}</span>
         </div>
       `;
@@ -241,13 +253,19 @@
         videoUrl: reel.videoUrl,
         statusLabel: reel.videoUrl ? "Now Playing" : reel.statusLabel,
         metaLeft: reel.metaLeft,
-        metaRight: reel.videoUrl ? "Alpine Meadows" : reel.metaRight
+        metaRight: reel.metaRight
       });
       modal.hidden = false;
       closeBtn.focus();
     }
 
     function closeReelModal() {
+      const activeVideo = stage.querySelector("video");
+      if (activeVideo) {
+        activeVideo.pause();
+        activeVideo.removeAttribute("src");
+        activeVideo.load();
+      }
       modal.hidden = true;
       stage.innerHTML = "";
       trigger.focus();
