@@ -174,7 +174,7 @@
           : "";
       container.innerHTML = `
         <div class="video-embed-wrap video-embed-wrap--native">
-          <video controls autoplay playsinline preload="metadata" poster="${escapeHtml(opts.posterImage)}">
+          <video controls autoplay muted playsinline preload="metadata" poster="${escapeHtml(opts.posterImage)}">
             <source src="${escapeHtml(parsed.src)}"${typeAttr}>
           </video>
         </div>
@@ -187,10 +187,7 @@
       if (videoEl) {
         const playPromise = videoEl.play();
         if (playPromise && typeof playPromise.catch === "function") {
-          playPromise.catch(() => {
-            videoEl.muted = true;
-            videoEl.play().catch(() => {});
-          });
+          playPromise.catch(() => {});
         }
       }
       return;
