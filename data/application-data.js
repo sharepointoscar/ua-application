@@ -76,7 +76,7 @@ window.UA_APPLICATION_DATA = {
       {
         prompt: "How Long I’ve Been Skiing",
         answer:
-          "It’s hard to keep track, but we fell in love with Alpine Meadows back when my daughter was 6 or 7 in the Alpine Rangers. Watching her grow into a “pretty skier” has been amazing and something I’m deeply proud of (and yes, I don’t ski nearly as well :) ). Put a timeline on it and I’d say since 2012, so about 14 years?"
+          "It’s hard to keep track, but we fell in love with Alpine Meadows back when my daughter Adriana was 6 or 7 in the Alpine Rangers. From there she moved up to the race team, and one year she even coached. Folks on the mountain actually called her a “beautiful skier” while we were skiing Alta in Utah — her skills are unmistakable, the kind of skiing we all aim for, and watching her grow into that skier is something I’m deeply proud of (and yes, I don’t ski nearly as well :) ). Put a timeline on it and I’d say since 2012, so about 14 years?"
       },
       {
         prompt: "Where I Typically Ski",
