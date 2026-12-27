@@ -28,7 +28,7 @@ window.UA_APPLICATION_DATA = {
     backdropAlt: "Me skiing a sunlit Alpine Meadows slope in my white KASK visor helmet with the Alpine Meadows AM sticker, rust-orange jacket, plum-panel ski pants, and red-and-black skis beneath golden alpenglow over Ward Peak",
     photoCredit: {
       kicker: "Action Shot Credit",
-      credit: "Photo by UnPossible",
+      credit: "Modified photo from Unpossible",
       note: "Fellow mountain lens & current Unofficial Alpine intern."
     },
     reelVideo: {
@@ -81,7 +81,7 @@ window.UA_APPLICATION_DATA = {
       {
         prompt: "Where I Typically Ski",
         answer:
-          "Alpine Meadows is my home mountain. Most mornings you’ll find me lapping Summit — and when conditions line up, dropping into Chicken Leg or catching High Yellow if I’m lucky. I’m an absolute sucker for fresh morning corduroy; carving that first untouched ribbon gives an adrenaline rush I can’t quite put into words. Lately I’ve been pouring real focus into my off-piste skiing too — mixing steep off-piste lines with clean groomers rounds out the fun in the best way."
+          "Alpine Meadows is my home mountain. Most mornings you’ll find me lapping Summit — and when conditions line up, dropping into Chicken Leg or catching Hot Yellow if I’m lucky. I’m an absolute sucker for fresh morning corduroy; carving that first untouched ribbon gives an adrenaline rush I can’t quite put into words. Lately I’ve been pouring real focus into my off-piste skiing too — mixing steep off-piste lines with clean groomers rounds out the fun in the best way."
       },
       {
         prompt: "How Often I Ski Alpine Meadows",
@@ -89,9 +89,11 @@ window.UA_APPLICATION_DATA = {
           "Honestly, I wish I didn’t have a day job so I could ski Alpine Meadows almost every single day. Until then, I still manage to spend most of the winter on the hill regardless — and quiet mid-week powder or bluebird groomer days are my absolute favorite."
       }
     ],
-    loveMostPrompt: "What I Love Most About Skiing",
-    loveMost:
+    loveMostPrompt: "What I Love Most About Alpine Meadows",
+    loveMost: [
       "I love nature, and experiencing it on skis — weaving downhill through the trees in search of hidden powder stashes or popping a fun side hit — never gets old. Honestly, watching other people soak in the mountain sits surprisingly high on my list too; their joy makes my own turns feel that much better. Above all, it comes down to the pure freedom out there and the endless Sierra views nature lays out in front of us.",
+      "Just as much, I love the camaraderie in the locker room — getting to know folks, trading patrol dog photos and videos, and laughing through all the morning shenanigans and good-natured banter that keep everyone grinning before first chair. I’ve lost count of how many wonderful, unscripted moments have started right there while buckling up boots."
+    ],
     gallery: [
       {
         id: "lodge-walk",

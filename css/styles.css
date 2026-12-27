@@ -896,6 +896,10 @@ a {
   max-width: 78ch;
 }
 
+.callout-answer + .callout-answer {
+  margin-top: 1rem;
+}
+
 /* On-Mountain Stills Gallery */
 .gallery-head {
   display: flex;

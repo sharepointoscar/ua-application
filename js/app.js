@@ -104,7 +104,10 @@
       .join("");
 
     $("loveMostPrompt").textContent = s.loveMostPrompt;
-    $("loveMostAnswer").textContent = s.loveMost;
+    const loveMostParagraphs = Array.isArray(s.loveMost) ? s.loveMost : [s.loveMost];
+    $("loveMostAnswer").innerHTML = loveMostParagraphs
+      .map((p) => `<p class="callout-answer">${escapeHtml(p)}</p>`)
+      .join("");
 
     // On-Mountain Stills Gallery
     $("skiGalleryGrid").innerHTML = s.gallery

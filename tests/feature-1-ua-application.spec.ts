@@ -27,7 +27,7 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(creditToggle).toBeVisible();
     await creditToggle.click();
     await expect(page.locator("#heroCreditCard")).toBeVisible();
-    await expect(page.locator("#heroCreditCard")).toContainText("Photo by UnPossible");
+    await expect(page.locator("#heroCreditCard")).toContainText("Modified photo from Unpossible");
     await page.keyboard.press("Escape");
     await expect(page.locator("#ski-life")).not.toContainText("UnPossible");
 
