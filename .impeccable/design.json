@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T02:23:00Z",
+  "title": "Design System: Unofficial Alpine — Vintage Alpine Meadows Lodge Plaque",
+  "extensions": {
+    "colorMeta": {
+      "lodge-spruce": {
+        "role": "primary",
+        "displayName": "Vintage Alpine Spruce",
+        "canonical": "#273b30",
+        "tonalRamp": ["#131e18", "#1b2a22", "#273b30", "#355041", "#4d6d5b", "#72907e", "#a7beaf", "#dce7e0"]
+      },
+      "lodge-rust": {
+        "role": "secondary",
+        "displayName": "Alpenglow Terracotta Rust",
+        "canonical": "#b5492b",
+        "tonalRamp": ["#42160a", "#682411", "#93361b", "#b5492b", "#cf6e52", "#e29a84", "#f0c5b7", "#f9e7e1"]
+      },
+      "lodge-gold": {
+        "role": "tertiary",
+        "displayName": "Lodge Plaque Gold",
+        "canonical": "#e7c482",
+        "tonalRamp": ["#4a3816", "#785c27", "#a8823c", "#d0a557", "#e7c482", "#f4dfae", "#f9edd0", "#fdf7ea"]
+      },
+      "lodge-parchment": {
+        "role": "neutral",
+        "displayName": "Aged Sierra Parchment",
+        "canonical": "#f3e8d2",
+        "tonalRamp": ["#24201e", "#4a4035", "#766756", "#a4927a", "#c9b899", "#eadbc0", "#f3e8d2", "#faf3e4"]
+      }
+    },
+    "typographyMeta": {
+      "lodge-motto": { "displayName": "Lodge Motto", "purpose": "Vintage Uncial Antiqua lettering for 'Where Traditions Begin'." },
+      "welcome-rail": { "displayName": "Welcome Rail", "purpose": "Cinzel Decorative vertical capitals for the spruce WELCOME plaque rail and A·M·O cryptogram letters." },
+      "display": { "displayName": "Display", "purpose": "Condensed uppercase headlines for Ski Bear and sections 01–05." },
+      "body": { "displayName": "Body", "purpose": "Editorial answers and mountain field notes." },
+      "label": { "displayName": "Label", "purpose": "Elevation datums, indices, and metadata (>= 12px floor)." }
+    },
+    "shadows": [
+      { "name": "plaque-frame", "value": "0 18px 40px rgba(24, 17, 10, 0.28)", "purpose": "Grounds the weathered wood-plaque hero on aged parchment." },
+      { "name": "vintage-mat", "value": "0 8px 22px rgba(36, 28, 18, 0.1)", "purpose": "Soft print lift on framed portrait and trail map cards." }
+    ],
+    "motion": [
+      { "name": "ease-out", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Crisp deceleration on hero reveal, map pins, and hover lifts." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "1080px" },
+      { "name": "mobile", "value": "780px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Rust Stamp Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary hero action anchored inside the wood plaque leading straight to Ski Bear's off-piste reel.",
+      "html": "<a href=\"#show-us\" class=\"ds-btn-lodge\">Watch Off-Piste Reel</a>",
+      "css": ".ds-btn-lodge { display: inline-flex; padding: 13px 25px; background: #b5492b; color: #ffffff; border: 1px solid #752915; border-radius: 3px; font-family: 'Barlow Condensed', sans-serif; font-size: 1.15rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; } .ds-btn-lodge:hover { background: #96381e; }"
+    },
+    {
+      "name": "Vertical Spruce WELCOME Rail",
+      "kind": "custom",
+      "refersTo": "welcome-rail",
+      "description": "Iconic vertical deep-spruce rail from Bear's vintage Alpine Meadows wood plaque.",
+      "html": "<div class=\"ds-welcome-rail\"><span>W</span><span>E</span><span>L</span><span>C</span><span>O</span><span>M</span><span>E</span></div>",
+      "css": ".ds-welcome-rail { width: 72px; padding: 16px 8px; background: #273b30; color: #e7c482; display: flex; flex-direction: column; align-items: center; gap: 6px; font-family: 'Cinzel Decorative', Georgia, serif; font-size: 1.8rem; font-weight: 700; border-left: 2px solid #24201e; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Vintage Alpine Meadows Lodge Plaque",
+    "overview": "Built directly from Bear's authentic vintage Alpine Meadows 'WELCOME · Where Traditions Begin' wood plaque, pairing weathered timber framing, deep spruce pine (#273b30), aged parchment (#f3e8d2), and golden Sierra alpenglow with photography of the real Ski Bear in his Alpine Meadows helmet, rust jacket, plum-panel pants, and red skis.",
+    "keyCharacteristics": [
+      "Weathered wood-plaque hero frame with vertical deep-spruce WELCOME rail and Uncial 'Where Traditions Begin' motto.",
+      "Actual Ski Bear on Ward Peak wearing his white KASK helmet with green Alpine Meadows AM sticker.",
+      "Zero Palisades Tahoe branding, zero email/submit buttons, zero speed bragging."
+    ],
+    "rules": [
+      {
+        "name": "The Plaque Material Rule",
+        "body": "Every color, border, and type voice is sampled directly from Bear's vintage Alpine Meadows wood plaque.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do frame the hero inside the weathered timber wood plaque with the vertical deep-spruce WELCOME rail.",
+      "Do self-host all fonts in assets/fonts/ and tag every shipping raster with provenance."
+    ],
+    "donts": [
+      "Don't include any Palisades Tahoe branding, email/submit forms, or speed stats."
+    ]
+  }
+}
