@@ -109,7 +109,7 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
 
     await page.locator("#heroPrimaryCta").click();
     await expect(reelModal).toBeVisible();
-    await expect(page.locator("#reelModalTitle")).toContainText("Off-Piste Skiing Reel — Alpine Meadows");
+    await expect(page.locator("#reelModalTitle")).toContainText("Going down fall line");
     const video = page.locator("#reelModalStage video");
     await expect(video).toBeVisible();
     await expect(page.locator("#reelModalStage video source")).toHaveAttribute(
