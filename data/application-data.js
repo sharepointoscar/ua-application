@@ -152,12 +152,10 @@ window.UA_APPLICATION_DATA = {
   },
 
   finalQuestion: {
-    sectionTitle: "Why Pick Me",
-    question: "Three straightforward reasons I’d love to help tell the Alpine Meadows story.",
+    sectionTitle: "Why Me?",
+    question: "Why I’d love to contribute to Unofficial Alpine.",
     paragraphs: [
-      "Alpine Meadows isn’t a weekend novelty for me; it’s home. I ski it from early-season turns through spring corn, pay close attention to wind, snowpack, and lift holds, and care deeply about the independent, laid-back mountain culture Unofficial Alpine has protected since 2008.",
-      "I also show up and ship. Between photography, off-piste video edits, honest weather and snow notes, and plain-English writing with a sense of humor, I can hand Mark clean, publish-ready dispatches straight from the hill — zero corporate resort polish, zero fluff.",
-      "And honestly, anyone who designs a custom vintage Alpine Meadows website from scratch to apply for an independent ski blog clearly brings the right mix of obsession, creativity, and appreciation for the glorious absurdities of ski life."
+      "I care deeply about the Alpine Meadows culture and how genuinely family-friendly this mountain is. I want to contribute to helping people have the best possible experience up here — whether it’s their first day on snow or their hundredth lap off Summit. Above all, I want Alpine Meadows to stay an inclusive place where everyone feels welcomed."
     ]
   }
 };

@@ -58,7 +58,7 @@ test.describe("Feature #1 — Unofficial Alpine Vintage Mountain Application Sit
     await expect(page.locator("#ski-life h2")).toContainText("My Ski Life");
     await expect(page.locator("#creative-side h2")).toContainText("My Creative Side");
     await expect(page.locator("#final-question h2")).toContainText("04");
-    await expect(page.locator("#final-question h2")).toContainText("Why Pick Me");
+    await expect(page.locator("#final-question h2")).toContainText("Why Me?");
 
     // Section 03 My Creative Side: focused 4 areas, photo/video focus, no "4 Published Books" card
     await expect(page.locator("#interestsList .interest-item")).toHaveCount(4);
