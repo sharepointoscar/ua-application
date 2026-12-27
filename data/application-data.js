@@ -32,11 +32,11 @@ window.UA_APPLICATION_DATA = {
       note: "Fellow mountain lens & current Unofficial Alpine intern."
     },
     reelVideo: {
-      title: "Going down fall line",
+      title: "Going down Fall Line",
       description:
         "Steep Sierra snow, off-piste turns, and a look at how I ski and film on the mountain at Alpine Meadows.",
       statusLabel: "Now Playing",
-      metaLeft: "Going down fall line",
+      metaLeft: "Going down Fall Line",
       metaRight: "Alpine Meadows · 60fps",
       // Drop MP4/WebM in assets/videos/ (e.g. "assets/videos/offpiste-reel.mp4") or paste a YouTube/Vimeo/Drive URL
       videoUrl: "assets/videos/offpiste-reel.mp4",
