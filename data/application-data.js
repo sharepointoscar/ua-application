@@ -92,7 +92,7 @@ window.UA_APPLICATION_DATA = {
     loveMostPrompt: "What I Love Most About Alpine Meadows",
     loveMost: [
       "I love nature, and experiencing it on skis — weaving downhill through the trees in search of hidden powder stashes or popping a fun side hit — never gets old. Honestly, watching other people soak in the mountain sits surprisingly high on my list too; their joy makes my own turns feel that much better. Above all, it comes down to the pure freedom out there and the endless Sierra views nature lays out in front of us.",
-      "Just as much, I love the camaraderie in the locker room — getting to know folks, trading patrol dog photos and videos, and laughing through all the morning shenanigans and good-natured banter that keep everyone grinning before first chair. I’ve lost count of how many wonderful, unscripted moments have started right there while buckling up boots."
+      "Just as much, I love the camaraderie in the locker room — getting to know folks, trading patrol dog photos and videos, and laughing through all the morning shenanigans and good-natured banter that keep everyone grinning before first chair. I’ve lost count of how many wonderful moments have started right there while buckling up boots."
     ],
     gallery: [
       {
